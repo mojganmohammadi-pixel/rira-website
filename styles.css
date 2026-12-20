@@ -46,3 +46,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acid);outline-offse
 .section-heading .section-kicker{grid-column:1/-1}
 @media(max-width:760px){.section-heading{display:grid;grid-template-columns:1fr}.section-heading h2{margin-top:0}}
 .section-kicker,.newsletter-top,.hero-meta{gap:8px 16px;flex-wrap:wrap}
+
+/* Essay pages */
+.essay{background:var(--paper);padding:70px 6vw 40px}
+.essay-head{max-width:1100px;margin:0 auto}
+.essay-head h1{font-size:clamp(60px,11vw,170px);line-height:.85;letter-spacing:-.09em;font-weight:700;margin:60px 0 24px}
+.essay-head h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.07em}
+.essay-sub{font:clamp(22px,2.6vw,34px)/1.2 var(--serif);font-style:italic;margin:0 0 50px;color:#3b3a36}
+.essay-fig{margin:0}
+.essay-fig img{display:block;width:100%;height:auto;background:#cfcdc4}
+.essay-fig figcaption{display:flex;justify-content:space-between;gap:16px;padding-top:10px;color:#5d5c56}
+.essay-hero{max-width:960px;margin:0 auto 70px}
+.essay-wide{max-width:900px;margin:60px auto}
+.essay-pair{max-width:1100px;margin:60px auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+.essay-body{max-width:640px;margin:0 auto}
+.essay-body p{font-size:18px;line-height:1.75;color:#2c2b28;margin:0 0 24px}
+.essay-body .lede{font:clamp(24px,2.6vw,32px)/1.3 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.essay-name{font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#5d5c56;border-top:1px solid var(--line);padding-top:12px;margin:50px 0 22px}
+.pull{margin:50px 0;padding:0;font:clamp(28px,3.4vw,44px)/1.15 var(--serif);letter-spacing:-.03em}
+.pull em{background:var(--acid);font-style:italic;padding:0 .12em}
+.essay-end{max-width:900px;margin:90px auto 40px;text-align:center;border-top:1px solid var(--line);padding-top:70px}
+.end-lines{font:clamp(40px,6vw,80px)/1.02 var(--serif);letter-spacing:-.05em;margin:0 0 30px}
+.end-last{font-size:19px;line-height:1.6;margin:0 0 60px;color:#2c2b28}
+.essay-sign{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 20px;color:#5d5c56;border-top:1px solid var(--line);padding-top:14px}
+.essay-next{display:flex;justify-content:center;flex-wrap:wrap;gap:20px 50px;padding:20px 6vw 90px;background:var(--paper)}
+@media(max-width:760px){.essay{padding:50px 6vw 30px}.essay-pair{grid-template-columns:1fr}.essay-body p{font-size:17px}.essay-hero{margin-bottom:50px}.essay-wide,.essay-pair{margin:45px auto}}
