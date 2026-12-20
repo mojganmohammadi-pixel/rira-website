@@ -7,7 +7,7 @@ A responsive, custom-coded editorial homepage built with plain HTML, CSS and Jav
 - `styles.css` — all styling
 - `script.js` — mobile menu, newsletter form message, fade-in effect
 - `favicon.svg` — browser tab icon
-- `images/` — the four photos (from Unsplash, free to use under the Unsplash licence)
+- `images/` — the four photos (the editor’s own images)
 
 ## Sections
 Index of six fields, then: Essays, Cinema, Photography, Sound, Thinkers, Notebook, plus About and the newsletter.
