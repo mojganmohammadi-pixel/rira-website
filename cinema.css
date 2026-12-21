@@ -67,3 +67,6 @@ img{filter:var(--film)}
 .poem-body[data-show=en] p[lang=en]{font-size:21px}
 .poem-note{text-align:center;color:#8a8378;margin:60px 0 0}
 @media(max-width:760px){.pl{grid-template-columns:1fr;gap:0}.poem-body[data-show=both] .pl{padding:6px 0;border-bottom:1px solid rgba(233,226,211,.05)}.pl p[lang=fa]{order:1}.pl p[lang=en]{order:2;font-size:16px;line-height:1.5;text-align:right;color:#8a8378}}
+.pl-mv{margin:10px 0 34px}
+.pl-mv p[lang]{font-family:var(--mono)!important;font-style:normal!important;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--warm)!important}
+.pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
