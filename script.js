@@ -56,3 +56,4 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 }
 (function(){var tc=document.querySelector('.tc');if(!tc)return;var t0=Date.now();function p(n){return(n<10?'0':'')+n}
 (function tick(){var ms=Date.now()-t0,s=Math.floor(ms/1000);tc.textContent=p(Math.floor(s/3600))+':'+p(Math.floor(s/60)%60)+':'+p(s%60)+':'+p(Math.floor(ms*24/1000)%24);requestAnimationFrame(tick)})();})();
+(function(){var b=document.querySelector('.poem-body');if(!b)return;document.querySelectorAll('.poem-switch button').forEach(function(x){x.addEventListener('click',function(){b.dataset.show=x.dataset.l;document.querySelectorAll('.poem-switch button').forEach(function(y){y.setAttribute('aria-pressed',y===x)})})})})();
