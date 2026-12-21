@@ -70,3 +70,4 @@ img{filter:var(--film)}
 .pl-mv{margin:10px 0 34px}
 .pl-mv p[lang]{font-family:var(--mono)!important;font-style:normal!important;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--warm)!important}
 .pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
+.pl-gap{height:1.6em}
