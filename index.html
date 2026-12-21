@@ -18,156 +18,265 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Vazirmatn:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="noir">
+  <div class="curtain" aria-hidden="true"><span>R</span><span>I</span><span>R</span><span>A</span></div>
   <div class="grain" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="RIRA home">RIRA<span>®</span></a>
-    <nav class="desktop-nav" id="main-nav" aria-label="Main navigation"><a href="#essays">Essays</a><a href="#cinema">Cinema</a><a href="#fields">Fields</a><a href="#thinkers">Thinkers</a><a href="#about">About</a></nav>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
-    <a class="header-index" href="#essays">INDEX <span>↗</span></a>
+  <header class="bar">
+    <a class="bar-mark" href="#top">RIRA</a>
+    <span class="bar-mid">Journal of Art &amp; Thought</span>
+    <button class="bar-menu" aria-expanded="false" aria-controls="overlay">Menu</button>
   </header>
-
-  <div class="layout">
-    <aside class="rail" aria-label="RIRA">
-      <a class="rail-logo" href="#top">RIRA <span>Journal</span></a>
-      <nav class="rail-nav" aria-label="Sections">
-        <a href="#top" data-sec="top">Home</a>
-        <a href="#essays" data-sec="essays">Essays</a>
-        <a href="#cinema" data-sec="cinema">Cinema</a>
-        <a href="#fields" data-sec="fields">Fields</a>
-        <a href="#thinkers" data-sec="thinkers">Thinkers</a>
-        <a href="#about" data-sec="about">About</a>
-        <a href="#letter" data-sec="letter">Letter</a>
-      </nav>
-      <div class="rail-foot mono"><span>Vol. 01 — 2026</span><span lang="fa" dir="rtl">مجلهٔ هنر و اندیشه</span></div>
-    </aside>
-    <div class="page">
+  <nav class="overlay" id="overlay" aria-label="Main navigation" hidden>
+    <a href="#essays"><small>I</small>Essays</a><a href="#cinema"><small>II</small>Cinema</a><a href="#fields"><small>III</small>Fields</a><a href="#thinkers"><small>IV</small>Thinkers</a><a href="#letter"><small>V</small>Letter</a>
+    <p lang="fa" dir="rtl">مجلهٔ هنر و اندیشه</p>
+  </nav>
   <main id="top">
-    <section class="stage" data-sec="top">
-      <figure class="stage-img"><img src="images/statue-hero.jpg" width="1656" height="522" alt="A classical marble head looks upward beside a wall crossed by window light"></figure>
-      <div class="stage-cap mono"><span>Fig. 001</span><span>The space between things</span></div>
-      <div class="stage-text">
-        <h1>Think beyond <br>the image. <br><em>An archive <br>of becoming.</em></h1>
-        <span class="stage-rule" aria-hidden="true"></span>
-        <p class="mono">RIRA Journal <span>—</span> Independent journal of art &amp; thought</p>
+    <section class="hero">
+      <figure class="hero-img"><img src="images/statue-hero.jpg" alt="A classical marble head looks upward beside a wall crossed by window light"></figure>
+      <div class="hero-top"><span>Vol. 01 — 2026</span><span class="tc" aria-hidden="true">00:00:00:00</span></div>
+      <div class="hero-copy">
+        <p class="hero-line">Think beyond the image.<br><em>An archive of becoming.</em></p>
+        <p class="hero-fa" lang="fa" dir="rtl">مجلهٔ هنر و اندیشه</p>
       </div>
+      <h1 class="hero-mark" aria-label="RIRA">RIRA</h1>
+      <a class="hero-down" href="#manifesto" aria-label="Scroll">Scroll ↓</a>
     </section>
 
-    <section class="works" aria-label="Latest essays">
-      <a class="work" href="freedom.html"><img src="images/freedom-wall.jpg" alt="" loading="lazy"><span class="work-t">Freedom</span><span class="work-c">— Philosophy</span></a>
-      <a class="work" href="becoming.html"><img src="images/becoming-road.jpg" alt="" loading="lazy"><span class="work-t">Becoming</span><span class="work-c">— Philosophy</span></a>
-      <a class="work" href="the-restless-force-of-desire.html"><img src="images/cinema-as-thought/fig6-kitchen.jpg" alt="" loading="lazy"><span class="work-t">The restless force of desire</span><span class="work-c">— Philosophy</span></a>
-      <div class="work-note">
-        <span class="stage-rule" aria-hidden="true"></span>
-        <p>A journal for thoughtful writing on art, cinema, and philosophy.</p>
-        <a href="#essays">Explore the essays <span>→</span></a>
-      </div>
+    <section class="manifesto" id="manifesto">
+      <p class="kicker">Manifesto</p>
+      <p class="man-text"><span class="w">A</span> <span class="w">journal</span> <span class="w">is</span> <span class="w">not</span> <span class="w">a</span> <span class="w">container</span> <span class="w">for</span> <span class="w">answers.</span> <span class="w">It</span> <span class="w">is</span> <span class="w">a</span> <span class="w">place</span> <span class="w">where</span> <span class="w">questions</span> <span class="w">find</span> <span class="w">new</span> <span class="w">forms.</span></p>
+      <p class="man-sub">RIRA moves between philosophy and the arts. It follows images, gestures, fragments, films and ideas without asking them to settle into a single meaning.</p>
     </section>
 
-    <section class="epigraph rv">
-      <span class="orn" aria-hidden="true">∴</span>
-      <p>The world is not only something we see. <br>It is something we are <em>continually becoming.</em></p>
-      <span class="mono">RIRA</span>
-    </section>
-
-
-    <section class="sec" id="essays">
-      <div class="sec-head"><span class="no mono">I</span><h2>Ideas in <em>motion.</em></h2><span class="fa-tag" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</span></div>
-      <ol class="index-list" reversed>
-        <li><a href="freedom.html" data-img="images/freedom-wall.jpg"><span class="no mono">008</span><span class="t">Freedom</span><span class="s">The weight of being free</span><span class="c mono">Philosophy · 04 min</span><span class="ar">↗</span></a></li>
-        <li><a href="becoming.html" data-img="images/becoming-road.jpg"><span class="no mono">007</span><span class="t">Becoming</span><span class="s">The art of never being finished</span><span class="c mono">Philosophy · 04 min</span><span class="ar">↗</span></a></li>
-        <li><a href="the-restless-force-of-desire.html" data-img="images/cinema-as-thought/fig6-kitchen.jpg"><span class="no mono">006</span><span class="t">The restless force of desire</span><span class="s">On Spinoza, Deleuze, Bataille, and the movement of wanting</span><span class="c mono">Philosophy · 04 min</span><span class="ar">↗</span></a></li>
-        <li><a href="the-architecture-of-memory.html" data-img="images/memory-room.jpg"><span class="no mono">005</span><span class="t">The architecture of memory</span><span class="s">On remembering, forgetting, and the persistence of time</span><span class="c mono">Philosophy · 02 min</span><span class="ar">↗</span></a></li>
-        <li><a href="the-body-and-the-world.html" data-img="images/body-world-light.jpg"><span class="no mono">004</span><span class="t">The body and the world</span><span class="s">On perception, sensation, and existence</span><span class="c mono">Philosophy · 02 min</span><span class="ar">↗</span></a></li>
-        <li><a href="the-infinite-present.html" data-img="images/infinite-present-platform.jpg"><span class="no mono">003</span><span class="t">The infinite present</span><span class="s">On time, memory, and becoming</span><span class="c mono">Philosophy · 02 min</span><span class="ar">↗</span></a></li>
-        <li><a href="cinema-as-existence.html" data-img="images/existence-colonnade.jpg"><span class="no mono">002</span><span class="t">Cinema as a form of existence</span><span class="s">On time, perception, and becoming</span><span class="c mono">Cinema · 03 min</span><span class="ar">↗</span></a></li>
-        <li><a href="cinema-as-thought.html" data-img="images/cinema-as-thought/fig5-alley.jpg"><span class="no mono">001</span><span class="t">Cinema as thought</span><span class="s">When images begin to think</span><span class="c mono">Cinema · 02 min</span><span class="ar">↗</span></a></li>
+    <section class="reel" id="essays">
+      <div class="sec-head"><p class="kicker">I — Essays</p><h2>Ideas in <em>motion.</em></h2><p class="fa" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</p></div>
+      <ol class="reel-list">
+      <li class="reel-row rv"><a href="freedom.html" data-img="images/freedom-wall.jpg">
+        <figure class="reel-still"><img src="images/freedom-wall.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">008</span>
+        <span class="reel-title">Freedom<em>The weight of being free</em></span>
+        <span class="reel-meta">Philosophy<br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="becoming.html" data-img="images/becoming-road.jpg">
+        <figure class="reel-still"><img src="images/becoming-road.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">007</span>
+        <span class="reel-title">Becoming<em>The art of never being finished</em></span>
+        <span class="reel-meta">Philosophy<br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-restless-force-of-desire.html" data-img="images/cinema-as-thought/fig6-kitchen.jpg">
+        <figure class="reel-still"><img src="images/cinema-as-thought/fig6-kitchen.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">006</span>
+        <span class="reel-title">The restless force of desire<em>On Spinoza, Deleuze, Bataille, and the movement of wanting</em></span>
+        <span class="reel-meta">Philosophy<br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-architecture-of-memory.html" data-img="images/memory-room.jpg">
+        <figure class="reel-still"><img src="images/memory-room.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">005</span>
+        <span class="reel-title">The architecture of memory<em>On remembering, forgetting, and the persistence of time</em></span>
+        <span class="reel-meta">Philosophy<br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-body-and-the-world.html" data-img="images/body-world-light.jpg">
+        <figure class="reel-still"><img src="images/body-world-light.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">004</span>
+        <span class="reel-title">The body and the world<em>On perception, sensation, and existence</em></span>
+        <span class="reel-meta">Philosophy<br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-infinite-present.html" data-img="images/infinite-present-platform.jpg">
+        <figure class="reel-still"><img src="images/infinite-present-platform.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">003</span>
+        <span class="reel-title">The infinite present<em>On time, memory, and becoming</em></span>
+        <span class="reel-meta">Philosophy<br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="cinema-as-existence.html" data-img="images/existence-colonnade.jpg">
+        <figure class="reel-still"><img src="images/existence-colonnade.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">002</span>
+        <span class="reel-title">Cinema as a form of existence<em>On time, perception, and becoming</em></span>
+        <span class="reel-meta">Cinema<br>03 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="cinema-as-thought.html" data-img="images/cinema-as-thought/fig5-alley.jpg">
+        <figure class="reel-still"><img src="images/cinema-as-thought/fig5-alley.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">001</span>
+        <span class="reel-title">Cinema as thought<em>When images begin to think</em></span>
+        <span class="reel-meta">Cinema<br>02 min</span>
+      </a></li>
       </ol>
-    </section>
-
-    <section class="manifesto" id="about">
-      <span class="no mono">II</span>
-      <div class="rv">
-        <blockquote>A journal is not a container for answers. It is a place where questions <em>find new forms.</em></blockquote>
-        <div class="small"><p>RIRA moves between philosophy and the arts. It follows images, gestures, fragments, films, and ideas without asking them to settle into a single meaning.</p><p>We are interested in becoming: in what an image does to thought, and in what remains after the film ends.</p></div>
-      </div>
+      <div class="cursor-img" aria-hidden="true"><img alt=""></div>
     </section>
 
     <section class="cinema" id="cinema">
-      <div class="cinema-img"><img src="images/cinema-as-thought/fig2-letter.jpg" width="828" height="611" alt="A man holds up a handwritten letter while a young woman faces him, a Paris boulevard below the window" loading="lazy"><span class="mono">A study in duration / 01</span></div>
-      <div class="cinema-txt rv">
-        <div class="top mono"><span class="acid">III · Cinema</span><span>Look longer</span></div>
+      <figure class="cin-frame"><img src="images/cinema-as-thought/fig2-letter.jpg" alt="Two figures by a rooftop window, one holding a letter" loading="lazy">
+        <figcaption class="subtitle">— Cinema is not what we watch.<br>It is the way time looks back at us.</figcaption>
+      </figure>
+      <div class="cin-copy">
+        <p class="kicker">II — Cinema</p>
         <h2>Cinema as a way of <em>thinking.</em></h2>
         <p class="fa" lang="fa" dir="rtl">کارگردانان، فیلم‌ها و سینمای مؤلف</p>
-        <p class="d">From the stillness of Akerman to the restless roads of Wenders. A living notebook on filmmakers, frames, duration, and the poetry of looking.</p>
-        <div class="cinema-links"><a href="cinema-as-thought.html">Cinema as thought <span>001 ↗</span></a><a href="cinema-as-existence.html">Cinema as a form of existence <span>002 ↗</span></a></div>
+        <p>From the stillness of Akerman to the restless roads of Wenders. A living notebook on filmmakers, frames, duration, and the poetry of looking.</p>
+        <div class="cin-links"><a href="cinema-as-thought.html"><span>001</span>Cinema as thought ↗</a><a href="cinema-as-existence.html"><span>002</span>Cinema as a form of existence ↗</a></div>
       </div>
     </section>
 
-    <section class="sec" id="fields" style="padding-left:0;padding-right:0">
-      <div class="sec-head" style="margin-left:var(--pad);margin-right:var(--pad)"><span class="no mono">IV</span><h2>Six fields of <em>attention.</em></h2><span class="fa-tag" lang="fa" dir="rtl">شش قلمرو</span></div>
-      <div class="fields" id="fields-strip">
-        <a class="field has-img" href="#essays" id="f-essays"><img src="images/cinema-as-thought/fig3-colonnade-light.jpg" alt="" loading="lazy"><div class="top mono"><span>01</span><span>↗</span></div><div><h3>Essays</h3><p class="fa" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</p><p class="en">Philosophical and literary essays.</p><p class="state mono">8 essays</p></div></a>
-        <a class="field has-img" href="#cinema" id="f-cinema"><img src="images/cinema-as-thought/fig1-rooftop.jpg" alt="" loading="lazy"><div class="top mono"><span>02</span><span>↗</span></div><div><h3>Cinema</h3><p class="fa" lang="fa" dir="rtl">کارگردانان، فیلم‌ها و سینمای مؤلف</p><p class="en">Filmmakers, films and auteur cinema.</p><p class="state mono">2 essays</p></div></a>
-        <div class="field" id="f-photography"><div class="top mono"><span>03</span><span></span></div><div><h3>Photography</h3><p class="fa" lang="fa" dir="rtl">مجموعه‌های تصویری</p><p class="en">Image series: light, walls, faces in passing.</p><p class="state mono wait">In preparation</p></div></div>
-        <div class="field" id="f-sound"><div class="top mono"><span>04</span><span></span></div><div><h3>Sound</h3><p class="fa" lang="fa" dir="rtl">موسیقی تجربی و سینمایی</p><p class="en">Experimental and cinematic music.</p><p class="state mono wait">In preparation</p></div></div>
-        <a class="field has-img" href="#thinkers" id="f-thinkers"><img src="images/cinema-as-thought/fig4-colonnade.jpg" alt="" loading="lazy"><div class="top mono"><span>05</span><span>↗</span></div><div><h3>Thinkers</h3><p class="fa" lang="fa" dir="rtl">اسپینوزا، دلوز، برگسون، نیچه و دیگر متفکران</p><p class="en">Concepts, lives and encounters.</p><p class="state mono">7 thinkers</p></div></a>
-        <div class="field" id="f-notebook"><div class="top mono"><span>06</span><span></span></div><div><h3>Notebook</h3><p class="fa" lang="fa" dir="rtl">یادداشت‌های کوتاه و قطعات ادبی</p><p class="en">Short notes and literary fragments.</p><p class="state mono wait">In preparation</p></div></div>
-      </div>
-      <div class="strip-nav"><button type="button" data-dir="-1" aria-label="Previous field">←</button><button type="button" data-dir="1" aria-label="Next field">→</button></div>
-      <span id="photography"></span><span id="sound"></span><span id="notebook"></span><span id="index"></span>
+    <section class="fields" id="fields">
+      <div class="sec-head"><p class="kicker">III — Fields</p><h2>Six fields of <em>attention.</em></h2></div>
+      <ul class="field-list"><li class="rv"><a href="#essays"><span class="f-no">01</span><span class="f-en">Essays</span><span class="f-fa" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</span><span class="f-ct">8 essays</span></a></li><li class="rv"><a href="#cinema"><span class="f-no">02</span><span class="f-en">Cinema</span><span class="f-fa" lang="fa" dir="rtl">کارگردانان، فیلم‌ها و سینمای مؤلف</span><span class="f-ct">2 essays</span></a></li><li class="rv"><div><span class="f-no">03</span><span class="f-en">Photography</span><span class="f-fa" lang="fa" dir="rtl">مجموعه‌های تصویری</span><span class="f-ct">Soon</span></div></li><li class="rv"><div><span class="f-no">04</span><span class="f-en">Sound</span><span class="f-fa" lang="fa" dir="rtl">موسیقی تجربی و سینمایی</span><span class="f-ct">Soon</span></div></li><li class="rv"><a href="#thinkers"><span class="f-no">05</span><span class="f-en">Thinkers</span><span class="f-fa" lang="fa" dir="rtl">اسپینوزا، دلوز، برگسون، نیچه و دیگر متفکران</span><span class="f-ct">7 thinkers</span></a></li><li class="rv"><div><span class="f-no">06</span><span class="f-en">Notebook</span><span class="f-fa" lang="fa" dir="rtl">یادداشت‌های کوتاه و قطعات ادبی</span><span class="f-ct">Soon</span></div></li></ul>
     </section>
 
-    <section class="epigraph rv">
-      <span class="orn" aria-hidden="true">∴</span>
-      <p>Perhaps becoming is not the art of discovering who we are, but the courage to remain open to <em>everything we have not yet become.</em></p>
-      <span class="mono">From “Becoming”, essay 007</span>
+    <section class="thinkers" id="thinkers">
+      <div class="marquee" aria-hidden="true"><div><span>Spinoza</span><i>✦</i><span>Deleuze</span><i>✦</i><span>Bergson</span><i>✦</i><span>Nietzsche</span><i>✦</i><span>Merleau-Ponty</span><i>✦</i><span>Proust</span><i>✦</i><span>Bataille</span><i>✦</i><span>Spinoza</span><i>✦</i><span>Deleuze</span><i>✦</i><span>Bergson</span><i>✦</i><span>Nietzsche</span><i>✦</i><span>Merleau-Ponty</span><i>✦</i><span>Proust</span><i>✦</i><span>Bataille</span><i>✦</i></div></div>
+      <div class="sec-head"><p class="kicker">IV — Thinkers</p><h2>Thinking with <em>others.</em></h2></div>
+      <ul class="t-list"><li class="rv"><span class="t-name">Spinoza</span><span class="t-fa" lang="fa" dir="rtl">اسپینوزا</span><span class="t-ess"><a href="the-body-and-the-world.html" title="The body and the world">004</a><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a><a href="freedom.html" title="Freedom">008</a></span></li><li class="rv"><span class="t-name">Deleuze</span><span class="t-fa" lang="fa" dir="rtl">دلوز</span><span class="t-ess"><a href="cinema-as-thought.html" title="Cinema as thought">001</a><a href="cinema-as-existence.html" title="Cinema as a form of existence">002</a><a href="the-infinite-present.html" title="The infinite present">003</a><a href="the-body-and-the-world.html" title="The body and the world">004</a><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a><a href="becoming.html" title="Becoming">007</a></span></li><li class="rv"><span class="t-name">Bergson</span><span class="t-fa" lang="fa" dir="rtl">برگسون</span><span class="t-ess"><a href="cinema-as-existence.html" title="Cinema as a form of existence">002</a><a href="the-infinite-present.html" title="The infinite present">003</a><a href="the-architecture-of-memory.html" title="The architecture of memory">005</a></span></li><li class="rv"><span class="t-name">Nietzsche</span><span class="t-fa" lang="fa" dir="rtl">نیچه</span><span class="t-ess"><span class="soon">—</span></span></li><li class="rv"><span class="t-name">Merleau-Ponty</span><span class="t-fa" lang="fa" dir="rtl">مرلوپونتی</span><span class="t-ess"><a href="the-body-and-the-world.html" title="The body and the world">004</a></span></li><li class="rv"><span class="t-name">Proust</span><span class="t-fa" lang="fa" dir="rtl">پروست</span><span class="t-ess"><a href="the-architecture-of-memory.html" title="The architecture of memory">005</a></span></li><li class="rv"><span class="t-name">Bataille</span><span class="t-fa" lang="fa" dir="rtl">باتای</span><span class="t-ess"><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a></span></li></ul>
     </section>
 
-    <section class="sec" id="thinkers">
-      <div class="sec-head"><span class="no mono">V</span><h2>Thinking with <em>others.</em></h2><span class="fa-tag" lang="fa" dir="rtl">اسپینوزا، دلوز، برگسون، نیچه و دیگر متفکران</span></div>
-      <div class="wall rv"><a href="#t-spinoza">Spinoza<sup>03</sup></a><a href="#t-deleuze">Deleuze<sup>06</sup></a><a href="#t-bergson">Bergson<sup>03</sup></a><span class="thk">Nietzsche</span><a href="#t-merleau-ponty">Merleau-Ponty<sup>01</sup></a><a href="#t-proust">Proust<sup>01</sup></a><a href="#t-bataille">Bataille<sup>01</sup></a></div>
-      <div class="thinker-detail">
-        <div class="thinker" id="t-spinoza"><h3>Spinoza <span lang="fa" dir="rtl">اسپینوزا</span></h3><ul><li><a href="the-body-and-the-world.html"><span class="mono">004</span>The body and the world</a></li><li><a href="the-restless-force-of-desire.html"><span class="mono">006</span>The restless force of desire</a></li><li><a href="freedom.html"><span class="mono">008</span>Freedom</a></li></ul></div>
-        <div class="thinker" id="t-deleuze"><h3>Deleuze <span lang="fa" dir="rtl">دلوز</span></h3><ul><li><a href="cinema-as-thought.html"><span class="mono">001</span>Cinema as thought</a></li><li><a href="cinema-as-existence.html"><span class="mono">002</span>Cinema as a form of existence</a></li><li><a href="the-infinite-present.html"><span class="mono">003</span>The infinite present</a></li><li><a href="the-body-and-the-world.html"><span class="mono">004</span>The body and the world</a></li><li><a href="the-restless-force-of-desire.html"><span class="mono">006</span>The restless force of desire</a></li><li><a href="becoming.html"><span class="mono">007</span>Becoming</a></li></ul></div>
-        <div class="thinker" id="t-bergson"><h3>Bergson <span lang="fa" dir="rtl">برگسون</span></h3><ul><li><a href="cinema-as-existence.html"><span class="mono">002</span>Cinema as a form of existence</a></li><li><a href="the-infinite-present.html"><span class="mono">003</span>The infinite present</a></li><li><a href="the-architecture-of-memory.html"><span class="mono">005</span>The architecture of memory</a></li></ul></div>
-        <div class="thinker" id="t-nietzsche"><h3>Nietzsche <span lang="fa" dir="rtl">نیچه</span></h3><ul><li class="none mono">No essay yet</li></ul></div>
-        <div class="thinker" id="t-merleau-ponty"><h3>Merleau-Ponty <span lang="fa" dir="rtl">مرلوپونتی</span></h3><ul><li><a href="the-body-and-the-world.html"><span class="mono">004</span>The body and the world</a></li></ul></div>
-        <div class="thinker" id="t-proust"><h3>Proust <span lang="fa" dir="rtl">پروست</span></h3><ul><li><a href="the-architecture-of-memory.html"><span class="mono">005</span>The architecture of memory</a></li></ul></div>
-        <div class="thinker" id="t-bataille"><h3>Bataille <span lang="fa" dir="rtl">باتای</span></h3><ul><li><a href="the-restless-force-of-desire.html"><span class="mono">006</span>The restless force of desire</a></li></ul></div>
-      </div>
-    </section>
-
-    <section class="bigquote">
-      <blockquote>Perhaps to think is simply to <em>learn how to see.</em></blockquote>
-      <p class="mono">A note from the editorial desk</p>
+    <section class="quote">
+      <blockquote class="rv">Perhaps to think is simply to <em>learn how to see.</em></blockquote>
     </section>
 
     <section class="letter" id="letter">
-      <div class="top mono"><span>VI · Occasional letter</span><span>No noise. Just signal.</span></div>
+      <p class="kicker">V — Letter</p>
       <h2>Stay with <em>the question.</em></h2>
-      <form id="newsletter-form">
-        <label for="email">A letter when there is something worth sharing.</label>
-        <div class="email-field"><input id="email" name="email" type="email" autocomplete="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe">↗</button></div>
-        <p class="form-note" id="form-note" aria-live="polite">A quiet correspondence. Unsubscribe whenever you wish.</p>
-      </form>
+      <p>An occasional letter. New essays, films worth the time, one thought at a time.</p>
+      <form id="newsletter-form"><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Your email" required><button type="submit">Subscribe →</button></form>
+      <p class="form-msg" role="status"></p>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="foot-grid">
-      <p>An independent journal of art, cinema and philosophy. Made for the in-between.</p>
-      <div class="foot-links mono"><a href="#essays">Essays</a><a href="#cinema">Cinema</a><a href="#thinkers">Thinkers</a><a href="#about">About</a></div>
-      <div class="foot-links mono"><a href="mailto:mojgan.mohammadi@icloud.com">Contact</a><span class="mono" style="text-transform:none;letter-spacing:.04em">mojgan.mohammadi@icloud.com</span><a href="#top">Back to top ↑</a></div>
-    </div>
+  <footer class="foot">
+    <div class="foot-row"><a href="mailto:mojgan.mohammadi@icloud.com">mojgan.mohammadi@icloud.com</a><span>Phoenix / Everywhere</span><a href="#top">Back to top ↑</a></div>
     <div class="foot-mark" aria-hidden="true">RIRA</div>
-    <div class="foot-bottom mono"><span>© RIRA 2026</span><span>The unfinished experience</span><span>Phoenix / Everywhere</span></div>
+    <div class="foot-row small"><span>© RIRA 2026</span><span>The unfinished experience</span></div>
   </footer>
-  <script src="script.js"></script>
-    </div>
-  </div>
-  <div class="peek" aria-hidden="true"><img alt=""></div>
+  <script src="home.js"></script>
+</body>
+</html>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body class="noir">
+  <div class="curtain" aria-hidden="true"><span>R</span><span>I</span><span>R</span><span>A</span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="bar">
+    <a class="bar-mark" href="#top">RIRA</a>
+    <span class="bar-mid">Journal of Art &amp; Thought</span>
+    <button class="bar-menu" aria-expanded="false" aria-controls="overlay">Menu</button>
+  </header>
+  <nav class="overlay" id="overlay" aria-label="Main navigation" hidden>
+    <a href="#essays"><small>I</small>Essays</a><a href="#cinema"><small>II</small>Cinema</a><a href="#fields"><small>III</small>Fields</a><a href="#thinkers"><small>IV</small>Thinkers</a><a href="#letter"><small>V</small>Letter</a>
+    <p lang="fa" dir="rtl">مجلهٔ هنر و اندیشه</p>
+  </nav>
+  <main id="top">
+    <section class="hero">
+      <figure class="hero-img"><img src="images/statue-hero.jpg" alt="A classical marble head looks upward beside a wall crossed by window light"></figure>
+      <div class="hero-top"><span>Vol. 01 — 2026</span><span class="tc" aria-hidden="true">00:00:00:00</span></div>
+      <div class="hero-copy">
+        <p class="hero-line">Think beyond the image.<br><em>An archive of becoming.</em></p>
+        <p class="hero-fa" lang="fa" dir="rtl">مجلهٔ هنر و اندیشه</p>
+      </div>
+      <h1 class="hero-mark" aria-label="RIRA">RIRA</h1>
+      <a class="hero-down" href="#manifesto" aria-label="Scroll">Scroll ↓</a>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <p class="kicker">Manifesto</p>
+      <p class="man-text"><span class="w">A</span> <span class="w">journal</span> <span class="w">is</span> <span class="w">not</span> <span class="w">a</span> <span class="w">container</span> <span class="w">for</span> <span class="w">answers.</span> <span class="w">It</span> <span class="w">is</span> <span class="w">a</span> <span class="w">place</span> <span class="w">where</span> <span class="w">questions</span> <span class="w">find</span> <span class="w">new</span> <span class="w">forms.</span></p>
+      <p class="man-sub">RIRA moves between philosophy and the arts. It follows images, gestures, fragments, films and ideas without asking them to settle into a single meaning.</p>
+    </section>
+
+    <section class="reel" id="essays">
+      <div class="sec-head"><p class="kicker">I — Essays</p><h2>Ideas in <em>motion.</em></h2><p class="fa" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</p></div>
+      <ol class="reel-list">
+      <li class="reel-row rv"><a href="freedom.html" data-img="images/freedom-wall.jpg">
+        <figure class="reel-still"><img src="images/freedom-wall.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">008</span>
+        <span class="reel-title">Freedom<em>The weight of being free</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="becoming.html" data-img="images/becoming-road.jpg">
+        <figure class="reel-still"><img src="images/becoming-road.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">007</span>
+        <span class="reel-title">Becoming<em>The art of never being finished</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-restless-force-of-desire.html" data-img="images/cinema-as-thought/fig6-kitchen.jpg">
+        <figure class="reel-still"><img src="images/cinema-as-thought/fig6-kitchen.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">006</span>
+        <span class="reel-title">The restless force of desire<em>On Spinoza, Deleuze, Bataille, and the movement of wanting</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>04 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-architecture-of-memory.html" data-img="images/memory-room.jpg">
+        <figure class="reel-still"><img src="images/memory-room.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">005</span>
+        <span class="reel-title">The architecture of memory<em>On remembering, forgetting, and the persistence of time</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-body-and-the-world.html" data-img="images/body-world-light.jpg">
+        <figure class="reel-still"><img src="images/body-world-light.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">004</span>
+        <span class="reel-title">The body and the world<em>On perception, sensation, and existence</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="the-infinite-present.html" data-img="images/infinite-present-platform.jpg">
+        <figure class="reel-still"><img src="images/infinite-present-platform.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">003</span>
+        <span class="reel-title">The infinite present<em>On time, memory, and becoming</em></span>
+        <span class="reel-meta">Philosophy<span class="sep"> · </span><br>02 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="cinema-as-existence.html" data-img="images/existence-colonnade.jpg">
+        <figure class="reel-still"><img src="images/existence-colonnade.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">002</span>
+        <span class="reel-title">Cinema as a form of existence<em>On time, perception, and becoming</em></span>
+        <span class="reel-meta">Cinema<span class="sep"> · </span><br>03 min</span>
+      </a></li>
+      <li class="reel-row rv"><a href="cinema-as-thought.html" data-img="images/cinema-as-thought/fig5-alley.jpg">
+        <figure class="reel-still"><img src="images/cinema-as-thought/fig5-alley.jpg" alt="" loading="lazy"></figure>
+        <span class="reel-no">001</span>
+        <span class="reel-title">Cinema as thought<em>When images begin to think</em></span>
+        <span class="reel-meta">Cinema<span class="sep"> · </span><br>02 min</span>
+      </a></li>
+      </ol>
+      <div class="cursor-img" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <section class="cinema" id="cinema">
+      <figure class="cin-frame"><img src="images/cinema-as-thought/fig2-letter.jpg" alt="Two figures by a rooftop window, one holding a letter" loading="lazy">
+        <figcaption class="subtitle">— Cinema is not what we watch.<br>It is the way time looks back at us.</figcaption>
+      </figure>
+      <div class="cin-copy">
+        <p class="kicker">II — Cinema</p>
+        <h2>Cinema as a way of <em>thinking.</em></h2>
+        <p class="fa" lang="fa" dir="rtl">کارگردانان، فیلم‌ها و سینمای مؤلف</p>
+        <p>From the stillness of Akerman to the restless roads of Wenders. A living notebook on filmmakers, frames, duration, and the poetry of looking.</p>
+        <div class="cin-links"><a href="cinema-as-thought.html"><span>001</span>Cinema as thought ↗</a><a href="cinema-as-existence.html"><span>002</span>Cinema as a form of existence ↗</a></div>
+      </div>
+    </section>
+
+    <section class="fields" id="fields">
+      <div class="sec-head"><p class="kicker">III — Fields</p><h2>Six fields of <em>attention.</em></h2></div>
+      <ul class="field-list"><li class="rv"><a href="#essays"><span class="f-no">01</span><span class="f-en">Essays</span><span class="f-fa" lang="fa" dir="rtl">جستارهای فلسفی و ادبی</span><span class="f-ct">8 essays</span></a></li><li class="rv"><a href="#cinema"><span class="f-no">02</span><span class="f-en">Cinema</span><span class="f-fa" lang="fa" dir="rtl">کارگردانان، فیلم‌ها و سینمای مؤلف</span><span class="f-ct">2 essays</span></a></li><li class="rv"><div><span class="f-no">03</span><span class="f-en">Photography</span><span class="f-fa" lang="fa" dir="rtl">مجموعه‌های تصویری</span><span class="f-ct">Soon</span></div></li><li class="rv"><div><span class="f-no">04</span><span class="f-en">Sound</span><span class="f-fa" lang="fa" dir="rtl">موسیقی تجربی و سینمایی</span><span class="f-ct">Soon</span></div></li><li class="rv"><a href="#thinkers"><span class="f-no">05</span><span class="f-en">Thinkers</span><span class="f-fa" lang="fa" dir="rtl">اسپینوزا، دلوز، برگسون، نیچه و دیگر متفکران</span><span class="f-ct">7 thinkers</span></a></li><li class="rv"><div><span class="f-no">06</span><span class="f-en">Notebook</span><span class="f-fa" lang="fa" dir="rtl">یادداشت‌های کوتاه و قطعات ادبی</span><span class="f-ct">Soon</span></div></li></ul>
+    </section>
+
+    <section class="thinkers" id="thinkers">
+      <div class="marquee" aria-hidden="true"><div><span>Spinoza</span><i>✦</i><span>Deleuze</span><i>✦</i><span>Bergson</span><i>✦</i><span>Nietzsche</span><i>✦</i><span>Merleau-Ponty</span><i>✦</i><span>Proust</span><i>✦</i><span>Bataille</span><i>✦</i><span>Spinoza</span><i>✦</i><span>Deleuze</span><i>✦</i><span>Bergson</span><i>✦</i><span>Nietzsche</span><i>✦</i><span>Merleau-Ponty</span><i>✦</i><span>Proust</span><i>✦</i><span>Bataille</span><i>✦</i></div></div>
+      <div class="sec-head"><p class="kicker">IV — Thinkers</p><h2>Thinking with <em>others.</em></h2></div>
+      <ul class="t-list"><li class="rv"><span class="t-name">Spinoza</span><span class="t-fa" lang="fa" dir="rtl">اسپینوزا</span><span class="t-ess"><a href="the-body-and-the-world.html" title="The body and the world">004</a><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a><a href="freedom.html" title="Freedom">008</a></span></li><li class="rv"><span class="t-name">Deleuze</span><span class="t-fa" lang="fa" dir="rtl">دلوز</span><span class="t-ess"><a href="cinema-as-thought.html" title="Cinema as thought">001</a><a href="cinema-as-existence.html" title="Cinema as a form of existence">002</a><a href="the-infinite-present.html" title="The infinite present">003</a><a href="the-body-and-the-world.html" title="The body and the world">004</a><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a><a href="becoming.html" title="Becoming">007</a></span></li><li class="rv"><span class="t-name">Bergson</span><span class="t-fa" lang="fa" dir="rtl">برگسون</span><span class="t-ess"><a href="cinema-as-existence.html" title="Cinema as a form of existence">002</a><a href="the-infinite-present.html" title="The infinite present">003</a><a href="the-architecture-of-memory.html" title="The architecture of memory">005</a></span></li><li class="rv"><span class="t-name">Nietzsche</span><span class="t-fa" lang="fa" dir="rtl">نیچه</span><span class="t-ess"><span class="soon">—</span></span></li><li class="rv"><span class="t-name">Merleau-Ponty</span><span class="t-fa" lang="fa" dir="rtl">مرلوپونتی</span><span class="t-ess"><a href="the-body-and-the-world.html" title="The body and the world">004</a></span></li><li class="rv"><span class="t-name">Proust</span><span class="t-fa" lang="fa" dir="rtl">پروست</span><span class="t-ess"><a href="the-architecture-of-memory.html" title="The architecture of memory">005</a></span></li><li class="rv"><span class="t-name">Bataille</span><span class="t-fa" lang="fa" dir="rtl">باتای</span><span class="t-ess"><a href="the-restless-force-of-desire.html" title="The restless force of desire">006</a></span></li></ul>
+    </section>
+
+    <section class="quote">
+      <blockquote class="rv">Perhaps to think is simply to <em>learn how to see.</em></blockquote>
+    </section>
+
+    <section class="letter" id="letter">
+      <p class="kicker">V — Letter</p>
+      <h2>Stay with <em>the question.</em></h2>
+      <p>An occasional letter. New essays, films worth the time, one thought at a time.</p>
+      <form id="newsletter-form"><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Your email" required><button type="submit">Subscribe →</button></form>
+      <p class="form-msg" role="status"></p>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="foot-row"><a href="mailto:mojgan.mohammadi@icloud.com">mojgan.mohammadi@icloud.com</a><span>Phoenix / Everywhere</span><a href="#top">Back to top ↑</a></div>
+    <div class="foot-mark" aria-hidden="true">RIRA</div>
+    <div class="foot-row small"><span>© RIRA 2026</span><span>The unfinished experience</span></div>
+  </footer>
+  <script src="home.js"></script>
 </body>
 </html>
