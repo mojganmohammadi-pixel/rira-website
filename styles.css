@@ -2,14 +2,14 @@
    Dark editorial design. Plain CSS, no build step. */
 
 :root{
-  --bg:#0d0d0b;
-  --bg2:#151512;
-  --ink:#ece8df;
-  --soft:#c9c4b8;
-  --muted:#8d897e;
-  --line:rgba(236,232,223,.16);
-  --acid:#c7f36b;
-  --display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --bg:#0c0c0b;
+  --bg2:#121210;
+  --ink:#e6e1d6;
+  --soft:#bdb7aa;
+  --muted:#7f7b71;
+  --line:rgba(230,225,214,.11);
+  --acid:#c9b98f;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --text:"Newsreader",Georgia,serif;
   --sans:"Manrope",Arial,sans-serif;
   --mono:"DM Mono",ui-monospace,monospace;
@@ -24,7 +24,7 @@ a{color:inherit;text-decoration:none}
 ::selection{background:var(--acid);color:var(--bg)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
 
-.grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 .mono{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .acid{color:var(--acid)}
@@ -230,6 +230,129 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
 .reveal.is-visible{opacity:1;transform:none}
 
+/* ---------- Refinement: quieter, more contemplative ---------- */
+.wordmark{font:300 26px/1 var(--display);letter-spacing:.32em}
+.wordmark span{display:none}
+.desktop-nav a,.header-index,.mono{letter-spacing:.2em;font-size:11px}
+.header-index{border-color:transparent}
+.site-header{background:rgba(12,12,11,.7)}
+.masthead{padding:34px var(--pad) 0}
+.mast-meta{border-bottom:0;padding-bottom:0}
+.mast-center{text-align:center;padding:12vh 0 9vh}
+.mast-title{font:300 clamp(80px,16vw,250px)/.9 var(--display);letter-spacing:.26em;margin:0 -.26em 0 0}
+.mast-motto{font:italic 300 clamp(20px,2vw,28px)/1.3 var(--display);color:var(--soft);margin:26px 0 0;letter-spacing:.02em}
+.mast-sub{margin-top:0;color:var(--muted)}
+.cover{grid-template-columns:5fr 6fr;gap:clamp(40px,8vw,140px);padding:150px var(--pad) 170px;align-items:center}
+.cover-text h1{font:300 clamp(52px,6.4vw,104px)/1 var(--display);letter-spacing:-.01em}
+.cover-text h1 em{color:var(--muted);font-weight:300}
+.cover-text p{font-size:clamp(18px,1.4vw,21px);line-height:1.7;color:var(--muted);max-width:400px}
+.cover-fig img{aspect-ratio:4/5;filter:grayscale(100%) contrast(1.02) brightness(.92)}
+.caption{color:var(--muted)}
+.btn{border-color:var(--line);padding:13px 24px}
+.btn span{color:var(--soft)}
+.btn:hover{border-color:var(--soft)}
+.epigraph{text-align:center;padding:150px var(--pad);max-width:1100px;margin:0 auto}
+.epigraph .orn{display:block;font:300 28px var(--display);color:var(--acid);margin-bottom:40px}
+.epigraph p{font:300 italic clamp(28px,3.4vw,50px)/1.3 var(--display);color:var(--ink);margin:0 0 36px}
+.epigraph p em{color:var(--muted)}
+.epigraph .mono{color:var(--muted)}
+.story{min-height:min(88vh,860px);border-radius:0}
+.story img{filter:grayscale(100%) brightness(.5);transform:none}
+.story:hover img{transform:none;filter:grayscale(100%) brightness(.58)}
+.story-top .acid{border:0;padding:0;color:var(--soft)}
+.story h3{font:300 clamp(64px,10vw,170px)/.9 var(--display);letter-spacing:-.01em}
+.story h3 em{color:var(--ink)}
+.story-bottom p{color:var(--soft);font-size:clamp(18px,1.6vw,23px)}
+.sec{padding:170px var(--pad)}
+.sec-head{grid-template-columns:90px 1fr auto;border-top:0;padding-top:0;margin-bottom:90px}
+.sec-head .no{color:var(--muted);font:300 italic 26px var(--display);letter-spacing:0}
+.sec-head h2{font:300 clamp(44px,5.4vw,88px)/1 var(--display);letter-spacing:-.005em}
+.sec-head h2 em{color:var(--muted)}
+.sec-head .fa-tag{color:var(--muted);font-size:16px}
+.index-list li a{padding:30px 0}
+.index-list .t{font:300 clamp(28px,3.1vw,50px)/1.05 var(--display)}
+.index-list .s{color:var(--muted);font-size:16px}
+.index-list li a:hover{padding-left:0}
+.index-list li a:hover .t{color:var(--ink);font-style:italic}
+.index-list li a:hover .ar{color:var(--ink)}
+.index-list .ar{font-size:18px}
+.peek{width:240px;border-radius:0}
+.peek img{filter:grayscale(100%) brightness(.9)}
+.manifesto{grid-template-columns:90px 1fr;padding:170px var(--pad);border-top:0}
+.manifesto .no{color:var(--muted);font:300 italic 26px var(--display);letter-spacing:0;padding-top:6px}
+.manifesto blockquote{font:300 clamp(32px,4vw,64px)/1.18 var(--display);max-width:1150px}
+.manifesto .small{color:var(--muted);font-size:18px;line-height:1.75}
+.cinema{border:0;min-height:720px}
+.cinema-img img{filter:grayscale(100%) brightness(.72)}
+.cinema-txt{border-left:0;padding-top:110px;padding-bottom:100px}
+.cinema-txt .top .acid{color:var(--muted)}
+.cinema-txt h2{font:300 clamp(50px,5.4vw,92px)/.98 var(--display);letter-spacing:-.01em}
+.cinema-txt h2 em{color:var(--muted)}
+.cinema-txt p.d{color:var(--muted);font-size:18px;line-height:1.75}
+.cinema-links a{font:300 24px var(--display)}
+.cinema-links a span{color:var(--muted)}
+.cinema-links a:hover{color:var(--ink);font-style:italic}
+.fields{grid-auto-columns:minmax(280px,26%);gap:1px;background:none}
+.field{border:0;border-right:1px solid var(--line);background:transparent;border-radius:0;min-height:520px;padding:34px 30px}
+.field:hover{border-color:var(--line);background:var(--bg2)}
+.field h3{font:300 clamp(40px,3.6vw,60px)/1 var(--display)}
+.field .fa{font-size:16px;color:var(--muted)}
+.field .en{color:var(--muted);font-size:16px}
+.field .state{color:var(--soft)}
+.field.has-img img{filter:grayscale(100%) brightness(.28)}
+.field.has-img:hover img{filter:grayscale(100%) brightness(.36);transform:none}
+.strip-nav button{border-color:var(--line);color:var(--muted)}
+.strip-nav button:hover{border-color:var(--soft);color:var(--ink)}
+.wall{font:300 italic clamp(40px,6vw,104px)/1.1 var(--display);justify-content:center;text-align:center;gap:0 .35em}
+.wall a{color:var(--ink)}
+.wall a:hover{color:var(--soft)}
+.wall a sup{color:var(--muted);font-style:normal}
+.wall .sep{color:var(--line);font-style:normal}
+.wall .thk{color:var(--muted)}
+.thinker-detail{margin-top:110px}
+.thinker h3{font:300 30px/1.1 var(--display)}
+.thinker li a:hover{color:var(--ink);font-style:italic}
+.bigquote{padding:200px var(--pad);border-top:0}
+.bigquote blockquote{font:300 italic clamp(40px,5.6vw,96px)/1.08 var(--display)}
+.bigquote blockquote em{font-style:italic;color:var(--muted)}
+.letter{background:var(--bg);color:var(--ink);border-top:1px solid var(--line);padding:150px var(--pad)}
+.letter .top{color:var(--muted);border-top:0}
+.letter h2{font:300 clamp(50px,5.6vw,96px)/.98 var(--display)}
+.letter h2 em{color:var(--muted)}
+.letter label{color:var(--soft);font-size:20px}
+.email-field{border-bottom-color:var(--line)}
+.email-field input{color:var(--ink)}
+.email-field input::placeholder{color:var(--muted)}
+.email-field:focus-within{outline:1px solid var(--soft)}
+.email-field button{color:var(--ink)}
+.form-note{color:var(--muted)}
+.submitted{color:var(--acid)!important}
+.foot-mark{font:300 clamp(80px,18vw,300px)/.9 var(--display);letter-spacing:.26em;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(230,225,214,.14);margin:90px -.26em 30px 0}
+.foot-grid p{color:var(--muted)}
+.progress{height:1px;background:var(--soft)}
+/* essays */
+.essay-head{padding:110px var(--pad) 80px;text-align:center}
+.essay-head .section-kicker{border-bottom:0;justify-content:center;gap:30px}
+.essay-head .section-kicker span:first-child{color:var(--muted)}
+.essay-head h1{font:300 clamp(60px,9vw,160px)/.95 var(--display);letter-spacing:-.01em;margin:70px auto 30px}
+.essay-head h1 em{color:var(--ink)}
+.essay-sub{font:300 italic clamp(22px,2.2vw,32px)/1.3 var(--display);color:var(--muted)}
+.essay-hero{margin-bottom:120px}
+.essay-fig img{filter:grayscale(25%)}
+.essay-body p{font-size:20px;line-height:1.85;color:var(--soft)}
+.essay-body .lede{font:300 clamp(28px,2.7vw,38px)/1.3 var(--display);color:var(--ink)}
+.essay-body .remain{font:300 italic clamp(24px,2.3vw,31px)/1.5 var(--display);border-left:0;padding-left:0;text-align:center;color:var(--ink);margin:60px 0}
+.essay-name{color:var(--muted);border-top:0;text-align:center;margin:90px 0 30px;font-size:11px;letter-spacing:.3em}
+.essay-name::before{content:"∴";display:block;font:300 22px var(--display);color:var(--acid);margin-bottom:22px;letter-spacing:0}
+.pull{font:300 italic clamp(34px,4vw,58px)/1.2 var(--display);margin:90px -4vw}
+.pull em{color:var(--muted)}
+.essay-end{border-top:0;margin-top:150px}
+.end-lines{font:300 clamp(46px,6.4vw,100px)/1 var(--display)}
+.end-lines em{color:var(--muted)}
+.end-last{color:var(--muted)}
+.essay-sign{border-top:1px solid var(--line)}
+.essay-next .text-link:hover{color:var(--ink);background:transparent}
+
 /* ---------- Responsive ---------- */
 @media(max-width:1060px){
   .desktop-nav{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:10px var(--pad) 24px;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -279,3 +402,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .index-list li a{grid-template-columns:120px 1fr 1fr 190px 40px}
 @media(max-width:900px){.mast-row{grid-template-columns:1fr}.mast-toc{padding-bottom:0}}
 @media(max-width:1060px){.index-list li a{grid-template-columns:70px 1fr 40px}}
+@media(max-width:760px){.cover{padding:80px var(--pad) 110px}.cover-fig img{aspect-ratio:4/5}.epigraph{padding:100px var(--pad)}.sec{padding:110px var(--pad)}.sec-head{grid-template-columns:1fr}.manifesto{padding:110px var(--pad)}.mast-center{padding:9vh 0 7vh}.mast-title{letter-spacing:.18em;margin-right:-.18em}.fields{grid-auto-columns:80%}.essay-head{padding:70px var(--pad) 50px}.pull{margin:60px 0}.letter{padding:100px var(--pad)}}
+.epigraph p{max-width:900px;margin-left:auto;margin-right:auto}
+.wall{gap:.1em .8em}
