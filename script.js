@@ -89,3 +89,21 @@ if (bar) {
   addEventListener('scroll', update, { passive: true });
   update();
 }
+
+// Left rail: mark the section currently in view.
+const railLinks = document.querySelectorAll('.rail-nav a[data-sec]');
+if (railLinks.length && 'IntersectionObserver' in window) {
+  const byId = {};
+  railLinks.forEach(a => { byId[a.dataset.sec] = a; });
+  const setOn = id => railLinks.forEach(a => a.classList.toggle('on', a.dataset.sec === id));
+  setOn('top');
+  const secObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.dataset.sec || entry.target.id;
+        if (byId[id]) setOn(id);
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('.stage, #essays, #cinema, #fields, #thinkers, #about, #letter').forEach(el => secObserver.observe(el));
+}
