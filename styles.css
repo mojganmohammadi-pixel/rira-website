@@ -460,3 +460,5 @@ body:has(.layout) .site-header{display:none}
 .essay-hero img{filter:grayscale(100%) sepia(.16) contrast(1.04) brightness(.95)}
 @media(max-width:760px){.stage-cap{display:none}}
 @media(max-width:760px){.field{min-height:340px}.cinema-img{min-height:78vw}.works{grid-auto-columns:72%}}
+.stage-img img[src*="statue-hero"]{object-position:72% 40%}
+@media(max-width:760px){.stage-img img[src*="statue-hero"]{object-position:71% 30%}}
