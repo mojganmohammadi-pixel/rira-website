@@ -71,3 +71,4 @@ img{filter:var(--film)}
 .pl-mv p[lang]{font-family:var(--mono)!important;font-style:normal!important;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--warm)!important}
 .pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
 .pl-gap{height:1.6em}
+.notebook .nb-grid{margin-top:90px}@media(max-width:760px){.notebook .nb-grid{margin-top:50px}}
