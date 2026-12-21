@@ -1,0 +1,48 @@
+/* Cinematic layer over the original RIRA design */
+:root{--ink:#e9e2d3;--paper:#0d0c0b;--muted:#8a8378;--line:rgba(233,226,211,.14);--acid:#e0a85a;--night:#0d0c0b;--night2:#151311;--warm:#e0a85a;--film:grayscale(.85) sepia(.35) contrast(1.12) brightness(.86)}
+body{background:var(--night);color:var(--ink)}
+.grain{opacity:.11;z-index:50;inset:-50%;animation:cgrain .9s steps(5) infinite}
+@keyframes cgrain{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,4%)}100%{transform:translate(0,0)}}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.55) 100%)}
+/* header */
+.site-header{background:rgba(13,12,11,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);position:sticky;top:0;z-index:40;border-bottom-color:var(--line)}
+.menu-toggle span{background:var(--ink)}
+.header-index span{color:var(--warm)}
+/* dark sections */
+.hero,.cinema-section,.site-footer,.field-dark{background:#070706;color:var(--ink)}
+.journal-section,.newsletter,.field-paper{background:var(--night2)}
+.hero-meta,.eyebrow,.hero-side-note,.image-caption,.hero-description{color:#a39b8d}
+.section-kicker,.card-meta,.department-no,.newsletter-top,.form-note,.essay-fig figcaption,.essay-name,.soon{color:#8a8378}
+.manifesto-copy>p:not(.big-copy),.feature-card p,.department-detail,.field-copy>p:not(.fa-note),.essay-body p{color:#bdb5a6}
+.essay-sub{color:#cfc6b4}
+.card-image,.essay-fig img{background:#1d1b18}
+.round-link{border-color:#5d574e}
+.submitted{color:var(--warm)!important}
+/* film treatment on every photograph */
+img{filter:var(--film)}
+.hero-image,.card-image img,.cinema-section img,.essay-fig img{filter:var(--film)}
+.hero-image-wrap{overflow:hidden;border-top:14px solid #000;border-bottom:14px solid #000;box-shadow:0 40px 120px -40px rgba(224,168,90,.18)}
+.hero-image-wrap::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,rgba(224,168,90,.16),transparent 40%),radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.55))}
+.hero-image{transform:scale(1.08);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.image-caption{position:relative}
+.card-image::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.5));pointer-events:none}
+.card-image img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter 1s}
+.card-image:hover img{transform:scale(1.05);filter:grayscale(.5) sepia(.4) contrast(1.12) brightness(.95)}
+/* projector flicker on headings */
+.hero h1{text-shadow:0 0 40px rgba(224,168,90,.12);animation:flick 7s infinite}
+@keyframes flick{0%,100%{opacity:1}47%{opacity:1}48%{opacity:.86}49%{opacity:1}72%{opacity:.94}73%{opacity:1}}
+.period{color:var(--warm)}
+/* quote becomes a projector beam */
+.quote-section{background:radial-gradient(ellipse at 50% 0%,rgba(224,168,90,.28),transparent 65%),#070706;color:var(--ink)}
+.quote-section p{color:var(--warm)}
+/* timecode */
+.tc{color:var(--warm)}
+.rec{display:inline-flex;align-items:center;gap:8px}.rec::before{content:"";width:7px;height:7px;border-radius:50%;background:#c4472f;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.15}}
+.department-row:hover .department-name,.essay-row:hover .er-title{color:var(--warm)}
+@media(prefers-reduced-motion:reduce){.grain,.hero-image,.hero h1,.rec::before{animation:none!important}}
+.fa-note.light,.field-dark .fa-note{color:var(--ink)}
+.desktop-nav{background:transparent}
+@media(max-width:1060px){.site-header{position:sticky}.desktop-nav{background:#0d0c0b}}
+@media(max-width:760px){.hero-side-note{position:static;margin-top:18px}}

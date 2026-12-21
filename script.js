@@ -54,3 +54,5 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
     observer.observe(target);
   });
 }
+(function(){var tc=document.querySelector('.tc');if(!tc)return;var t0=Date.now();function p(n){return(n<10?'0':'')+n}
+(function tick(){var ms=Date.now()-t0,s=Math.floor(ms/1000);tc.textContent=p(Math.floor(s/3600))+':'+p(Math.floor(s/60)%60)+':'+p(s%60)+':'+p(Math.floor(ms*24/1000)%24);requestAnimationFrame(tick)})();})();
