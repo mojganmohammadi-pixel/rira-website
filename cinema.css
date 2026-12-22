@@ -123,3 +123,7 @@ img{filter:var(--film)}
 .bi-refs a{text-decoration:underline;text-underline-offset:3px;word-break:break-all}
 @media(max-width:760px){.bi-toc ol{columns:1}.essay-bi .pl p[lang=en]{font-size:15px;line-height:1.7;text-align:left;color:#a39b8f}.essay-bi .pl-h p[lang=en]{font-size:17px;color:var(--warm)}.essay-bi .pl-short p[lang=en]{font-size:17px}}
 .essay-bi .essay-head{margin-bottom:60px}
+.essay-bi .pl-quote{margin:40px 0;padding:34px 0;border-top:1px solid rgba(224,168,90,.35);border-bottom:1px solid rgba(224,168,90,.35)}
+.essay-bi .pl-quote p[lang=fa]{font-size:24px;line-height:1.9;color:var(--warm)}
+.essay-bi .pl-quote p[lang=en]{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.5;color:var(--warm)}
+.essay-bi .pl a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(224,168,90,.6)}
