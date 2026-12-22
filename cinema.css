@@ -128,3 +128,5 @@ img{filter:var(--film)}
 .essay-bi .pl-quote p[lang=en]{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.5;color:var(--warm)}
 .essay-bi .pl a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(224,168,90,.6)}
 .essay-bi .bi-fig{margin:60px 0 10px}
+.true-colour img{filter:none!important}
+.bi-refs ul{margin:0;padding-left:18px;font-size:14px;line-height:1.75;opacity:.8}
