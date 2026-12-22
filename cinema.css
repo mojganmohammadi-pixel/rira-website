@@ -72,3 +72,18 @@ img{filter:var(--film)}
 .pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
 .pl-gap{height:1.6em}
 .notebook .nb-grid{margin-top:90px}@media(max-width:760px){.notebook .nb-grid{margin-top:50px}}
+/* editorial notes in Cinema, Photography, Sound, Thinkers */
+.section-note{display:grid;grid-template-columns:1fr 1fr;gap:7vw;margin-top:90px;padding-top:26px;border-top:1px solid rgba(233,226,211,.16)}
+.cinema-section .section-note{grid-column:1/-1;margin:0;padding:70px 9vw 90px;border-top:1px solid rgba(233,226,211,.12)}
+.thinkers-note,.section-note+.thinkers{margin-top:70px}
+.sn-col{max-width:560px}
+.sn-kicker{display:block;font-size:11px;letter-spacing:.14em;color:var(--warm);margin-bottom:22px}
+.sn-fa .sn-kicker{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}
+.section-note h3{font-size:clamp(28px,3vw,42px);line-height:1.05;letter-spacing:-.05em;font-weight:600;margin:0 0 26px}
+.section-note h3 em{font-family:var(--serif);font-weight:400;letter-spacing:-.04em}
+.sn-fa h3{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-weight:500;line-height:1.5}
+.section-note p{font-size:16px;line-height:1.85;margin:0 0 16px;opacity:.86}
+.sn-fa p{font-family:Vazirmatn,sans-serif;font-size:16px;line-height:2.1}
+.sn-sign{display:block;margin-top:24px;font-size:11px;letter-spacing:.14em;opacity:.6}
+.sn-fa .sn-sign{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}
+@media(max-width:760px){.section-note{grid-template-columns:1fr;gap:56px;margin-top:60px}.cinema-section .section-note{padding:55px 6vw 70px}}
