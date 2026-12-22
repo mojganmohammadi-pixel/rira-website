@@ -87,3 +87,11 @@ img{filter:var(--film)}
 .sn-sign{display:block;margin-top:24px;font-size:11px;letter-spacing:.14em;opacity:.6}
 .sn-fa .sn-sign{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}
 @media(max-width:760px){.section-note{grid-template-columns:1fr;gap:56px;margin-top:60px}.cinema-section .section-note{padding:55px 6vw 70px}}
+.sn-more{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto auto;align-items:baseline;gap:22px;border-top:1px solid rgba(233,226,211,.16);border-bottom:1px solid rgba(233,226,211,.16);padding:20px 0;margin-top:10px;transition:color .25s}
+.sn-more span{font-size:11px;letter-spacing:.14em;color:var(--warm)}
+.sn-more b{font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.03em}
+.sn-more i{font-style:normal;font-size:16px;opacity:.75}
+.sn-more em{font-style:normal;font-size:20px;color:var(--warm);transition:transform .2s}
+.sn-more:hover em{transform:translate(4px,-4px)}
+.sn-more:hover b{color:var(--warm)}
+@media(max-width:760px){.sn-more{grid-template-columns:1fr auto;gap:10px 14px}.sn-more span,.sn-more b,.sn-more i{grid-column:1}.sn-more em{grid-column:2;grid-row:1/4;align-self:center}}
