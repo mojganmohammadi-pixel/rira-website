@@ -95,3 +95,31 @@ img{filter:var(--film)}
 .sn-more:hover em{transform:translate(4px,-4px)}
 .sn-more:hover b{color:var(--warm)}
 @media(max-width:760px){.sn-more{grid-template-columns:1fr auto;gap:10px 14px}.sn-more span,.sn-more b,.sn-more i{grid-column:1}.sn-more em{grid-column:2;grid-row:1/4;align-self:center}}
+/* bilingual essay (009 the impossible body) */
+.essay-bi .poem-body{max-width:1100px}
+.essay-bi .pl p[lang=fa]{font-size:18px;line-height:2.05}
+.essay-bi .pl p[lang=en]{font-family:var(--sans,inherit);font-style:normal;font-size:16px;line-height:1.8}
+.essay-bi .pl{align-items:start;padding:10px 0}
+.essay-bi .pl-short p[lang=fa]{font-size:21px}
+.essay-bi .pl-short p[lang=en]{font-family:var(--serif);font-style:italic;font-size:20px}
+.essay-bi .pl-h{margin-top:64px;padding-top:22px;border-top:1px solid rgba(233,226,211,.16);scroll-margin-top:90px}
+.essay-bi .pl-h p[lang=fa]{font-size:24px;font-weight:600;color:var(--warm)}
+.essay-bi .pl-h p[lang=en]{font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--warm)}
+.essay-bi .pl-kw p{font-size:14px!important;opacity:.7}
+.essay-bi .poem-body[data-show=fa] .pl,.essay-bi .poem-body[data-show=en] .pl{max-width:720px}
+.bi-kicker{display:flex;flex-direction:column;gap:6px;margin-top:18px;opacity:.7;font-size:15px}
+.bi-toc{max-width:1100px;margin:70px auto 60px;border-top:1px solid rgba(233,226,211,.16);padding-top:16px}
+.bi-toc>p{font-size:11px;letter-spacing:.14em;color:var(--warm);margin:0 0 18px}
+.bi-toc ol{list-style:none;margin:0;padding:0;columns:2;column-gap:60px}
+.bi-toc li{break-inside:avoid}
+.bi-toc a{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-bottom:1px solid rgba(233,226,211,.08)}
+.bi-toc a span[lang=fa]{font-size:15px}
+.bi-toc a span[lang=en]{font-size:13px;opacity:.6}
+.bi-toc a:hover span{color:var(--warm);opacity:1}
+.bi-refs{max-width:1100px;margin:90px auto 0;border-top:1px solid rgba(233,226,211,.16);padding-top:16px}
+.bi-refs h3{font-size:11px;letter-spacing:.14em;color:var(--warm);font-weight:400;margin:0 0 22px}
+.bi-refs ol{margin:0;padding-left:22px;font-size:14px;line-height:1.75;opacity:.8}
+.bi-refs li{margin-bottom:10px;padding-left:6px}
+.bi-refs a{text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+@media(max-width:760px){.bi-toc ol{columns:1}.essay-bi .pl p[lang=en]{font-size:15px;line-height:1.7;text-align:left;color:#a39b8f}.essay-bi .pl-h p[lang=en]{font-size:17px;color:var(--warm)}.essay-bi .pl-short p[lang=en]{font-size:17px}}
+.essay-bi .essay-head{margin-bottom:60px}
