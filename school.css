@@ -91,3 +91,5 @@
 .lesson .poem-fa-title{line-height:1.45;margin-top:14px}
 .sc-lessons img:not(.true){filter:grayscale(.7) sepia(.3) brightness(1.15)}
 .school .mono i[lang=fa],.school .mono span[lang=fa],.lesson .mono span[lang=fa]{font-size:13px}
+.sc-free{display:flex;flex-wrap:wrap;gap:6px 24px;margin:18px 0 0;font-size:15px;line-height:1.8;color:var(--warm)}
+.sh-course .mono i{font-style:normal;font-size:14px;display:inline-block}
