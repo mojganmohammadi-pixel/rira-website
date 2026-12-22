@@ -93,3 +93,7 @@
 .school .mono i[lang=fa],.school .mono span[lang=fa],.lesson .mono span[lang=fa]{font-size:13px}
 .sc-free{display:flex;flex-wrap:wrap;gap:6px 24px;margin:18px 0 0;font-size:15px;line-height:1.8;color:var(--warm)}
 .sh-course .mono i{font-style:normal;font-size:14px;display:inline-block}
+.sh-list{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.sh-list .sh-course{align-self:start}.sh-list .sh-course b{font-size:22px}
+@media(min-width:761px){.sh-grid:has(.sh-list){grid-template-columns:.8fr 1.4fr;gap:6%}}
+@media(max-width:520px){.sh-list{grid-template-columns:1fr;gap:44px}}
