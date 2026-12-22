@@ -72,3 +72,11 @@ img{filter:var(--film)}
 .pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
 .pl-gap{height:1.6em}
 .notebook .nb-grid{margin-top:90px}@media(max-width:760px){.notebook .nb-grid{margin-top:50px}}
+/* Persian line in hero */
+.hero-fa-line{display:block;text-align:right;margin:7vh 0 0 auto;max-width:620px;font-family:"Vazirmatn",sans-serif}
+.hfl-text{display:block;font-weight:300;font-size:clamp(30px,3.6vw,52px);line-height:1.5;color:var(--ink)}
+.hfl-text em{font-style:normal;color:var(--warm)}
+.hfl-src{display:inline-block;margin-top:14px;font-size:14px;color:#a39b8d;border-bottom:1px solid rgba(224,168,90,.35);padding-bottom:3px;transition:color .3s}
+.hero-fa-line:hover .hfl-src{color:var(--warm)}
+.hero-fa-line + .hero-title-wrap{padding-top:5vh}
+@media(max-width:760px){.hero-fa-line{margin-top:5vh}.hfl-text{font-size:28px}.hfl-src{font-size:13px}}
