@@ -98,3 +98,5 @@
 @media(min-width:761px){.sh-grid:has(.sh-list){grid-template-columns:.8fr 1.4fr;gap:6%}}
 @media(max-width:520px){.sh-list{grid-template-columns:1fr;gap:44px}}
 .school .section-kicker i{font-style:normal;display:inline-block;font-size:14px}
+.sc-stack{display:flex;flex-direction:column;gap:20px;align-self:start}.sc-stack .sc-course{align-self:stretch}
+@media(max-width:900px){.sc-stack{grid-column:1/-1;align-self:stretch}}
