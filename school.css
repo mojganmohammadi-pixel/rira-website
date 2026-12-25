@@ -100,3 +100,7 @@
 .school .section-kicker i{font-style:normal;display:inline-block;font-size:14px}
 .sc-stack{display:flex;flex-direction:column;gap:20px;align-self:start}.sc-stack .sc-course{align-self:stretch}
 @media(max-width:900px){.sc-stack{grid-column:1/-1;align-self:stretch}}
+/* lecture series: a list without pictures, lectures to come are dimmed */
+.lc-map a,.lc-soon{display:grid;grid-template-columns:34px 1fr 1fr 70px;gap:26px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.lc-soon b{color:#a39b8d}.lc-map i.mono{white-space:nowrap}.lc-soon i.mono{color:#8a8378}
+@media(max-width:900px){.lc-map a,.lc-map .lc-soon{grid-template-columns:34px 1fr;gap:10px 16px}.sc-lessons.lc-map div>b{display:block}.lc-map a>div,.lc-map .lc-soon>div,.lc-map a>div[lang=fa],.lc-map .lc-soon>div[lang=fa],.lc-map a>i,.lc-map .lc-soon>i{grid-column:2}.lc-map a>span.mono,.lc-map .lc-soon>span.mono{display:block;grid-column:1;grid-row:1}}
