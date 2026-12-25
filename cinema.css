@@ -204,3 +204,4 @@ img{filter:var(--film)}
 .pp-nav a:hover{color:var(--warm)}
 .at-n a{color:inherit;border-bottom:1px solid rgba(224,168,90,.5)}
 @media(max-width:760px){.pp-bi{grid-template-columns:1fr;gap:26px}.pp-works li{grid-template-columns:50px 1fr}.pp-works i{grid-column:2;text-align:right}.pp-essays a{grid-template-columns:1fr auto}.pp-essays span{grid-column:1/-1}}
+@media(min-width:1061px) and (max-width:1240px){.desktop-nav{gap:16px;margin-right:22px}.header-index{white-space:nowrap}}
