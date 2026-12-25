@@ -3,7 +3,8 @@
 A responsive, custom-coded editorial homepage built with plain HTML, CSS and JavaScript. English with Persian section descriptions.
 
 ## Files
-- `index.html` — the page
+- `index.html` — the homepage (sand; one self-contained file)
+- `journal.html` — the journal: essays, cinema, photography, sound, thinkers, notebook
 - `styles.css` — all styling
 - `script.js` — mobile menu, newsletter form message, fade-in effect
 - `favicon.svg` — browser tab icon
