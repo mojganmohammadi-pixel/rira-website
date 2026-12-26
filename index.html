@@ -385,8 +385,26 @@ function drift(T,dt){                        // words breathe; they grow heavy w
 
 /* ---------- the sound of sand, off until asked for ---------- */
 let ac,vol;
+/* with the grains comes the piece written for these five words; script.js carries it on to the other pages */
+let song;
+const keep=(k,v)=>{try{sessionStorage.setItem(k,v)}catch{}},kept=k=>{try{return sessionStorage.getItem(k)}catch{}};
+const mark=()=>{if(song&&song.currentTime)keep('rira-music-at',song.currentTime)};
+function music(){
+ if(!on){mark();if(song)song.pause();return}
+ if(!song){song=new Audio();song.loop=true;const t=+kept('rira-music-at')||0;
+  if(t)song.addEventListener('loadedmetadata',()=>{song.currentTime=t},{once:true});
+  song.src='audio/one-handful-of-sand.m4a'}
+ song.play().catch(()=>{});
+}
+addEventListener('pagehide',()=>{mark();if(song)song.pause()});
+addEventListener('pageshow',e=>{if(e.persisted&&on!=(kept('rira-music')==='1'))$('#snd').click();else if(e.persisted)music()});
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden){mark();if(song)song.pause();if(ac)ac.suspend()}else{music();if(ac)ac.resume()}});
+if(kept('rira-music')==='1'){                // it was playing on the page before: the first touch brings it back
+ const wake=e=>{removeEventListener('click',wake,true);if(!on&&!e.target.closest('#snd'))$('#snd').click()};
+ addEventListener('click',wake,true);
+}
 $('#snd').onclick=()=>{
- on=on?0:1;$('#snd').setAttribute('aria-pressed',!!on);$('#snd').textContent=on?TEXT[lang].hush:TEXT[lang].sand;
+ on=on?0:1;keep('rira-music',on?'1':'0');music();$('#snd').setAttribute('aria-pressed',!!on);$('#snd').textContent=on?TEXT[lang].hush:TEXT[lang].sand;
  if(ac){ac.resume();return}
  const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
  ac=new C();const b=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate),d=b.getChannelData(0);
