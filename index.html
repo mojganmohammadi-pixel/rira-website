@@ -29,6 +29,14 @@ a,button{color:inherit;text-decoration:none;font:inherit;background:none;border:
 :focus-visible{outline:1px solid var(--bone);outline-offset:4px}
 header{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;padding:6px 18px;z-index:5;transition:opacity 1.6s}
 header button{min-height:44px;min-width:44px;font-size:15px;color:var(--bone);text-shadow:0 0 8px #070605,0 0 3px #070605}
+#langs{display:flex;direction:ltr;transition:opacity .6s}
+header #langs button{min-width:34px;padding:0 6px;font-size:14px;color:var(--dim)}
+header #langs button[lang=fa],[lang=fa] body{font-family:Vazirmatn,Tahoma,sans-serif;font-style:normal}
+header #langs button[aria-pressed=true]{color:var(--bone);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+header{direction:ltr}
+[lang=fa] #words b,[lang=fa] #big span{line-height:1.5}
+[lang=fa] #dark .en,[lang=fa] #say p{line-height:1.9}
+[lang=fa] #big span{left:auto;right:6px;font-size:min(13vw,9vh)}
 #mark{font-size:18px;letter-spacing:.04em;color:var(--bone);text-align:left}
 section,nav{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 0s 1.2s}
 .on{opacity:1;visibility:visible;transition:opacity 1.8s .5s,visibility 0s}
@@ -41,7 +49,7 @@ section,nav{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:h
 #dark .en{animation:come 3.4s both}#dark .do{animation:come 2s 3s both}
 @keyframes come{from{opacity:0;filter:blur(9px)}}
 
-#words button{position:absolute;display:block;padding:9px 12px;min-height:44px;line-height:1.1;white-space:nowrap;will-change:transform}
+#words button{position:absolute;display:block;width:max-content;padding:9px 12px;min-height:44px;line-height:1.1;white-space:nowrap;will-change:transform}
 #words b{display:block;font-weight:inherit;text-shadow:0 0 22px #070605,0 0 8px #070605}
 #doors{position:absolute;inset:auto 0 0;display:flex;justify-content:center;gap:clamp(16px,6vw,48px);padding:0 16px 10px}
 #doors a{display:flex;align-items:center;gap:.5em;min-height:44px;font-size:15px;color:var(--dim)}
@@ -83,6 +91,7 @@ section,nav{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:h
 
 <header>
  <button id="mark" aria-label="RIRA, home">RIRA</button>
+ <div id="langs" role="group" aria-label="Language"><button type="button" lang="en" aria-label="English">EN</button><button type="button" lang="fa" aria-label="فارسی">فارسی</button><button type="button" lang="it" aria-label="Italiano">IT</button><button type="button" lang="fr" aria-label="Français">FR</button></div>
  <button id="snd" aria-pressed="false">Sound of sand</button>
 </header>
 
@@ -142,14 +151,66 @@ const WORDS=[
 ];
 const wide=()=>innerWidth>=760&&innerHeight>=520;
 
+/* ---------- four languages: the Persian lines are the originals, word for word ---------- */
+const TEXT={
+ en:{first:'I have never been outside the world.',draw:'Draw your finger across the dark',sand:'Sound of sand',hush:'Silence the sand',back:'Back',home:'RIRA, home',doors:['Journal','School','Studio']},
+ fa:{first:'من هرگز از جهان بیرون نبوده‌ام.',draw:'انگشتتان را روی تاریکی بکشید',sand:'صدای شن',hush:'سکوت شن',back:'بازگشت',home:'ریرا، آغاز',doors:['ژورنال','مدرسه','استودیو'],
+  body:['بدن','جهان همچنان از شکاف‌های تنم عبور می‌کرد.','بدنِ ناممکن','زنی تحت تأثیر','بدن چه می‌تواند بکند؟'],
+  time:['زمان','خاطره، انتگرالِ زمان است که هنوز در حال محاسبه شدن است.','انتگرالِ خاطره','اکنونِ بی‌پایان','معماریِ حافظه'],
+  trace:['ردّ','دو نفر به یک ردّ روی شن نگاه می‌کنند. یکی جنگ می‌بیند و دیگری بهار.','معنای معنا چیست؟','انتگرالِ خویشتن','هندسهٔ دلتنگی'],
+  light:['نور','با وزنِ جدید، با دردِ جدید، با نورِ متفاوت.','صحرای سرخ','نور روی دیوار','عکس‌هایی که گرفته نشدند'],
+  silence:['سکوت','اما سکوت به‌آرامی فضای بیشتری اشغال می‌کند.','انتگرالِ تنهایی']},
+ it:{first:'Non ho mai lasciato il mondo.',draw:'Passa il dito sul buio',sand:'Suono della sabbia',hush:'Fai tacere la sabbia',back:'Indietro',home:'RIRA, inizio',doors:['Rivista','Scuola','Studio'],
+  body:['corpo','il mondo continuava a passare dalle fessure del mio corpo.','Il corpo impossibile','Una moglie','Che cosa può un corpo?'],
+  time:['tempo','La memoria è un integrale del tempo ancora in corso di calcolo.','L’integrale della memoria','Il presente infinito','L’architettura della memoria'],
+  trace:['traccia','Due persone guardano una stessa traccia nella sabbia. Una vede la guerra, l’altra la primavera.','Qual è il senso del senso?','L’integrale del sé','La geometria della nostalgia'],
+  light:['luce','con un peso nuovo, un dolore nuovo, una luce diversa.','Il deserto rosso','Luce su un muro','Fotografie mai scattate'],
+  silence:['silenzio','ma il silenzio occupa lentamente più spazio.','L’integrale della solitudine']},
+ fr:{first:'Je n’ai jamais été hors du monde.',draw:'Passez le doigt sur l’obscurité',sand:'Son du sable',hush:'Faire taire le sable',back:'Retour',home:'RIRA, début',doors:['Revue','École','Studio'],
+  body:['corps','le monde passait encore par les fissures de mon corps.','Le corps impossible','Une femme sous influence','Que peut un corps ?'],
+  time:['temps','La mémoire est une intégrale du temps encore en cours de calcul.','L’intégrale de la mémoire','Le présent infini','L’architecture de la mémoire'],
+  trace:['trace','Deux personnes regardent une même trace dans le sable. L’une voit la guerre, l’autre le printemps.','Quel est le sens du sens ?','L’intégrale de soi','La géométrie du manque'],
+  light:['lumière','avec un poids nouveau, une douleur nouvelle, une lumière différente.','Le Désert rouge','Lumière sur un mur','Photographies jamais prises'],
+  silence:['silence','mais le silence prend lentement plus de place.','L’intégrale de la solitude']}
+};
+let lang='en';
+{const asked=new URLSearchParams(location.search).get('lang');
+ try{lang=localStorage.getItem('rira-lang')||'en'}catch{}
+ if(TEXT[asked]){lang=asked;try{localStorage.setItem('rira-lang',lang)}catch{}}
+ if(!TEXT[lang])lang='en'}
+const word=w=>(TEXT[lang][w.id]||[w.en])[0],line=w=>(TEXT[lang][w.id]||[0,w.say])[1],
+ title=(w,i)=>(TEXT[lang][w.id]||[])[i+2]||w.go[i][0];
+
 /* ---------- words ---------- */
 for(const w of WORDS){
  const b=document.createElement('button');b.type='button';b.id='w-'+w.id;
- b.innerHTML=`<b>${w.en}</b>`;
+ b.innerHTML='<b></b>';
  b.onclick=()=>{location.hash=w.id;show(w.id)};
  $('#words').prepend(b);w.el=b;w.b=b.firstChild;w.wt=400;
 }
-let at='dark',hushT=0;
+let at='dark',hushT=0,on=0;
+function fill(w){
+ const s=line(w);
+ $('#big span').textContent=word(w);
+ $('#say p').textContent=s[0].toUpperCase()+s.slice(1);
+ $('#list').innerHTML=w.go.map((g,i)=>`<a href="${SITE+g[1]}.html">${title(w,i)}</a>`).join('');
+}
+function back(){
+ const w=WORDS.some(o=>o.id===at),t=TEXT[lang];
+ $('#mark').textContent=w?t.back:'RIRA';$('#mark').setAttribute('aria-label',w?t.back:t.home);
+}
+function speak(){                            // put the whole page in the chosen language
+ const t=TEXT[lang],w=WORDS.find(o=>o.id===at),d=document.documentElement;
+ d.lang=lang;d.dir=lang==='fa'?'rtl':'ltr';
+ if(lang==='fa'&&!$('#vazir')){const l=document.createElement('link');l.id='vazir';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..900&display=swap';l.onload=()=>document.fonts.load('400 20px Vazirmatn','بدن').then(spread);document.head.append(l)}
+ $('#dark .en').textContent=t.first;$('#dark .do').textContent=t.draw;
+ $('#snd').textContent=on?t.hush:t.sand;
+ document.querySelectorAll('#doors a').forEach((a,i)=>a.textContent=t.doors[i]);
+ for(const o of WORDS){o.b.textContent=word(o);o.r=0}
+ document.querySelectorAll('#langs button').forEach(b=>b.setAttribute('aria-pressed',b.lang===lang));
+ if(w)fill(w);back();spread();
+}
+document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>{lang=b.lang;try{localStorage.setItem('rira-lang',lang)}catch{};speak()});
 function show(id){
  if(id===at)return;
  const w=WORDS.find(o=>o.id===id);
@@ -157,14 +218,10 @@ function show(id){
  $('#dark').classList.remove('on');
  $('#words').classList.toggle('on',!w);$('#room').classList.toggle('on',!!w);
  if(w){
-  $('#big span').textContent=w.en;
-  $('#say p').textContent=w.say[0].toUpperCase()+w.say.slice(1);
-  $('#list').innerHTML=w.go.map(g=>`<a href="${SITE+g[1]}.html">${g[0]}</a>`).join('');
+  fill(w);
   if(id==='silence'){document.body.classList.add('hush');hushT=setTimeout(()=>document.body.classList.add('said'),5000)}
  }
- $('#mark').textContent=w?'Back':'RIRA';
- $('#mark').setAttribute('aria-label',w?'Back':'RIRA, home');
- at=id;bloom=1;morph(w?id:'home');
+ at=id;back();bloom=1;morph(w?id:'home');
 }
 $('#mark').onclick=()=>{if(at!=='dark'&&at!=='home'){location.hash='';show('home')}};
 addEventListener('keydown',e=>{if(e.key==='Escape')$('#mark').click()});
@@ -295,7 +352,8 @@ function resize(){
 }
 function spread(){
  W=innerWidth||1;H=innerHeight||1;const u=wide(),base=u?Math.min(W*.045,H*.085):Math.min(W*.115,H*.068);
- for(const w of WORDS){w.el.style.left=(u?w.X:w.x)+'%';w.el.style.top=(u?w.Y:w.y)+'%';w.b.style.fontSize=base*w.s+'px'}
+ for(const w of WORDS){w.el.style.left=(u?w.X:w.x)+'%';w.el.style.top=(u?w.Y:w.y)+'%';w.b.style.fontSize=base*w.s+'px';
+  const over=w.el.offsetLeft+w.el.offsetWidth+8-W;if(over>0)w.el.style.left=w.el.offsetLeft-over+'px'}
 }
 function frame(ms){
  const T=ms/1000,dt=Math.min(.05,T-last||.016);last=T;if(!born)born=T;
@@ -326,9 +384,9 @@ function drift(T,dt){                        // words breathe; they grow heavy w
 }
 
 /* ---------- the sound of sand, off until asked for ---------- */
-let ac,vol,on=0;
+let ac,vol;
 $('#snd').onclick=()=>{
- on=on?0:1;$('#snd').setAttribute('aria-pressed',!!on);$('#snd').textContent=on?'Silence the sand':'Sound of sand';
+ on=on?0:1;$('#snd').setAttribute('aria-pressed',!!on);$('#snd').textContent=on?TEXT[lang].hush:TEXT[lang].sand;
  if(ac){ac.resume();return}
  const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
  ac=new C();const b=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate),d=b.getChannelData(0);
@@ -338,6 +396,8 @@ $('#snd').onclick=()=>{
 };
 
 /* ---------- begin ---------- */
+speak();
+if(window.ResizeObserver){const o=new ResizeObserver(spread);for(const w of WORDS)o.observe(w.el)}   // place again once the typeface gives the words their true width
 const flat=()=>{document.body.classList.add('flat');gl0=0;spread();const h=location.hash.slice(1);setTimeout(()=>{if(at==='dark')show(WORDS.some(w=>w.id===h)?h:'home')},h?0:4500)};
 let gl0=1;
 Promise.all(Object.values(IMG).map(o=>new Promise((r,j)=>{o.im=new Image();o.im.onload=r;o.im.onerror=j;o.im.src=o.src}))).then(()=>{

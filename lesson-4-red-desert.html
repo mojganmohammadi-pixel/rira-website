@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-the-body-in-cinema.html">THE BODY IN CINEMA</a></span><span>LESSON 04 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="lesson-1-the-impossible-body.html" aria-label="Lesson 1">01</a><a href="lesson-2-a-woman-under-the-influence.html" aria-label="Lesson 2">02</a><a href="lesson-3-opening-night.html" aria-label="Lesson 3">03</a><a href="lesson-4-red-desert.html" aria-current=page aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="lesson-1-the-impossible-body.html" aria-label="Lesson 1">01</a><a href="lesson-2-a-woman-under-the-influence.html" aria-label="Lesson 2">02</a><a href="lesson-3-opening-night.html" aria-label="Lesson 3">03</a><a href="lesson-4-red-desert.html" aria-current="page" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">صحرای سرخ</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">اضطراب از بدن آغاز می‌شود یا از جهان؟</p>
-        <h2 class="poem-en-title">Red <em>desert.</em></h2>
-        <p class="essay-sub">Does anxiety begin in the body, or in the world?</p>
+        <h2 class="poem-en-title" lang="en">Red <em>desert.</em></h2>
+        <p class="essay-sub" lang="en">Does anxiety begin in the body, or in the world?</p>
       </header>
       <figure class="essay-fig essay-hero true-colour">
         <img src="images/red-desert-2.jpg" alt="A red-haired woman in a green coat before factory chimneys and yellow smoke">
         <figcaption class="mono"><span>LESSON 04</span><span>RED DESERT · MICHELANGELO ANTONIONI, 1964</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">تا اینجا بدن در برابر خانواده و صحنه بود. حالا در برابر خودِ جهان است: کارخانه، مه، رنگ. یاد می‌گیریم رنگ و فضا را مثل بازی یک بازیگر بخوانیم، و با هر چهار درس به پرسش اول برمی‌گردیم.</p><p lang="en">So far the body stood before the family and the stage. Now it stands before the world itself: factory, fog, colour. We learn to read colour and space the way we read an actor, and return with all four lessons to the first question.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">بخش‌های ۲، ۴، ۷ و ۹ قلب این درس‌اند. بخش ۹ را بعد از فیلم بخوانید.</p><p lang="en">Sections 2, 4, 7 and 9 are the heart of this lesson. Read section 9 after the film.</p></div>
-        <a class="ls-essay" href="red-desert.html"><span class="mono">ESSAY 012 · 15 MIN</span><b>Red desert</b><i lang="fa" dir="rtl">صحرای سرخ</i><em>↗</em></a>
+        <a class="ls-essay" href="red-desert.html"><span class="mono">ESSAY 012 · 15 MIN</span><b lang="en">Red desert</b><i lang="fa" dir="rtl">صحرای سرخ</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«جهان جولیانا فقط دیده نمی‌شود؛ بر او اثر می‌گذارد.»</p><p lang="en">“Giuliana’s world is not only seen; it acts upon her.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«اضطراب در این فیلم صرفاً یک احساس درونی نیست. به شیوه‌ای از قرار گرفتن در فضا تبدیل شده است.»</p><p lang="en">“Anxiety in this film is not merely an inner feeling. It has become a way of being placed in space.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«در اینجا نمی‌توان به‌آسانی گفت اضطراب از کجا آغاز می‌شود: از بدن یا از جهان؟»</p><p lang="en">“Here it is not easy to say where anxiety begins: in the body or in the world?”</p></div>
@@ -87,12 +93,11 @@
         <div class="pl pl-no"><p lang="fa" dir="rtl"><b class="no">۳</b>کار پایانی دوره: یک صفحه بنویسید که یکی از این عکس‌ها را به یکی از سه زن این دوره وصل کند.</p><p lang="en"><b class="no">3</b>The final work of the course: write one page linking one of these photographs to one of the three women in the course.</p></div>
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
-        <ul class="pp-links ls-more"><li><a href="michelangelo-antonioni.html"><b>Michelangelo Antonioni in the Archive</b><span lang="fa" dir="rtl">میکل‌آنجلو آنتونیونی در آرشیو</span></a></li><li><a href="gilles-deleuze.html"><b>Gilles Deleuze in the Archive</b><span lang="fa" dir="rtl">ژیل دلوز در آرشیو</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="michelangelo-antonioni.html"><b lang="en">Michelangelo Antonioni in the Archive</b><span lang="fa" dir="rtl">میکل‌آنجلو آنتونیونی در آرشیو</span></a></li><li><a href="gilles-deleuze.html"><b lang="en">Gilles Deleuze in the Archive</b><span lang="fa" dir="rtl">ژیل دلوز در آرشیو</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="lesson-3-opening-night.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-the-body-in-cinema.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="school.html">RIRA SCHOOL <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

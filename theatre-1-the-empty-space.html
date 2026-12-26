@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-the-empty-stage.html">THE EMPTY STAGE</a></span><span>LESSON 01 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-current=page aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-current="page" aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">فضای خالی</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">تئاتر از چه لحظه‌ای شروع می‌شود؟</p>
-        <h2 class="poem-en-title">The empty <em>space.</em></h2>
-        <p class="essay-sub">At what moment does theatre begin?</p>
+        <h2 class="poem-en-title" lang="en">The empty <em>space.</em></h2>
+        <p class="essay-sub" lang="en">At what moment does theatre begin?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/opening-night.jpg" alt="A red theatre curtain, closed, lit from above">
         <figcaption class="mono"><span>LESSON 01</span><span>PHOTO: ROB LAUGHTER / UNSPLASH</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">فکر می‌کنیم تئاتر به سالن و پرده نیاز دارد. در این درس همه را کنار می‌گذاریم تا ببینیم کمترین چیزی که تئاتر لازم دارد چیست. تا پایان درس می‌توانید یک گوشهٔ معمولی خانه را به صحنه تبدیل کنید.</p><p lang="en">We think theatre needs a hall and a curtain. In this lesson we set them all aside to find the least that theatre needs. By the end you will be able to turn an ordinary corner of your home into a stage.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">این متن از تحریریهٔ ریراست. فیلم‌نامه است، ولی آن را مثل یک صحنهٔ تئاتر بخوانید: اتاق آماده است و هنوز کسی وارد نشده.</p><p lang="en">This text is by RIRA Editorial. It is a screenplay, but read it as a stage: the room is ready and no one has entered yet.</p></div>
-        <a class="ls-essay" href="a-film-without-a-story.html"><span class="mono">RIRA EDITORIAL · 2 MIN</span><b>A screenplay for a film without a story</b><i lang="fa" dir="rtl">فیلم‌نامه برای فیلمی که داستان ندارد</i><em>↗</em></a>
+        <a class="ls-essay" href="a-film-without-a-story.html"><span class="mono">RIRA EDITORIAL · 2 MIN</span><b lang="en">A screenplay for a film without a story</b><i lang="fa" dir="rtl">فیلم‌نامه برای فیلمی که داستان ندارد</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«یک پنجره. نور با سرعتِ عقربهٔ دقیقه‌شمار از روی میز می‌گذرد. کسی وارد نمی‌شود.»</p><p lang="en">“A window. Light moves across the table at the speed of a minute hand. Nobody enters.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«این فیلم داستان ندارد، چون داستانش کسی است که تماشایش می‌کند.»</p><p lang="en">“this film has no story, because its story is the person watching it.”</p></div>
         <div id="concepts" class="pl pl-h"><p lang="fa" dir="rtl">سه مفهوم</p><p lang="en">Three concepts</p></div>
@@ -86,12 +92,11 @@
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
         <div class="pl"><p lang="fa" dir="rtl">برای خواندن بیشتر: پیتر بروک، «فضای خالی».</p><p lang="en">Further reading: Peter Brook, The Empty Space.</p></div>
-        <ul class="pp-links ls-more"><li><a href="opening-night.html"><b>Opening night, an essay</b><span lang="fa" dir="rtl">جستارِ «شب افتتاحیه»</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="opening-night.html"><b lang="en">Opening night, an essay</b><span lang="fa" dir="rtl">جستارِ «شب افتتاحیه»</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="course-the-empty-stage.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="theatre-2-body-before-words.html">LESSON 02: THE BODY BEFORE WORDS <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

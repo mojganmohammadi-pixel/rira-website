@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,18 +55,17 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-from-meaning-to-force.html">FROM MEANING TO FORCE</a></span><span>LECTURE 01 OF 12 · 20 MIN</span></div>
-        
         <h1 class="poem-fa-title" lang="fa" dir="rtl">معنای معنا چیست؟</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">دو نفر به یک ردّ روی شن نگاه می‌کنند. یکی جنگ می‌بیند و دیگری بهار.</p>
-        <h2 class="poem-en-title">What is the meaning <em>of meaning?</em></h2>
-        <p class="essay-sub">Two people look at one track in the sand. One sees war, the other spring.</p>
+        <h2 class="poem-en-title" lang="en">What is the meaning <em>of meaning?</em></h2>
+        <p class="essay-sub" lang="en">Two people look at one track in the sand. One sees war, the other spring.</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/meaning-tracks.jpg" width="1600" height="900" alt="A line of animal tracks crossing smooth, wind-brushed sand">
         <figcaption class="mono"><span>LECTURE 01</span><span>PHOTO: CHRISTIAN LUE / UNSPLASH</span></figcaption>
       </figure>
       <nav class="bi-toc" aria-label="Contents">
-        <p class="mono">CONTENTS · <span lang="fa" dir="rtl">فهرست</span></p>
+        <p class="mono"><span lang="en">CONTENTS</span> <span lang="fa" dir="rtl">فهرست</span></p>
         <ol>
           <li><a href="#s1"><span lang="fa" dir="rtl">ردّی بر شن</span><span lang="en">A trace on the sand</span></a></li>
           <li><a href="#s2"><span lang="fa" dir="rtl">یک واژه و چهار پرسش</span><span lang="en">One word and four questions</span></a></li>
@@ -77,10 +85,7 @@
           <li><a href="#sources"><span lang="fa" dir="rtl">مرزها و منابع</span><span lang="en">Limits and sources</span></a></li>
         </ol>
       </nav>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div id="s1" class="pl pl-h"><p lang="fa" dir="rtl">ردّی بر شن</p><p lang="en">A trace on the sand</p></div>
         <div class="pl"><p lang="fa" dir="rtl">دو نفر کنار هم ایستاده‌اند و به شن نگاه می‌کنند.</p><p lang="en">Two people stand side by side, looking at the sand.</p></div>
         <div class="pl"><p lang="fa" dir="rtl">روی شن ردّ سُم اسبی مانده است. اسب رفته. باد هنوز نرسیده. چند فرورفتگی کوچک، به شکل هلال، پشت سر هم، تا جایی که چشم کار می‌کند.</p><p lang="en">In the sand is the track of a horse. The horse has gone. The wind has not yet come. A few small hollows, crescent-shaped, one behind another, as far as the eye can follow.</p></div>
@@ -214,12 +219,11 @@
         <div class="pl"><p lang="fa" dir="rtl"><b class="term">آنچه پژوهش می‌گوید</b>• گادامر جدایی معنا از حقیقت را نزد اسپینوزا نقد می‌کند؛ برخی این نقد را یک‌سویه می‌دانند<br>• پیوند هرمنوتیک با نام هرمس از نظر ریشه‌شناسی محل تردید است<br>• شلایرماخر تفسیر را هم دستوری می‌داند و هم روان‌شناختی<br>• پیوند معنا و نیرو از خوانش دلوز از نیچه می‌آید</p><p lang="en"><b class="term">What scholarship says</b>• Gadamer criticises Spinoza’s separation of meaning from truth; some find this criticism one-sided<br>• The link between hermeneutics and the name of Hermes is etymologically doubtful<br>• For Schleiermacher interpretation is both grammatical and psychological<br>• The link between meaning and force comes from Deleuze’s reading of Nietzsche</p></div>
         <div class="pl"><p lang="fa" dir="rtl"><b class="term">خوانش ما</b>• فصل دوازدهم رساله و تبصرهٔ «اخلاق» از روش فصل هفتم فراتر می‌روند<br>• نگهداری زبان به دست همگان، پیش‌درآمدی بر انبوهه است<br>• «معنا برخورد دو ردّ است»<br>• رساندن توانِ اسپینوزا به نیروی نیچه</p><p lang="en"><b class="term">Our reading</b>• Chapter 12 of the Treatise and the note in the Ethics go beyond the method of chapter 7<br>• The keeping of language by everyone is a prelude to the multitude<br>• “Meaning is the meeting of two traces”<br>• Bringing Spinoza’s power to Nietzsche’s force</p></div>
         <div class="pl"><p lang="fa" dir="rtl">نقل‌های اسپینوزا در متن، بازگویی فارسی از روی ترجمه‌های انگلیسی‌اند. اشاره به هایدگر («هستی و زمان»، بندهای ۳۲ تا ۳۴)، دریدا («امضا، رخداد، زمینه») و دلوز («نیچه و فلسفه»، فصل ۱) بازگویی است و از روی خود کتاب‌ها بازبینی نشده.</p><p lang="en">Spinoza is paraphrased in Persian from English translations. The references to Heidegger (Being and Time, §§ 32–34), Derrida (“Signature Event Context”) and Deleuze (Nietzsche and Philosophy, ch. 1) are paraphrases and have not been checked against the books themselves.</p></div>
-        <ul class="pp-links ls-more"><li><a href="https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/tpt07.htm"><b>Spinoza, Theological-Political Treatise, ch. 7</b><span lang="fa" dir="rtl">اسپینوزا، رسالهٔ الهیاتی ـ سیاسی، فصل ۷</span></a></li><li><a href="https://www.gutenberg.org/files/991/991-0.txt"><b>Spinoza, Theological-Political Treatise, ch. 12</b><span lang="fa" dir="rtl">اسپینوزا، رسالهٔ الهیاتی ـ سیاسی، فصل ۱۲</span></a></li><li><a href="https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/e2d.htm"><b>Spinoza, Ethics, Part II, props. 14–31</b><span lang="fa" dir="rtl">اسپینوزا، اخلاق، بخش دوم، قضایای ۱۴ تا ۳۱</span></a></li><li><a href="https://plato.stanford.edu/archives/sum2026/entries/hermeneutics/"><b>Stanford Encyclopedia of Philosophy, “Hermeneutics”</b><span lang="fa" dir="rtl">دانشنامهٔ فلسفهٔ استنفورد، مدخل هرمنوتیک</span></a></li><li><a href="https://revistas.ucm.es/index.php/INGE/article/download/INGE1010220125A/13748/14675"><b>“Gadamer versus Spinoza”, article in Spanish</b><span lang="fa" dir="rtl">مقالهٔ «گادامر در برابر اسپینوزا»، به اسپانیایی</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/tpt07.htm"><b lang="en">Spinoza, Theological-Political Treatise, ch. 7</b><span lang="fa" dir="rtl">اسپینوزا، رسالهٔ الهیاتی ـ سیاسی، فصل ۷</span></a></li><li><a href="https://www.gutenberg.org/files/991/991-0.txt"><b lang="en">Spinoza, Theological-Political Treatise, ch. 12</b><span lang="fa" dir="rtl">اسپینوزا، رسالهٔ الهیاتی ـ سیاسی، فصل ۱۲</span></a></li><li><a href="https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/e2d.htm"><b lang="en">Spinoza, Ethics, Part II, props. 14–31</b><span lang="fa" dir="rtl">اسپینوزا، اخلاق، بخش دوم، قضایای ۱۴ تا ۳۱</span></a></li><li><a href="https://plato.stanford.edu/archives/sum2026/entries/hermeneutics/"><b lang="en">Stanford Encyclopedia of Philosophy, “Hermeneutics”</b><span lang="fa" dir="rtl">دانشنامهٔ فلسفهٔ استنفورد، مدخل هرمنوتیک</span></a></li><li><a href="https://revistas.ucm.es/index.php/INGE/article/download/INGE1010220125A/13748/14675"><b lang="en">“Gadamer versus Spinoza”, article in Spanish</b><span lang="fa" dir="rtl">مقالهٔ «گادامر در برابر اسپینوزا»، به اسپانیایی</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>TEXT: RIRA. ENGLISH TRANSLATION: RIRA EDITORIAL</span><span lang="fa" dir="rtl">متن: ریرا. ترجمهٔ انگلیسی: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">TEXT: RIRA. ENGLISH TRANSLATION: RIRA EDITORIAL</span><span lang="fa" dir="rtl">متن: ریرا. ترجمهٔ انگلیسی: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lectures"><a class="text-link" href="course-from-meaning-to-force.html">ALL TWELVE LECTURES <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

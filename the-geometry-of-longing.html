@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,19 +56,15 @@
         <div class="section-kicker mono"><span>NOTEBOOK / POEM 04</span><span>FARSI · ENGLISH</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">هندسهٔ دلتنگی</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">ریاضیاتِ بودن، شمارهٔ ۲</p>
-        <h2 class="poem-en-title">The geometry of <em>longing.</em></h2>
-        <p class="essay-sub">The Mathematics of Being, II.</p>
+        <h2 class="poem-en-title" lang="en">The geometry of <em>longing.</em></h2>
+        <p class="essay-sub" lang="en">The Mathematics of Being, II.</p>
       </header>
 
       <figure class="essay-fig essay-hero">
         <img src="images/longing.jpg" width="828" height="545" alt="A narrow arcaded street in warm evening light, a cyclist far down the lane">
         <figcaption class="mono"><span>FIG. 01</span></figcaption>
       </figure>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl pl-mv"><p lang="fa" dir="rtl">حرکت اول: انحنای زمان</p><p lang="en">First movement: the curvature of time</p></div>
           <div class="pl"><p lang="fa" dir="rtl">دلتنگی،</p><p lang="en">Longing</p></div>
           <div class="pl"><p lang="fa" dir="rtl">خطی نیست</p><p lang="en">is not a line</p></div>
@@ -126,13 +131,13 @@
           <div class="pl"><p lang="fa" dir="rtl">زندگی نمی‌کنند.</p><p lang="en">in the same time.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">حتی وقتی کنار یکدیگرند،</p><p lang="en">Even when they are side by side,</p></div>
           <div class="pl"><p lang="fa" dir="rtl">هرکدام جهانی را تجربه می‌کنند</p><p lang="en">each experiences a world</p></div>
-          <div class="pl"><p lang="fa" dir="rtl">که با دیگری</p><p lang="en">that meets the other&#x27;s</p></div>
+          <div class="pl"><p lang="fa" dir="rtl">که با دیگری</p><p lang="en">that meets the other's</p></div>
           <div class="pl"><p lang="fa" dir="rtl">فقط در بعضی نقاط</p><p lang="en">only at certain points</p></div>
           <div class="pl"><p lang="fa" dir="rtl">تقاطع دارد.</p><p lang="en">of intersection.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">و عشق،</p><p lang="en">And love</p></div>
           <div class="pl"><p lang="fa" dir="rtl">شاید هنرِ ساختنِ همین تقاطع‌ها باشد.</p><p lang="en">may be the art of making these intersections.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">نه حذف فاصله،</p><p lang="en">Not erasing the distance,</p></div>
-          <div class="pl"><p lang="fa" dir="rtl">نه تصاحب جهانِ دیگری،</p><p lang="en">not possessing the other&#x27;s world,</p></div>
+          <div class="pl"><p lang="fa" dir="rtl">نه تصاحب جهانِ دیگری،</p><p lang="en">not possessing the other's world,</p></div>
           <div class="pl"><p lang="fa" dir="rtl">بلکه پدید آوردنِ فضایی</p><p lang="en">but bringing into being a space</p></div>
           <div class="pl"><p lang="fa" dir="rtl">که در آن</p><p lang="en">in which</p></div>
           <div class="pl"><p lang="fa" dir="rtl">دو جهان بتوانند</p><p lang="en">two worlds can</p></div>

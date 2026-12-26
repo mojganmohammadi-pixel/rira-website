@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,9 +56,9 @@
         <div class="section-kicker mono"><span>PHILOSOPHY / ESSAY 009</span><span>FARSI · ENGLISH · 25 MIN READ</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">بدنِ ناممکن</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">از آگاهی تجسم‌یافته تا هستی‌شناسیِ شدن</p>
-        <h2 class="poem-en-title">The impossible <em>body.</em></h2>
-        <p class="essay-sub">From embodied consciousness to an ontology of becoming.</p>
-        <p class="bi-kicker"><span lang="fa" dir="rtl">تأملی فلسفی دربارهٔ بدن، زمان، حافظه، حرکت و امکان</span><span>A philosophical reflection on the body, time, memory, movement and possibility</span></p>
+        <h2 class="poem-en-title" lang="en">The impossible <em>body.</em></h2>
+        <p class="essay-sub" lang="en">From embodied consciousness to an ontology of becoming.</p>
+        <p class="bi-kicker"><span lang="fa" dir="rtl">تأملی فلسفی دربارهٔ بدن، زمان، حافظه، حرکت و امکان</span><span lang="en">A philosophical reflection on the body, time, memory, movement and possibility</span></p>
       </header>
 
       <figure class="essay-fig essay-hero">
@@ -58,7 +67,7 @@
       </figure>
 
       <nav class="bi-toc" aria-label="Contents">
-        <p class="mono">CONTENTS · <span lang="fa" dir="rtl">فهرست</span></p>
+        <p class="mono"><span lang="en">CONTENTS</span> <span lang="fa" dir="rtl">فهرست</span></p>
         <ol>
           <li><a href="#abstract"><span lang="fa" dir="rtl">چکیده</span><span lang="en">Abstract</span></a></li>
           <li><a href="#s1"><span lang="fa" dir="rtl">۱. مقدمه: بدن، فراتر از یک موجودیت مادی</span><span lang="en">1. Introduction: the body, beyond a material entity</span></a></li>
@@ -79,11 +88,7 @@
           <li><a href="#refs"><span lang="fa" dir="rtl">منابع</span><span lang="en">References</span></a></li>
         </ol>
       </nav>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl pl-h" id="abstract"><p lang="fa" dir="rtl">چکیده</p><p lang="en">Abstract</p></div>
           <div class="pl"><p lang="fa" dir="rtl">بدن در سنت‌های فلسفی و علمی غالباً به‌مثابه موجودیتی مادی، محدود و قابل اندازه‌گیری در نظر گرفته شده است؛ موجودیتی که آگاهی در آن جای می‌گیرد و اراده از طریق آن به جهان عمل می‌کند. بااین‌حال، تجربهٔ زیسته و یافته‌های معاصر در علوم شناختی، عصب‌شناسی و مطالعات حرکت، تصویری پیچیده‌تر از بدن پیش روی ما قرار می‌دهند. بدن صرفاً موضوع تجربه نیست، بلکه یکی از شرایط بنیادین شکل‌گیری تجربه است. حافظه در آن رسوب می‌کند، زمان از طریق آن احساس می‌شود، حرکت به واسطهٔ آن امکان می‌یابد و رابطه با جهان در آن شکل می‌گیرد.</p><p lang="en">In philosophical and scientific traditions, the body has often been treated as a material, bounded and measurable entity: an entity in which consciousness resides and through which the will acts upon the world. Yet lived experience and contemporary findings in the cognitive sciences, neuroscience and movement studies offer a more complex picture. The body is not merely an object of experience; it is one of the fundamental conditions through which experience takes shape. Memory settles in it, time is felt through it, movement becomes possible by means of it, and our relation to the world is formed within it.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">این مقاله با تکیه بر پدیدارشناسی مرلوپونتی، فلسفهٔ زمان برگسون، اندیشهٔ اسپینوزا و مفهوم شدن در فلسفهٔ دلوز، بدن را نه به‌عنوان یک شیء ثابت، بلکه به‌مثابه فرایندی پویا، رابطه‌ای و زمانمند بررسی می‌کند. همچنین با بهره‌گیری از رویکردهای شناخت تجسم‌یافته و شناخت کنش‌مند، نسبت میان بدن و آگاهی را بازخوانی می‌کند. در این مسیر، مفهوم «بدن ناممکن» به معنای بدنی به کار می‌رود که نمی‌توان آن را به یک تعریف نهایی، مرز کالبدی یا مجموعه‌ای از کارکردهای زیستی فروکاست.</p><p lang="en">Drawing on Merleau-Ponty’s phenomenology, Bergson’s philosophy of time, the thought of Spinoza and the concept of becoming in Deleuze, this essay considers the body not as a fixed object but as a dynamic, relational and temporal process. It also draws on embodied and enactive approaches to cognition to reread the relation between body and consciousness. Along the way, the notion of “the impossible body” names a body that cannot be reduced to a final definition, an anatomical boundary or a set of biological functions.</p></div>
@@ -212,7 +217,7 @@
       <p class="poem-note mono">Translated from the Persian original</p>
 
       <section class="bi-refs" id="refs">
-        <h3 class="mono">REFERENCES · <span lang="fa" dir="rtl">منابع</span></h3>
+        <h3 class="mono"><span lang="en">REFERENCES</span> <span lang="fa" dir="rtl">منابع</span></h3>
         <ol>
           <li>Bergson, H. (1911). <i>Matter and memory</i> (N. M. Paul &amp; W. S. Palmer, Trans.). George Allen &amp; Unwin. (Original work published 1896)</li>
           <li>Clark, A., &amp; Chalmers, D. (1998). The extended mind. <i>Analysis, 58</i>(1), 7–19. <a href="https://doi.org/10.1093/analys/58.1.7">https://doi.org/10.1093/analys/58.1.7</a></li>

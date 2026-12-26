@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -45,24 +54,24 @@
   <main id="top">
     <article class="person school">
       <header class="pp-head">
-        <div class="section-kicker mono"><span><a href="school.html">← RIRA SCHOOL</a></span><span>THEATRE · BEGINNER <i lang="fa" dir="rtl">مبتدی</i> · FREE</span></div>
-        <h1>The empty <em>stage.</em></h1>
+        <div class="section-kicker mono"><span><a href="school.html">← RIRA SCHOOL</a></span><span><span lang="en">THEATRE · BEGINNER</span> <i lang="fa" dir="rtl">مبتدی</i> · FREE</span></div>
+        <h1 lang="en">The empty <em>stage.</em></h1>
         <p class="pp-fa" lang="fa" dir="rtl">صحنهٔ خالی</p>
-        <p class="sc-lede"><span>Four lessons for someone who has never been on a stage.</span><span lang="fa" dir="rtl">چهار درس برای کسی که هنوز روی صحنه نرفته است</span></p>
+        <p class="sc-lede"><span lang="en">Four lessons for someone who has never been on a stage.</span><span lang="fa" dir="rtl">چهار درس برای کسی که هنوز روی صحنه نرفته است</span></p>
       </header>
-      <section class="pp-sec sc-intro"><div class="pp-bi"><p>Take away the curtain, the lights, the costumes and the set. What is left? This course begins there. We will see that theatre is made with very little: a space, a body, something a person wants, and the silence that falls between words.</p><p lang="fa" dir="rtl">پرده، نورافکن، لباس و دکور را بردارید. چه می‌ماند؟ این دوره از همین‌جا آغاز می‌شود. می‌بینیم که تئاتر با چیزهای کمی ساخته می‌شود: یک فضا، یک بدن، چیزی که کسی می‌خواهد، و سکوتی که میان کلمه‌ها می‌افتد.</p></div><div class="pp-bi"><p>You do not have to be an actor or to have seen many plays. The exercises can be done at home, alone or with a friend. Each lesson has a short text from RIRA and one film to watch.</p><p lang="fa" dir="rtl">لازم نیست بازیگر باشید یا نمایش زیادی دیده باشید. تمرین‌ها در خانه انجام می‌شوند، تنها یا با یک دوست. هر درس یک متن کوتاه از ریرا دارد و یک فیلم برای دیدن.</p></div>
-        <a class="sc-start mono" href="theatre-1-the-empty-space.html">BEGIN LESSON 1 · <span lang="fa" dir="rtl">شروع درس ۱</span> <span>↗</span></a>
-        <p class="sc-free"><span>This course is free, with no sign-up.</span><span lang="fa" dir="rtl">این دوره رایگان است و ثبت‌نام نمی‌خواهد.</span></p></section>
-      <section class="pp-sec"><div class="pp-k mono"><span>I</span>LESSONS <i lang="fa" dir="rtl">درس‌ها</i></div>
+      <section class="pp-sec sc-intro"><div class="pp-bi"><p lang="en">Take away the curtain, the lights, the costumes and the set. What is left? This course begins there. We will see that theatre is made with very little: a space, a body, something a person wants, and the silence that falls between words.</p><p lang="fa" dir="rtl">پرده، نورافکن، لباس و دکور را بردارید. چه می‌ماند؟ این دوره از همین‌جا آغاز می‌شود. می‌بینیم که تئاتر با چیزهای کمی ساخته می‌شود: یک فضا، یک بدن، چیزی که کسی می‌خواهد، و سکوتی که میان کلمه‌ها می‌افتد.</p></div><div class="pp-bi"><p lang="en">You do not have to be an actor or to have seen many plays. The exercises can be done at home, alone or with a friend. Each lesson has a short text from RIRA and one film to watch.</p><p lang="fa" dir="rtl">لازم نیست بازیگر باشید یا نمایش زیادی دیده باشید. تمرین‌ها در خانه انجام می‌شوند، تنها یا با یک دوست. هر درس یک متن کوتاه از ریرا دارد و یک فیلم برای دیدن.</p></div>
+        <a class="sc-start mono" href="theatre-1-the-empty-space.html"><span lang="en">BEGIN LESSON 1</span> <span lang="fa" dir="rtl">شروع درس ۱</span> <span>↗</span></a>
+        <p class="sc-free"><span lang="en">This course is free, with no sign-up.</span><span lang="fa" dir="rtl">این دوره رایگان است و ثبت‌نام نمی‌خواهد.</span></p></section>
+      <section class="pp-sec"><div class="pp-k mono"><span>I</span><span lang="en">LESSONS</span> <i lang="fa" dir="rtl">درس‌ها</i></div>
       <ol class="sc-lessons">
-        <li><a href="theatre-1-the-empty-space.html"><span class="mono">01</span><img src="images/opening-night.jpg" alt="" loading="lazy"><div><b>The empty space</b><p>At what moment does theatre begin?</p></div><div lang="fa" dir="rtl"><b>فضای خالی</b><p>تئاتر از چه لحظه‌ای شروع می‌شود؟</p></div><i></i></a></li>
-        <li><a href="theatre-2-body-before-words.html"><span class="mono">02</span><img src="images/body-world-light.jpg" alt="" loading="lazy"><div><b>The body before words</b><p>What has the audience understood before the first line?</p></div><div lang="fa" dir="rtl"><b>بدن پیش از کلمه</b><p>پیش از اولین جمله، تماشاگر چه چیزی را فهمیده است؟</p></div><i></i></a></li>
-        <li><a href="theatre-3-what-they-want.html"><span class="mono">03</span><img src="images/solitude-smoke.jpg" alt="" loading="lazy"><div><b>What they want and do not say</b><p>Why do people on stage talk about the weather?</p></div><div lang="fa" dir="rtl"><b>آن‌چه می‌خواهند و نمی‌گویند</b><p>چرا آدم‌ها روی صحنه از هوا حرف می‌زنند؟</p></div><i></i></a></li>
-        <li><a href="theatre-4-silence.html"><span class="mono">04</span><img src="images/the-suspension-of-form.jpg" alt="" loading="lazy"><div><b>Silence on stage</b><p>When no one speaks, what is happening?</p></div><div lang="fa" dir="rtl"><b>سکوت روی صحنه</b><p>وقتی کسی حرف نمی‌زند، چه چیزی اتفاق می‌افتد؟</p></div><i></i></a></li>
+        <li><a href="theatre-1-the-empty-space.html"><span class="mono">01</span><img src="images/opening-night.jpg" alt="" loading="lazy"><div lang="en"><b>The empty space</b><p>At what moment does theatre begin?</p></div><div lang="fa" dir="rtl"><b>فضای خالی</b><p>تئاتر از چه لحظه‌ای شروع می‌شود؟</p></div><i></i></a></li>
+        <li><a href="theatre-2-body-before-words.html"><span class="mono">02</span><img src="images/body-world-light.jpg" alt="" loading="lazy"><div lang="en"><b>The body before words</b><p>What has the audience understood before the first line?</p></div><div lang="fa" dir="rtl"><b>بدن پیش از کلمه</b><p>پیش از اولین جمله، تماشاگر چه چیزی را فهمیده است؟</p></div><i></i></a></li>
+        <li><a href="theatre-3-what-they-want.html"><span class="mono">03</span><img src="images/solitude-smoke.jpg" alt="" loading="lazy"><div lang="en"><b>What they want and do not say</b><p>Why do people on stage talk about the weather?</p></div><div lang="fa" dir="rtl"><b>آن‌چه می‌خواهند و نمی‌گویند</b><p>چرا آدم‌ها روی صحنه از هوا حرف می‌زنند؟</p></div><i></i></a></li>
+        <li><a href="theatre-4-silence.html"><span class="mono">04</span><img src="images/the-suspension-of-form.jpg" alt="" loading="lazy"><div lang="en"><b>Silence on stage</b><p>When no one speaks, what is happening?</p></div><div lang="fa" dir="rtl"><b>سکوت روی صحنه</b><p>وقتی کسی حرف نمی‌زند، چه چیزی اتفاق می‌افتد؟</p></div><i></i></a></li>
       </ol></section>
-      <section class="pp-sec"><div class="pp-k mono"><span>II</span>HOW IT WORKS <i lang="fa" dir="rtl">روش کار</i></div>
-      <ul class="sc-how"><li><h3>Order <span lang="fa" dir="rtl">ترتیب</span></h3><p lang="fa" dir="rtl">از درس ۱ شروع کنید. تمرین آخر همهٔ درس‌ها را کنار هم می‌گذارد.</p><p>Begin with lesson 1. The last exercise brings all the lessons together.</p></li><li><h3>Time <span lang="fa" dir="rtl">زمان</span></h3><p lang="fa" dir="rtl">هر درس حدود یک ساعت است، بدون زمان دیدن فیلم.</p><p>Each lesson takes about an hour, not counting the film.</p></li><li><h3>Tools <span lang="fa" dir="rtl">ابزار</span></h3><p lang="fa" dir="rtl">یک اتاق، یک صندلی و یک دفترچه. فیلم‌ها روی این سایت نیستند.</p><p>A room, a chair and a notebook. The films are not hosted on this site.</p></li><li><h3>Cost <span lang="fa" dir="rtl">هزینه</span></h3><p lang="fa" dir="rtl">رایگان و بدون ثبت‌نام. این دوره مدرک رسمی ندارد.</p><p>Free, with no sign-up. The course gives no formal certificate.</p></li></ul></section>
-      <p class="pp-note mono">ESSAYS BY RIRA. LESSON NOTES BY RIRA EDITORIAL. <span lang="fa" dir="rtl">جستارها از ریرا، یادداشت‌های درس از تحریریهٔ ریرا.</span></p>
+      <section class="pp-sec"><div class="pp-k mono"><span>II</span><span lang="en">HOW IT WORKS</span> <i lang="fa" dir="rtl">روش کار</i></div>
+      <ul class="sc-how"><li><h3><span lang="en">Order</span> <span lang="fa" dir="rtl">ترتیب</span></h3><p lang="fa" dir="rtl">از درس ۱ شروع کنید. تمرین آخر همهٔ درس‌ها را کنار هم می‌گذارد.</p><p lang="en">Begin with lesson 1. The last exercise brings all the lessons together.</p></li><li><h3><span lang="en">Time</span> <span lang="fa" dir="rtl">زمان</span></h3><p lang="fa" dir="rtl">هر درس حدود یک ساعت است، بدون زمان دیدن فیلم.</p><p lang="en">Each lesson takes about an hour, not counting the film.</p></li><li><h3><span lang="en">Tools</span> <span lang="fa" dir="rtl">ابزار</span></h3><p lang="fa" dir="rtl">یک اتاق، یک صندلی و یک دفترچه. فیلم‌ها روی این سایت نیستند.</p><p lang="en">A room, a chair and a notebook. The films are not hosted on this site.</p></li><li><h3><span lang="en">Cost</span> <span lang="fa" dir="rtl">هزینه</span></h3><p lang="fa" dir="rtl">رایگان و بدون ثبت‌نام. این دوره مدرک رسمی ندارد.</p><p lang="en">Free, with no sign-up. The course gives no formal certificate.</p></li></ul></section>
+      <p class="pp-note mono"><span lang="en">ESSAYS BY RIRA. LESSON NOTES BY RIRA EDITORIAL.</span> <span lang="fa" dir="rtl">جستارها از ریرا، یادداشت‌های درس از تحریریهٔ ریرا.</span></p>
     </article>
   </main>
 

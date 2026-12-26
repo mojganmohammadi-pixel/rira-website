@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-the-empty-stage.html">THE EMPTY STAGE</a></span><span>LESSON 04 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-current=page aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-current="page" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">سکوت روی صحنه</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">وقتی کسی حرف نمی‌زند، چه چیزی اتفاق می‌افتد؟</p>
-        <h2 class="poem-en-title">Silence <em>on stage.</em></h2>
-        <p class="essay-sub">When no one speaks, what is happening?</p>
+        <h2 class="poem-en-title" lang="en">Silence <em>on stage.</em></h2>
+        <p class="essay-sub" lang="en">When no one speaks, what is happening?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/the-suspension-of-form.jpg" alt="A person in a long coat stands alone at a railing under a heavy sky">
         <figcaption class="mono"><span>LESSON 04</span><span>FROM “THE SUSPENSION OF FORM”</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">سکوتِ روی صحنه جای خالی میان دو جمله نیست. خودش اتفاق است. در درس آخر به سکوت گوش می‌دهیم، با ساموئل بکت، و بعد فضا، بدن، خواسته و سکوت را در یک اجرای کوتاه کنار هم می‌گذاریم.</p><p lang="en">Silence on a stage is not a gap between two lines. It is an event. In this last lesson we listen to silence with Samuel Beckett, and then bring space, body, want and silence together in one short performance.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">این متن از تحریریهٔ ریراست و باید اجرایش کنید، نه فقط بخوانید. دستکم سه بخش اول را انجام بدهید.</p><p lang="en">This text is by RIRA Editorial, and it is meant to be performed, not only read. Do at least the first three parts.</p></div>
-        <a class="ls-essay" href="a-score-for-one-listener.html"><span class="mono">RIRA EDITORIAL · 2 MIN</span><b>A score for one listener</b><i lang="fa" dir="rtl">پارتیتور برای یک شنونده</i><em>↗</em></a>
+        <a class="ls-essay" href="a-score-for-one-listener.html"><span class="mono">RIRA EDITORIAL · 2 MIN</span><b lang="en">A score for one listener</b><i lang="fa" dir="rtl">پارتیتور برای یک شنونده</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«منتظرِ صدایی بمان که نمی‌آید. ببین که انتظار هم صدای خودش را دارد.»</p><p lang="en">“Wait for a sound that is not coming. Notice that waiting has a sound of its own.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«آرام‌ترین صدای اتاق را پیدا کن.»</p><p lang="en">“Find the quietest sound in the room.”</p></div>
         <div id="sources" class="pl pl-h"><p lang="fa" dir="rtl">چه کسی چه می‌گوید</p><p lang="en">Who says what</p></div>
@@ -87,12 +93,11 @@
         <div class="pl pl-no"><p lang="fa" dir="rtl"><b class="no">۳</b>آن را برای یک نفر اجرا کنید. بعد فقط یک چیز بپرسید: در آن بیست ثانیه چه اتفاقی افتاد؟</p><p lang="en"><b class="no">3</b>Perform it for one person. Then ask only one thing: what happened in those twenty seconds?</p></div>
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
-        <ul class="pp-links ls-more"><li><a href="lesson-3-opening-night.html"><b>Opening night, an intermediate cinema lesson</b><span lang="fa" dir="rtl">درس «شب افتتاحیه»، دورهٔ سینما، سطح متوسط</span></a></li><li><a href="the-suspension-of-form.html"><b>The suspension of form, a poem</b><span lang="fa" dir="rtl">شعرِ «تعلیقِ فرم»</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="lesson-3-opening-night.html"><b lang="en">Opening night, an intermediate cinema lesson</b><span lang="fa" dir="rtl">درس «شب افتتاحیه»، دورهٔ سینما، سطح متوسط</span></a></li><li><a href="the-suspension-of-form.html"><b lang="en">The suspension of form, a poem</b><span lang="fa" dir="rtl">شعرِ «تعلیقِ فرم»</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="theatre-3-what-they-want.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-the-empty-stage.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="school.html">RIRA SCHOOL <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

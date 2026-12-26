@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,19 +56,15 @@
         <div class="section-kicker mono"><span>NOTEBOOK / POEM 07</span><span>FARSI · ENGLISH</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">ناپیوستگیِ حقیقت</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">ریاضیاتِ بودن، شمارهٔ ۸</p>
-        <h2 class="poem-en-title">The discontinuity of <em>truth.</em></h2>
-        <p class="essay-sub">The Mathematics of Being, VIII.</p>
+        <h2 class="poem-en-title" lang="en">The discontinuity of <em>truth.</em></h2>
+        <p class="essay-sub" lang="en">The Mathematics of Being, VIII.</p>
       </header>
 
       <figure class="essay-fig essay-hero">
         <img src="images/the-discontinuity-of-truth.jpg" width="828" height="1033" alt="A man crossing a wet city avenue at night between tall buildings">
         <figcaption class="mono"><span>FIG. 01</span></figcaption>
       </figure>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl"><p lang="fa" dir="rtl">حقیقت،</p><p lang="en">Truth</p></div>
           <div class="pl"><p lang="fa" dir="rtl">تابعی پیوسته نیست.</p><p lang="en">is not a continuous function.</p></div>
           <div class="pl-gap" aria-hidden="true"></div>
@@ -79,7 +84,7 @@
           <div class="pl"><p lang="fa" dir="rtl">نه در تداوم‌ها.</p><p lang="en">not in continuities.</p></div>
           <div class="pl-gap" aria-hidden="true"></div>
           <div class="pl"><p lang="fa" dir="rtl">برای همین است</p><p lang="en">That is why</p></div>
-          <div class="pl"><p lang="fa" dir="rtl">که خودِ واقعیِ آدم‌ها</p><p lang="en">people&#x27;s true selves</p></div>
+          <div class="pl"><p lang="fa" dir="rtl">که خودِ واقعیِ آدم‌ها</p><p lang="en">people's true selves</p></div>
           <div class="pl"><p lang="fa" dir="rtl">بیشتر در بحران‌ها دیده می‌شود</p><p lang="en">are seen more in crises</p></div>
           <div class="pl"><p lang="fa" dir="rtl">تا در روزهای عادی.</p><p lang="en">than on ordinary days.</p></div>
       </div>

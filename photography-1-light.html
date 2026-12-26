@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-light-on-a-wall.html">LIGHT ON A WALL</a></span><span>LESSON 01 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="photography-1-light.html" aria-current=page aria-label="Lesson 1">01</a><a href="photography-2-the-frame.html" aria-label="Lesson 2">02</a><a href="photography-3-the-moment.html" aria-label="Lesson 3">03</a><a href="photography-4-the-everyday.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="photography-1-light.html" aria-current="page" aria-label="Lesson 1">01</a><a href="photography-2-the-frame.html" aria-label="Lesson 2">02</a><a href="photography-3-the-moment.html" aria-label="Lesson 3">03</a><a href="photography-4-the-everyday.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">نور</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">اگر هیچ اتفاقی نیفتد، از چه می‌شود عکس گرفت؟</p>
-        <h2 class="poem-en-title">Light <em>first.</em></h2>
-        <p class="essay-sub">If nothing happens, what is there to photograph?</p>
+        <h2 class="poem-en-title" lang="en">Light <em>first.</em></h2>
+        <p class="essay-sub" lang="en">If nothing happens, what is there to photograph?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/memory-room.jpg" alt="Sunlight from a window falls across the wall of an empty room with one chair">
         <figcaption class="mono"><span>LESSON 01</span><span>FROM “THE ARCHITECTURE OF MEMORY”</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">معمولاً از چیزها عکس می‌گیریم: یک آدم، یک غذا، یک منظره. در این درس یاد می‌گیریم اول نور را ببینیم. تا پایان درس می‌توانید بگویید نور یک عکس از کجا می‌آید، نرم است یا سخت، و با صحنه چه می‌کند.</p><p lang="en">We usually photograph things: a person, a meal, a view. In this lesson we learn to see the light first. By the end you will be able to say where the light in a photograph comes from, whether it is soft or hard, and what it does to the scene.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">جستار کوتاه است. یک بار بخوانید و زیر هر جمله‌ای که در آن نور هست خط بکشید. این جستار به انگلیسی است؛ ترجمهٔ جمله‌های زیر از تحریریهٔ ریراست.</p><p lang="en">The essay is short. Read it once and underline every sentence that has light in it. The essay is in English. The Persian lines below are translated by RIRA Editorial.</p></div>
-        <a class="ls-essay" href="the-infinite-present.html"><span class="mono">ESSAY 003 · 2 MIN</span><b>The infinite present</b><i lang="fa" dir="rtl">اکنونِ بی‌پایان</i><em>↗</em></a>
+        <a class="ls-essay" href="the-infinite-present.html"><span class="mono">ESSAY 003 · 2 MIN</span><b lang="en">The infinite present</b><i lang="fa" dir="rtl">اکنونِ بی‌پایان</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«حرکت آهستهٔ نور در اتاقی خالی.»</p><p lang="en">“The slow movement of light across an empty room.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«به نظر می‌رسد هیچ اتفاقی نمی‌افتد، و با این حال همه‌چیز در حال تغییر است.»</p><p lang="en">“Nothing appears to happen, yet everything is changing.”</p></div>
         <div id="concepts" class="pl pl-h"><p lang="fa" dir="rtl">سه مفهوم</p><p lang="en">Three concepts</p></div>
@@ -85,12 +91,11 @@
         <div class="pl pl-no"><p lang="fa" dir="rtl"><b class="no">۳</b>عکس‌ها را به ترتیب کنار هم بگذارید و زیر هر کدام یک کلمه برای نورش بنویسید.</p><p lang="en"><b class="no">3</b>Put the pictures side by side in order and write one word under each for its light.</p></div>
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
-        <ul class="pp-links ls-more"><li><a href="the-architecture-of-memory.html"><b>The architecture of memory, an essay</b><span lang="fa" dir="rtl">جستارِ «معماری حافظه»</span></a></li><li><a href="https://www.moma.org/collection/works/51054"><b>The Window of My Studio at MoMA</b><span lang="fa" dir="rtl">پنجرهٔ کارگاه من، یوزف سودک، در موزهٔ MoMA</span></a></li><li><a href="https://noma.org/object-lesson-the-window-of-my-studio-by-josef-sudek/"><b>On the series, New Orleans Museum of Art</b><span lang="fa" dir="rtl">نوشته‌ای دربارهٔ این مجموعه، موزهٔ هنر نیواورلئان</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="the-architecture-of-memory.html"><b lang="en">The architecture of memory, an essay</b><span lang="fa" dir="rtl">جستارِ «معماری حافظه»</span></a></li><li><a href="https://www.moma.org/collection/works/51054"><b lang="en">The Window of My Studio at MoMA</b><span lang="fa" dir="rtl">پنجرهٔ کارگاه من، یوزف سودک، در موزهٔ MoMA</span></a></li><li><a href="https://noma.org/object-lesson-the-window-of-my-studio-by-josef-sudek/"><b lang="en">On the series, New Orleans Museum of Art</b><span lang="fa" dir="rtl">نوشته‌ای دربارهٔ این مجموعه، موزهٔ هنر نیواورلئان</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="course-light-on-a-wall.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="photography-2-the-frame.html">LESSON 02: THE FRAME, AND OUTSIDE IT <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,14 +55,10 @@
       <header class="essay-head">
         <div class="section-kicker mono"><span>CINEMA / A SCREENPLAY</span><span>FARSI · ENGLISH</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">فیلم‌نامه برای فیلمی که داستان ندارد</h1>
-        <h2 class="poem-en-title">A screenplay for a film without a <em>story.</em></h2>
-        <p class="essay-sub">RIRA Editorial · <span lang="fa" dir="rtl">تحریریهٔ ریرا</span></p>
+        <h2 class="poem-en-title" lang="en">A screenplay for a film without a <em>story.</em></h2>
+        <p class="essay-sub"><span lang="en">RIRA Editorial</span> <span lang="fa" dir="rtl">تحریریهٔ ریرا</span></p>
       </header>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl pl-mv"><p lang="fa" dir="rtl">۱. داخلی. آشپزخانه. عصر</p><p lang="en">1. INT. KITCHEN. LATE AFTERNOON</p></div>
           <div class="pl"><p lang="fa" dir="rtl">یک پنجره. نور با سرعتِ عقربهٔ دقیقه‌شمار از روی میز می‌گذرد. کسی وارد نمی‌شود.</p><p lang="en">A window. Light moves across the table at the speed of a minute hand. Nobody enters.</p></div>
           <div class="pl-gap" aria-hidden="true"></div>
