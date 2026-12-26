@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,19 +56,15 @@
         <div class="section-kicker mono"><span>CINEMA / ESSAY 011</span><span>FARSI · ENGLISH · 07 MIN READ</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">شبی که بدن از نقش خود بیرون می‌آید</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">تأملی دربارهٔ فیلم <i lang="en" dir="ltr">Opening Night</i> ساختهٔ جان کاساوتیس، ۱۹۷۷</p>
-        <h2 class="poem-en-title">The night the body steps out of <em>its role.</em></h2>
-        <p class="essay-sub">A reflection on John Cassavetes’ <i>Opening Night</i>, 1977.</p>
+        <h2 class="poem-en-title" lang="en">The night the body steps out of <em>its role.</em></h2>
+        <p class="essay-sub" lang="en">A reflection on John Cassavetes’ <i>Opening Night</i>, 1977.</p>
       </header>
 
       <figure class="essay-fig essay-hero">
         <img src="images/opening-night.jpg" width="1400" height="935" alt="A closed red theatre curtain above an empty stage">
         <figcaption class="mono"><span>FIG. 01</span><span>PHOTO: ROB LAUGHTER / UNSPLASH</span></figcaption>
       </figure>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl"><p lang="fa" dir="rtl">گاهی انسان روی صحنه می‌رود تا شخص دیگری باشد، اما درست در همان لحظه، با دشوارترین بخش وجود خودش روبه‌رو می‌شود.</p><p lang="en">Sometimes a person steps onto a stage to become someone else, and in that very moment comes face to face with the hardest part of their own existence.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">در فیلم <i lang="en" dir="ltr">Opening Night</i>، جان کاساوتیس ما را به جهانی می‌برد که در آن مرز میان زندگی و نمایش، میان نقش و هویت، و میان بدن بازیگر و بدن شخصیت به‌تدریج ناپایدار می‌شود. میرتل گوردون، بازیگری شناخته‌شده با بازی جینا رولندز، در آستانهٔ اجرای نمایشی تازه قرار دارد. اما آنچه روی صحنه اتفاق می‌افتد، فقط تمرین برای ایفای یک نقش نیست. میرتل با چیزی مواجه شده که نمی‌تواند به‌آسانی آن را بازی کند یا از آن فاصله بگیرد: گذر زمان، تغییر بدن و اضطراب از دست دادن تصویری که سال‌ها از خود ساخته است.</p><p lang="en">In <i>Opening Night</i>, John Cassavetes takes us into a world where the line between life and performance, between role and identity, and between the body of the actor and the body of the character slowly becomes unstable. Myrtle Gordon, a celebrated actress played by Gena Rowlands, is on the threshold of a new play. But what happens on stage is not only rehearsal for a part. Myrtle has met something she cannot easily act or keep at a distance: the passing of time, the changing of the body, and the fear of losing an image of herself she has built over many years.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">او قرار است زنی را بازی کند که با پیری و زوال جوانی مواجه شده است، اما مسئله به‌سادگی در محدودهٔ یک شخصیت نمایشی باقی نمی‌ماند. نقش به زندگی او نزدیک می‌شود، یا شاید زندگی او دیگر نمی‌تواند از نقش فاصله بگیرد.</p><p lang="en">She is to play a woman facing age and the fading of youth, but the problem does not stay neatly inside a stage character. The role comes closer to her life, or perhaps her life can no longer keep its distance from the role.</p></div>

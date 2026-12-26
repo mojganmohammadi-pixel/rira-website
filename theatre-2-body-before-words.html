@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-the-empty-stage.html">THE EMPTY STAGE</a></span><span>LESSON 02 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-current=page aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="theatre-1-the-empty-space.html" aria-label="Lesson 1">01</a><a href="theatre-2-body-before-words.html" aria-current="page" aria-label="Lesson 2">02</a><a href="theatre-3-what-they-want.html" aria-label="Lesson 3">03</a><a href="theatre-4-silence.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">بدن پیش از کلمه</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">پیش از اولین جمله، تماشاگر چه چیزی را فهمیده است؟</p>
-        <h2 class="poem-en-title">The body <em>before words.</em></h2>
-        <p class="essay-sub">What has the audience understood before the first line?</p>
+        <h2 class="poem-en-title" lang="en">The body <em>before words.</em></h2>
+        <p class="essay-sub" lang="en">What has the audience understood before the first line?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/body-world-light.jpg" alt="A small figure walks toward a shaft of light in a concrete hall">
         <figcaption class="mono"><span>LESSON 02</span><span>FROM “THE BODY AND THE WORLD”</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">بازیگر پیش از آنکه حرف بزند دیده می‌شود: چطور ایستاده، کجا را نگاه می‌کند، نفسش کجاست. در این درس کلمه‌ها را کنار می‌گذاریم و به بدن و صدا گوش می‌دهیم.</p><p lang="en">An actor is seen before speaking: how they stand, where they look, where their breath is. In this lesson we put words aside and listen to the body and the voice.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">جستار را یک بار با صدای بلند بخوانید و ببینید صدایتان کجا آرام می‌شود. این جستار به انگلیسی است؛ ترجمهٔ جمله‌های زیر از تحریریهٔ ریراست.</p><p lang="en">Read the essay once aloud and notice where your voice slows down. The essay is in English. The Persian lines below are translated by RIRA Editorial.</p></div>
-        <a class="ls-essay" href="the-body-and-the-world.html"><span class="mono">ESSAY 004 · 2 MIN</span><b>The body and the world</b><i lang="fa" dir="rtl">بدن و جهان</i><em>↗</em></a>
+        <a class="ls-essay" href="the-body-and-the-world.html"><span class="mono">ESSAY 004 · 2 MIN</span><b lang="en">The body and the world</b><i lang="fa" dir="rtl">بدن و جهان</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«پیش از آنکه حسی را نام ببریم، چیزی ما را لمس کرده است.»</p><p lang="en">“Before we name a sensation, something has touched us.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«بدن به شکلی دیگر از زبان به یاد می‌آورد.»</p><p lang="en">“The body remembers differently from language.”</p></div>
         <div id="concepts" class="pl pl-h"><p lang="fa" dir="rtl">سه مفهوم</p><p lang="en">Three concepts</p></div>
@@ -85,12 +91,11 @@
         <div class="pl pl-no"><p lang="fa" dir="rtl"><b class="no">۳</b>ضبط کنید و برای کسی پخش کنید. کدام‌ها را درست حدس زد؟ در کدام بدن به کمک صدا آمد؟</p><p lang="en"><b class="no">3</b>Record it and play it to someone. Which did they guess? Where did the body help the voice?</p></div>
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
-        <ul class="pp-links ls-more"><li><a href="lesson-1-the-impossible-body.html"><b>The impossible body, a cinema lesson</b><span lang="fa" dir="rtl">درس «بدنِ ناممکن»، دورهٔ سینما</span></a></li><li><a href="maurice-merleau-ponty.html"><b>Maurice Merleau-Ponty in the Archive</b><span lang="fa" dir="rtl">موریس مرلوپونتی در آرشیو</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="lesson-1-the-impossible-body.html"><b lang="en">The impossible body, a cinema lesson</b><span lang="fa" dir="rtl">درس «بدنِ ناممکن»، دورهٔ سینما</span></a></li><li><a href="maurice-merleau-ponty.html"><b lang="en">Maurice Merleau-Ponty in the Archive</b><span lang="fa" dir="rtl">موریس مرلوپونتی در آرشیو</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="theatre-1-the-empty-space.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-the-empty-stage.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="theatre-3-what-they-want.html">LESSON 03: WHAT THEY WANT AND DO NOT SAY <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

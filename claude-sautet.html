@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,9 +56,9 @@
         <div class="section-kicker mono"><span>CINEMA / ESSAY 013</span><span>FARSI · ENGLISH · 7 MIN READ</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">کلود سوته</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">فاصلهٔ میان دو جهان</p>
-        <h2 class="poem-en-title">Claude <em>Sautet.</em></h2>
-        <p class="essay-sub">The distance between two worlds.</p>
-        <p class="bi-kicker"><span lang="fa" dir="rtl">تحریریهٔ ریرا، بر پایهٔ طرح و اندیشه‌های ریرا</span><span>RIRA Editorial, after an outline and ideas by RIRA</span></p>
+        <h2 class="poem-en-title" lang="en">Claude <em>Sautet.</em></h2>
+        <p class="essay-sub" lang="en">The distance between two worlds.</p>
+        <p class="bi-kicker"><span lang="fa" dir="rtl">تحریریهٔ ریرا، بر پایهٔ طرح و اندیشه‌های ریرا</span><span lang="en">RIRA Editorial, after an outline and ideas by RIRA</span></p>
       </header>
 
       <figure class="essay-fig essay-hero">
@@ -58,7 +67,7 @@
       </figure>
 
       <nav class="bi-toc" aria-label="Contents">
-        <p class="mono">CONTENTS · <span lang="fa" dir="rtl">فهرست</span></p>
+        <p class="mono"><span lang="en">CONTENTS</span> <span lang="fa" dir="rtl">فهرست</span></p>
         <ol>
           <li><a href="#s1"><span lang="fa" dir="rtl">چیزهای زندگی: نامه‌ای که دیر رسید</span><span lang="en">The Things of Life: the letter that came too late</span></a></li>
           <li><a href="#s2"><span lang="fa" dir="rtl">سزار و روزالی: آن‌که رفت و برگشت</span><span lang="en">César and Rosalie: the one who left and came back</span></a></li>
@@ -70,11 +79,7 @@
           <li><a href="#refs"><span lang="fa" dir="rtl">منابع</span><span lang="en">Sources</span></a></li>
         </ol>
       </nav>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl pl-quote"><p lang="fa" dir="rtl">«شاید تنهایی، نبودن دیگری نباشد؛ شاید ناتوانی ما در عبور از فاصله‌ای باشد که میان دو جهان انسانی وجود دارد.»</p><p lang="en">“Perhaps solitude is not the absence of the other; perhaps it is our inability to cross the distance that exists between two human worlds.”</p></div>
           <div class="pl"><p lang="fa" dir="rtl">در فیلم‌های کلود سوته کسی رو به آسمان حرف نمی‌زند. آدم‌ها سر میز می‌نشینند، سیگار می‌کشند، دیر می‌رسند، حرف هم را قطع می‌کنند. تارکوفسکی و بلا تار فلسفه را در سکوت‌های متافیزیکی و تصویرهای رازآلود می‌جویند. سوته آن را میان دو صندلی پیدا می‌کند.</p><p lang="en">In Claude Sautet’s films nobody speaks to the sky. People sit at tables, smoke, arrive late, interrupt each other. Tarkovsky and Béla Tarr look for philosophy in metaphysical silences and mysterious images. Sautet finds it between two chairs.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">سینمای او را می‌توان سینمای اخلاقِ رابطه‌ها نامید. اخلاق در این‌جا فهرست باید و نباید نیست. یک پرسش است که در هر فیلم به شکلی برمی‌گردد: با کسی که هرگز کاملاً نمی‌شناسمش، چطور باید زندگی کنم؟</p><p lang="en">His cinema could be called a cinema of the ethics of relationships. Ethics here is not a list of dos and don’ts. It is a question that returns in every film in a new form: how should I live with someone I will never fully know?</p></div>
@@ -120,7 +125,7 @@
           <div class="pl pl-kw"><p lang="fa" dir="rtl">تحریریهٔ ریرا، بر پایهٔ طرح و اندیشه‌های ریرا</p><p lang="en">RIRA Editorial, after an outline and ideas by RIRA</p></div>
       </div>
       <section class="bi-refs" id="refs">
-        <h3 class="mono">SOURCES · <span lang="fa" dir="rtl">منابع</span></h3>
+        <h3 class="mono"><span lang="en">SOURCES</span> <span lang="fa" dir="rtl">منابع</span></h3>
         <ul>
           <li>Emmanuel Levinas, <i>Time and the Other</i>, trans. Richard A. Cohen (1987), p. 86, as quoted in <a href="https://forum-phil.pusc.it/article/download/142/81/82">Acta Philosophica Forum</a></li>
           <li>Baruch Spinoza, <i>Ethics</i>, Part IV, Appendix, section 19: <a href="https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Ethica/ethica4.htm">English text</a></li>

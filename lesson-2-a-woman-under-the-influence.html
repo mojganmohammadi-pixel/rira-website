@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-the-body-in-cinema.html">THE BODY IN CINEMA</a></span><span>LESSON 02 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="lesson-1-the-impossible-body.html" aria-label="Lesson 1">01</a><a href="lesson-2-a-woman-under-the-influence.html" aria-current=page aria-label="Lesson 2">02</a><a href="lesson-3-opening-night.html" aria-label="Lesson 3">03</a><a href="lesson-4-red-desert.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="lesson-1-the-impossible-body.html" aria-label="Lesson 1">01</a><a href="lesson-2-a-woman-under-the-influence.html" aria-current="page" aria-label="Lesson 2">02</a><a href="lesson-3-opening-night.html" aria-label="Lesson 3">03</a><a href="lesson-4-red-desert.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">زنی تحت تأثیر</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">چه کسی تعیین می‌کند رفتار طبیعی چیست؟</p>
-        <h2 class="poem-en-title">A woman under <em>the influence.</em></h2>
-        <p class="essay-sub">Who decides what natural behaviour is?</p>
+        <h2 class="poem-en-title" lang="en">A woman under <em>the influence.</em></h2>
+        <p class="essay-sub" lang="en">Who decides what natural behaviour is?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/woman-under-the-influence.jpg" alt="A woman sits at a table with her bare feet up, looking away">
         <figcaption class="mono"><span>LESSON 02</span><span>A WOMAN UNDER THE INFLUENCE · JOHN CASSAVETES, 1974</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">در درس اول پرسیدیم بدن چه می‌تواند بکند. حالا می‌پرسیم چه کارهایی اجازه دارد بکند. با میبل یاد می‌گیریم رفتار یک شخصیت را توصیف کنیم، پیش از آنکه اسمی روی آن بگذاریم.</p><p lang="en">In lesson 1 we asked what a body can do. Now we ask what it is allowed to do. With Mabel we learn to describe a character’s behaviour before we put a name on it.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">جستار کوتاه است. یک بار پیش از فیلم بخوانید و یک بار بعد از آن.</p><p lang="en">The essay is short. Read it once before the film and once after.</p></div>
-        <a class="ls-essay" href="a-woman-under-the-influence.html"><span class="mono">ESSAY 010 · 4 MIN</span><b>A woman under the influence</b><i lang="fa" dir="rtl">زنی تحت تأثیر</i><em>↗</em></a>
+        <a class="ls-essay" href="a-woman-under-the-influence.html"><span class="mono">ESSAY 010 · 4 MIN</span><b lang="en">A woman under the influence</b><i lang="fa" dir="rtl">زنی تحت تأثیر</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«کاساوتیس بدن را توضیح نمی‌دهد؛ آن را در برابر دوربین قرار می‌دهد»</p><p lang="en">“Cassavetes does not explain the body; he places it before the camera”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«در این فیلم، بدن گاهی پیش از زبان سخن می‌گوید.»</p><p lang="en">“In this film, the body sometimes speaks before language does.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«مِیبل را نمی‌توان به یک تشخیص، یک رفتار یا یک تعریف روان‌شناختی تقلیل داد.»</p><p lang="en">“Mabel cannot be reduced to a diagnosis, a behaviour or a psychological definition.”</p></div>
@@ -88,12 +94,11 @@
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
         <div class="pl"><p lang="fa" dir="rtl">برای خواندن بیشتر: میشل فوکو، «مراقبت و تنبیه»، بخش «بدن‌های رام».</p><p lang="en">Further reading: Michel Foucault, Discipline and Punish, the chapter “Docile Bodies”.</p></div>
-        <ul class="pp-links ls-more"><li><a href="john-cassavetes.html"><b>John Cassavetes in the Archive</b><span lang="fa" dir="rtl">جان کاساوتیس در آرشیو</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="john-cassavetes.html"><b lang="en">John Cassavetes in the Archive</b><span lang="fa" dir="rtl">جان کاساوتیس در آرشیو</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="lesson-1-the-impossible-body.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-the-body-in-cinema.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="lesson-3-opening-night.html">LESSON 03: OPENING NIGHT <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

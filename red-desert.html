@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,9 +56,9 @@
         <div class="section-kicker mono"><span>CINEMA / ESSAY 012</span><span>FARSI · ENGLISH · 15 MIN READ</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">صحرای سرخ</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">وقتی جهان دیگر با بدن سخن نمی‌گوید</p>
-        <h2 class="poem-en-title">Red <em>Desert.</em></h2>
-        <p class="essay-sub">When the world no longer speaks to the body.</p>
-        <p class="bi-kicker"><span lang="fa" dir="rtl">تأملی فلسفی دربارهٔ بدن، ادراک و بیگانگی در سینمای میکل‌آنجلو آنتونیونی</span><span>A philosophical reflection on body, perception and estrangement in the cinema of Michelangelo Antonioni</span></p>
+        <h2 class="poem-en-title" lang="en">Red <em>Desert.</em></h2>
+        <p class="essay-sub" lang="en">When the world no longer speaks to the body.</p>
+        <p class="bi-kicker"><span lang="fa" dir="rtl">تأملی فلسفی دربارهٔ بدن، ادراک و بیگانگی در سینمای میکل‌آنجلو آنتونیونی</span><span lang="en">A philosophical reflection on body, perception and estrangement in the cinema of Michelangelo Antonioni</span></p>
       </header>
 
       <figure class="essay-fig essay-hero true-colour">
@@ -58,7 +67,7 @@
       </figure>
 
       <nav class="bi-toc" aria-label="Contents">
-        <p class="mono">CONTENTS · <span lang="fa" dir="rtl">فهرست</span></p>
+        <p class="mono"><span lang="en">CONTENTS</span> <span lang="fa" dir="rtl">فهرست</span></p>
         <ol>
           <li><a href="#s1"><span lang="fa" dir="rtl">۱. بدن، پیش از آنکه موضوع باشد</span><span lang="en">1. The body, before it becomes an object</span></a></li>
           <li><a href="#s2"><span lang="fa" dir="rtl">۲. رنگ، به‌مثابه وضعیت ادراک</span><span lang="en">2. Colour as a condition of perception</span></a></li>
@@ -75,11 +84,7 @@
           <li><a href="#refs"><span lang="fa" dir="rtl">برای خواندن بیشتر</span><span lang="en">Further reading</span></a></li>
         </ol>
       </nav>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl"><p lang="fa" dir="rtl">فیلم صحرای سرخ (<i lang="en" dir="ltr">Red Desert</i>, 1964) ساختهٔ میکل‌آنجلو آنتونیونی، از آن دسته آثاری است که نمی‌توان آن‌ها را صرفاً با دنبال کردن داستان فهمید. در این فیلم، اتفاق اصلی نه در زنجیره‌ای از رویدادها، بلکه در فاصله‌ای رخ می‌دهد که میان انسان و جهان شکل گرفته است؛ فاصله‌ای نامرئی که به‌تدریج در رنگ‌ها، صداها، فضاها، حرکت‌ها و حتی در شیوهٔ ایستادن بدن آشکار می‌شود.</p><p lang="en">Michelangelo Antonioni’s <i>Red Desert</i> (1964) is one of those works that cannot be understood simply by following the story. In this film, the main event happens not in a chain of incidents but in a distance that has opened between human beings and the world: an invisible distance that gradually shows itself in colours, sounds, spaces, movements and even in the way a body stands.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">جولیانا، با بازی مونیکا ویتی، در جهانی زندگی می‌کند که ظاهراً همه‌چیز در آن سر جای خود قرار دارد: کارخانه‌ها کار می‌کنند، ماشین‌ها حرکت می‌کنند، آدم‌ها حرف می‌زنند و روابط اجتماعی ادامه دارند. اما چیزی در این نظم مختل شده است. جولیانا نمی‌تواند با اطمینان در جهان سکونت کند. محیط اطرافش برای او صرفاً مجموعه‌ای از اشیا و مکان‌ها نیست؛ نیرویی است که بر بدنش فشار می‌آورد، حواسش را مختل می‌کند و امکان آرام گرفتن را از او می‌گیرد.</p><p lang="en">Giuliana, played by Monica Vitti, lives in a world where everything seems to be in its place: factories run, machines move, people talk, and social life goes on. But something in this order has been disturbed. Giuliana cannot dwell in the world with any certainty. Her surroundings are not just a collection of objects and places for her; they are a force that presses on her body, unsettles her senses and takes away the possibility of rest.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">در نگاه نخست، ممکن است تصور کنیم با فیلمی دربارهٔ بیماری روانی یا بحران فردی روبه‌رو هستیم. اما آنتونیونی مسئله را پیچیده‌تر می‌کند. آیا اضطراب جولیانا فقط از درون او می‌آید؟ یا جهانی که در آن زندگی می‌کند نیز در شکل‌گیری این اضطراب سهم دارد؟ شاید اساساً نتوان این دو را از یکدیگر جدا کرد.</p><p lang="en">At first glance, we might think this is a film about mental illness or a personal crisis. But Antonioni makes the question more complex. Does Giuliana’s anxiety come only from within her? Or does the world she lives in also play a part in shaping it? Perhaps the two cannot be separated at all.</p></div>
@@ -174,7 +179,7 @@
       <p class="poem-note mono">Translated from the Persian original</p>
 
       <section class="bi-refs" id="refs">
-        <h3 class="mono">FURTHER READING · <span lang="fa" dir="rtl">برای خواندن بیشتر</span></h3>
+        <h3 class="mono"><span lang="en">FURTHER READING</span> <span lang="fa" dir="rtl">برای خواندن بیشتر</span></h3>
         <ul>
           <li>Maurice Merleau-Ponty, <i>Phenomenology of Perception</i> (1945)</li>
           <li>Henri Bergson, <i>Time and Free Will</i> (1889)</li>

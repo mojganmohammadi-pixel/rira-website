@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0c0b">
   <meta name="description" content="RIRA Studio: editorial writing, research, creative storytelling, brand narratives and creative direction, in Persian, English and Italian.">
-  <title>RIRA Studio · استودیو ریرا</title>
+  <title>RIRA Studio</title>
   <meta property="og:title" content="RIRA Studio · استودیو ریرا">
   <meta property="og:description" content="RIRA Studio: editorial writing, research, creative storytelling, brand narratives and creative direction, in Persian, English and Italian.">
   <meta property="og:type" content="article">
@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,47 +41,50 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
 
-  <main id="top">
+  <main id="top" data-i18n="full">
     <article class="person studio">
       <header class="pp-head">
         <div class="section-kicker mono"><span>RIRA STUDIO</span><span>PERSIAN / ENGLISH / ITALIAN</span></div>
         <h1>Words, given a <em>direction.</em></h1>
-        <p class="pp-fa" lang="fa" dir="rtl">استودیو ریرا</p>
-        <p class="sc-lede"><span>The professional side of RIRA: writing, research and creative direction for people, projects and brands, in Persian, English and Italian.</span><span lang="fa" dir="rtl">بخش حرفه‌ای ریرا: نوشتن، پژوهش و هدایت خلاق برای آدم‌ها، پروژه‌ها و برندها، به فارسی، انگلیسی و ایتالیایی.</span></p>
+        <p class="sc-lede"><span>The professional side of RIRA: writing, research and creative direction for people, projects and brands, in Persian, English and Italian.</span></p>
       </header>
       <figure class="pp-fig"><img src="images/freedom-wall.jpg" width="828" height="467" alt="A lone figure in a dark coat walks past a sunlit wall, under the shadow of a tree"></figure>
       <ol class="st-list" aria-label="Services">
-        <li id="editorial-writing"><span class="mono">01</span><h2>Editorial Writing<span lang="fa" dir="rtl">نگارش و ویرایش</span></h2><p>Essays, articles, introductions and texts for books, magazines, exhibitions and websites.</p><p lang="fa" dir="rtl">جستار، مقاله، مقدمه و متن برای کتاب، مجله، نمایشگاه و وب‌سایت.</p></li>
-        <li id="research"><span class="mono">02</span><h2>Research<span lang="fa" dir="rtl">پژوهش</span></h2><p>Reading, sources and context for a text, a film, an exhibition or an idea that is still taking shape.</p><p lang="fa" dir="rtl">خواندن، منبع‌یابی و یافتن زمینهٔ فکری برای یک متن، یک فیلم، یک نمایشگاه یا ایده‌ای که هنوز شکل نگرفته است.</p></li>
-        <li id="creative-storytelling"><span class="mono">03</span><h2>Creative Storytelling<span lang="fa" dir="rtl">روایت خلاق</span></h2><p>Stories told in words and images, built around one clear thought.</p><p lang="fa" dir="rtl">روایت با کلمه و تصویر، پیرامون یک فکر روشن.</p></li>
-        <li id="brand-narratives"><span class="mono">04</span><h2>Brand Narratives<span lang="fa" dir="rtl">روایت برند</span></h2><p>The language of a brand: what it believes, how it speaks and the story it tells.</p><p lang="fa" dir="rtl">زبان یک برند: به چه باور دارد، چگونه حرف می‌زند و چه داستانی می‌گوید.</p></li>
-        <li id="creative-direction"><span class="mono">05</span><h2>Creative Direction<span lang="fa" dir="rtl">هدایت خلاق</span></h2><p>One direction for text, image and mood, from the first idea to the finished piece.</p><p lang="fa" dir="rtl">یک مسیر واحد برای متن، تصویر و حال‌وهوا، از ایدهٔ نخست تا کار نهایی.</p></li>
+        <li id="editorial-writing"><span class="mono">01</span><h2>Editorial Writing</h2><p>Essays, articles, introductions and texts for books, magazines, exhibitions and websites.</p></li>
+        <li id="research"><span class="mono">02</span><h2>Research</h2><p>Reading, sources and context for a text, a film, an exhibition or an idea that is still taking shape.</p></li>
+        <li id="creative-storytelling"><span class="mono">03</span><h2>Creative Storytelling</h2><p>Stories told in words and images, built around one clear thought.</p></li>
+        <li id="brand-narratives"><span class="mono">04</span><h2>Brand Narratives</h2><p>The language of a brand: what it believes, how it speaks and the story it tells.</p></li>
+        <li id="creative-direction"><span class="mono">05</span><h2>Creative Direction</h2><p>One direction for text, image and mood, from the first idea to the finished piece.</p></li>
       </ol>
       <section class="st-sec" id="work">
-        <div class="section-kicker mono"><span>SELECTED WORK</span><span lang="fa" dir="rtl">نمونه‌کار</span></div>
+        <div class="section-kicker mono"><span>SELECTED WORK</span></div>
         <div class="st-works">
-          <a class="st-work" href="the-impossible-body.html"><span class="card-image"><img src="images/impossible-body.jpg" alt="" loading="lazy"></span><span class="mono">RESEARCH · ESSAY</span><b>The impossible body</b><b lang="fa" dir="rtl">بدنِ ناممکن</b><p>A long essay on the body, time and memory, in conversation with Merleau-Ponty, Bergson, Spinoza and Deleuze, with full references.</p><p lang="fa" dir="rtl">جستاری بلند دربارهٔ بدن، زمان و حافظه، در گفت‌وگو با مرلوپونتی، برگسون، اسپینوزا و دلوز، همراه با فهرست منابع.</p></a>
-          <a class="st-work" href="course-from-meaning-to-force.html"><span class="card-image"><img src="images/meaning-tracks.jpg" alt="" loading="lazy"></span><span class="mono">RESEARCH · STORYTELLING</span><b>From meaning to force</b><b lang="fa" dir="rtl">از معنا تا نیرو</b><p>Twelve lectures on Spinoza and hermeneutics. Each one opens with a scene. The first is published.</p><p lang="fa" dir="rtl">دوازده درسگفتار دربارهٔ اسپینوزا و هرمنوتیک. هر درس با یک صحنه آغاز می‌شود. درس اول منتشر شده است.</p></a>
-          <a class="st-work true-colour" href="red-desert.html"><span class="card-image"><img src="images/red-desert.jpg" alt="" loading="lazy"></span><span class="mono">CINEMA · ESSAY</span><b>Red Desert</b><b lang="fa" dir="rtl">صحرای سرخ</b><p>A reading of Antonioni’s film: colour, industry, and a body the world no longer speaks to.</p><p lang="fa" dir="rtl">خوانشی از فیلم آنتونیونی: رنگ، صنعت و بدنی که جهان دیگر با آن سخن نمی‌گوید.</p></a>
+          <a class="st-work" href="the-impossible-body.html"><span class="card-image"><img src="images/impossible-body.jpg" alt="" loading="lazy"></span><span class="mono">RESEARCH · ESSAY</span><b>The impossible body</b><p>A long essay on the body, time and memory, in conversation with Merleau-Ponty, Bergson, Spinoza and Deleuze, with full references.</p></a>
+          <a class="st-work" href="course-from-meaning-to-force.html"><span class="card-image"><img src="images/meaning-tracks.jpg" alt="" loading="lazy"></span><span class="mono">RESEARCH · STORYTELLING</span><b>From meaning to force</b><p>Twelve lectures on Spinoza and hermeneutics. Each one opens with a scene. The first is published.</p></a>
+          <a class="st-work true-colour" href="red-desert.html"><span class="card-image"><img src="images/red-desert.jpg" alt="" loading="lazy"></span><span class="mono">CINEMA · ESSAY</span><b>Red Desert</b><p>A reading of Antonioni’s film: colour, industry, and a body the world no longer speaks to.</p></a>
         </div>
       </section>
       <section class="st-sec" id="about-rira">
-        <div class="section-kicker mono"><span>ABOUT</span><span lang="fa" dir="rtl">دربارهٔ من</span></div>
+        <div class="section-kicker mono"><span>ABOUT</span></div>
         <div class="st-about">
           <div><h2>I am <em>RIRA.</em></h2><p>I write in Persian and English about cinema, philosophy and the body. Most of my work begins with something small: a pause in a film, a track in the sand, a street that suddenly turns into an old afternoon. Then I ask what this small thing knows that we do not.</p><p>In the Studio I bring the same attention to your work: first I read and listen, then I write.</p></div>
-          <div lang="fa" dir="rtl"><h2>من ریرا هستم.</h2><p>به فارسی و انگلیسی دربارهٔ سینما، فلسفه و بدن می‌نویسم. بیشتر کارهایم از یک چیز کوچک شروع می‌شوند: یک مکث در فیلم، ردّی روی شن، خیابانی که ناگهان به یک عصر قدیمی تبدیل می‌شود. بعد می‌پرسم این چیز کوچک چه می‌داند که ما نمی‌دانیم.</p><p>در Studio همین نگاه را به کار شما می‌آورم: اول می‌خوانم و گوش می‌دهم، بعد می‌نویسم.</p></div>
         </div>
       </section>
       <section class="st-contact">
-        <h2>Tell us what you are <em>working&nbsp;on.</em></h2>
-        <p lang="fa" dir="rtl">از کاری که در دست دارید برایمان بنویسید.</p>
+        <h2>Tell us what you are <em>working on.</em></h2>
         <a class="sc-start mono" href="mailto:mojgan.mohammadi@icloud.com?subject=RIRA%20Studio">WRITE TO THE STUDIO <span>↗</span></a>
       </section>
-      <p class="st-note"><span>The Journal is RIRA’s independent cultural side. <a href="journal.html#journal">Read the Journal ↗</a></span><span lang="fa" dir="rtl">ژورنال، بخش مستقل فرهنگی ریراست. <a href="journal.html#journal">خواندن ژورنال</a></span></p>
+      <p class="st-note"><span>The Journal is RIRA’s independent cultural side. <a href="journal.html#journal">Read the Journal ↗</a></span></p>
     </article>
   </main>
 

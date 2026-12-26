@@ -1,6 +1,6 @@
 # RIRA — Journal of Art & Thought
 
-A responsive, custom-coded editorial homepage built with plain HTML, CSS and JavaScript. English with Persian section descriptions.
+A responsive, custom-coded editorial homepage built with plain HTML, CSS and JavaScript. English, Persian, Italian and French.
 
 ## Files
 - `index.html` — the homepage (sand; one self-contained file)
@@ -13,8 +13,11 @@ A responsive, custom-coded editorial homepage built with plain HTML, CSS and Jav
 ## Sections
 Index of six fields, then: Essays, Cinema, Photography, Sound, Thinkers, Notebook, plus About and the newsletter.
 
-## Persian text
-Persian text is marked `lang="fa" dir="rtl"` and uses the Vazirmatn font, so punctuation stays on the correct side. When adding Persian, wrap it the same way; when adding English inside a Persian block, wrap that in `<span dir="ltr">`.
+## Four languages
+English, Persian, Italian and French, chosen in the header and remembered (`lang.js`, `lang.css`). A link can open one language: `studio.html?lang=it`.
+- **Menus and main pages** (`journal`, `studio`, `school`, `archive`, marked `data-i18n="full"`) are written in English. The other three languages are in `i18n.js`, keyed by the exact English text: when English text changes, change its key there too.
+- **Homepage**: its few sentences in four languages are in `TEXT` inside `index.html`.
+- **Essays, poems, courses and lessons** hold Persian (`lang="fa" dir="rtl"`) and English (`lang="en"`) in the page; one shows at a time. In Italian and French they show English with a note until a translation exists.
 
 ## Preview locally
 Open `index.html` in a modern browser. Google Fonts need an internet connection.

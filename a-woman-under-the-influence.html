@@ -17,9 +17,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -37,6 +40,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -47,19 +56,15 @@
         <div class="section-kicker mono"><span>CINEMA / ESSAY 010</span><span>FARSI · ENGLISH · 04 MIN READ</span></div>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">زنی تحت تأثیر</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">جان کاساوتیس، ۱۹۷۴</p>
-        <h2 class="poem-en-title">A Woman Under <em>the Influence.</em></h2>
-        <p class="essay-sub">John Cassavetes, 1974.</p>
+        <h2 class="poem-en-title" lang="en">A Woman Under <em>the Influence.</em></h2>
+        <p class="essay-sub" lang="en">John Cassavetes, 1974.</p>
       </header>
 
       <figure class="essay-fig essay-hero">
         <img src="images/woman-under-the-influence.jpg" width="824" height="617" alt="Mabel sits at a kitchen table with her bare feet up on it, looking aside">
         <figcaption class="mono"><span>FIG. 01</span><span>A WOMAN UNDER THE INFLUENCE · JOHN CASSAVETES, 1974</span></figcaption>
       </figure>
-
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
           <div class="pl"><p lang="fa" dir="rtl">«زنی تحت تأثیر» یکی از عمیق‌ترین تجربه‌های سینمایی جان کاساوتیس دربارهٔ بدن، عاطفه و شکنندگی حضور انسان در جهان است.</p><p lang="en"><i>A Woman Under the Influence</i> is one of John Cassavetes’ deepest cinematic explorations of the body, of feeling, and of the fragility of human presence in the world.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">مِیبل، با بازی فراموش‌نشدنی جینا رولندز، زنی است که نمی‌تواند به‌آسانی در قالب‌های پذیرفته‌شدهٔ رفتار اجتماعی جای بگیرد. حرکات، نگاه‌ها، خنده‌ها، سکوت‌ها و واکنش‌های او گاهی بیش از آنکه از منطق گفتار پیروی کنند، از شدت تجربه‌ای جسمانی و عاطفی سرچشمه می‌گیرند.</p><p lang="en">Mabel, in Gena Rowlands’ unforgettable performance, is a woman who cannot easily fit into the accepted forms of social behaviour. Her movements, glances, laughter, silences and reactions often spring less from the logic of speech than from the intensity of a bodily and emotional experience.</p></div>
           <div class="pl"><p lang="fa" dir="rtl">کاساوتیس بدن را توضیح نمی‌دهد؛ آن را در برابر دوربین قرار می‌دهد تا تماشاگر با تمام بی‌قراری، اضطراب، میل، آسیب‌پذیری و نیازش به ارتباط مواجه شود.</p><p lang="en">Cassavetes does not explain the body; he places it before the camera, so that the viewer is confronted with all its restlessness, anxiety, desire, vulnerability and need for connection.</p></div>

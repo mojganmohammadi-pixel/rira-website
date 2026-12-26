@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-light-on-a-wall.html">LIGHT ON A WALL</a></span><span>LESSON 02 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="photography-1-light.html" aria-label="Lesson 1">01</a><a href="photography-2-the-frame.html" aria-current=page aria-label="Lesson 2">02</a><a href="photography-3-the-moment.html" aria-label="Lesson 3">03</a><a href="photography-4-the-everyday.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="photography-1-light.html" aria-label="Lesson 1">01</a><a href="photography-2-the-frame.html" aria-current="page" aria-label="Lesson 2">02</a><a href="photography-3-the-moment.html" aria-label="Lesson 3">03</a><a href="photography-4-the-everyday.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">قاب و بیرونِ قاب</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">چیزی که در عکس نیست، کجا رفته است؟</p>
-        <h2 class="poem-en-title">The frame, <em>and outside it.</em></h2>
-        <p class="essay-sub">Where has the thing gone that is not in the photograph?</p>
+        <h2 class="poem-en-title" lang="en">The frame, <em>and outside it.</em></h2>
+        <p class="essay-sub" lang="en">Where has the thing gone that is not in the photograph?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/existence-colonnade.jpg" alt="A row of tall columns with bars of light on the floor and a small figure far away">
         <figcaption class="mono"><span>LESSON 02</span><span>FROM “CINEMA AS A FORM OF EXISTENCE”</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">چشم ما قاب ندارد؛ عکس دارد. با هر عکس چهار خط دور تکه‌ای از جهان می‌کشیم و باقی را بیرون می‌گذاریم. در این درس یاد می‌گیریم به لبه‌های عکس همان‌قدر نگاه کنیم که به وسط آن.</p><p lang="en">Our eyes have no frame. A photograph does. With every picture we draw four lines around a piece of the world and leave the rest outside. In this lesson we learn to look at the edges of a photograph as closely as at its middle.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">جستار دربارهٔ سینماست، ولی هر جا نوشته «تصویر»، به عکس فکر کنید. این جستار به انگلیسی است؛ ترجمهٔ جمله‌های زیر از تحریریهٔ ریراست.</p><p lang="en">The essay is about cinema, but wherever it says “image”, think of a photograph. The essay is in English. The Persian lines below are translated by RIRA Editorial.</p></div>
-        <a class="ls-essay" href="cinema-as-existence.html"><span class="mono">ESSAY 002 · 2 MIN</span><b>Cinema as a form of existence</b><i lang="fa" dir="rtl">سینما همچون شکلی از هستی</i><em>↗</em></a>
+        <a class="ls-essay" href="cinema-as-existence.html"><span class="mono">ESSAY 002 · 2 MIN</span><b lang="en">Cinema as a form of existence</b><i lang="fa" dir="rtl">سینما همچون شکلی از هستی</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«تصویر هرگز فقط آن چیزی نیست که پیش چشم ما ظاهر می‌شود.»</p><p lang="en">“An image is never simply what appears before us.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«آن‌چه ناپدید شده نیز هست، آن‌چه نادیدنی می‌ماند، و آن‌چه بیرون از مرزهای قاب به بودن ادامه می‌دهد.»</p><p lang="en">“It is also what has disappeared, what remains invisible, and what continues to exist beyond the boundaries of the frame.”</p></div>
         <div id="concepts" class="pl pl-h"><p lang="fa" dir="rtl">سه مفهوم</p><p lang="en">Three concepts</p></div>
@@ -86,12 +92,11 @@
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
         <div class="pl"><p lang="fa" dir="rtl">برای خواندن بیشتر: جان سارکوفسکی، «چشم عکاس».</p><p lang="en">Further reading: John Szarkowski, The Photographer’s Eye.</p></div>
-        <ul class="pp-links ls-more"><li><a href="photographs-never-taken.html"><b>Seven captions for photographs never taken</b><span lang="fa" dir="rtl">هفت زیرنویس برای عکس‌هایی که گرفته نشدند</span></a></li><li><a href="https://www.moma.org/collection/works/83800"><b>Chez Mondrian at MoMA</b><span lang="fa" dir="rtl">«خانهٔ موندریان»، آندره کرتس، در موزهٔ MoMA</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="photographs-never-taken.html"><b lang="en">Seven captions for photographs never taken</b><span lang="fa" dir="rtl">هفت زیرنویس برای عکس‌هایی که گرفته نشدند</span></a></li><li><a href="https://www.moma.org/collection/works/83800"><b lang="en">Chez Mondrian at MoMA</b><span lang="fa" dir="rtl">«خانهٔ موندریان»، آندره کرتس، در موزهٔ MoMA</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="photography-1-light.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-light-on-a-wall.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="photography-3-the-moment.html">LESSON 03: THE MOMENT, AND WAITING <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">

@@ -17,10 +17,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Vazirmatn:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <script src="lang.js"></script>
+  <script src="i18n.js" defer></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="cinema.css">
   <link rel="stylesheet" href="school.css">
+  <link rel="stylesheet" href="lang.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +41,12 @@
       <a href="archive.html">Archive</a>
       <a href="journal.html#about">About</a>
     </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-l="fa" lang="fa" aria-label="فارسی" aria-pressed="false">فارسی</button>
+      <button type="button" data-l="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" data-l="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+    </div>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <a class="header-index" href="journal.html#index">INDEX <span>↗</span></a>
   </header>
@@ -46,24 +55,21 @@
     <article class="essay poem essay-bi lesson">
       <header class="essay-head">
         <div class="section-kicker mono"><span><a href="school.html">SCHOOL</a> / <a href="course-four-first-questions.html">FOUR FIRST QUESTIONS</a></span><span>LESSON 03 OF 04</span></div>
-        <nav class="ls-steps mono" aria-label="Lessons"><a href="questions-1-the-body.html" aria-label="Lesson 1">01</a><a href="questions-2-time.html" aria-label="Lesson 2">02</a><a href="questions-3-memory.html" aria-current=page aria-label="Lesson 3">03</a><a href="questions-4-solitude.html" aria-label="Lesson 4">04</a></nav>
+        <nav class="ls-steps mono" aria-label="Lessons"><a href="questions-1-the-body.html" aria-label="Lesson 1">01</a><a href="questions-2-time.html" aria-label="Lesson 2">02</a><a href="questions-3-memory.html" aria-current="page" aria-label="Lesson 3">03</a><a href="questions-4-solitude.html" aria-label="Lesson 4">04</a></nav>
         <h1 class="poem-fa-title" lang="fa" dir="rtl">حافظه</h1>
         <p class="poem-fa-sub" lang="fa" dir="rtl">گذشته کجاست، وقتی به یادش نیستم؟</p>
-        <h2 class="poem-en-title">What memory <em>does.</em></h2>
-        <p class="essay-sub">Where is the past when I am not remembering it?</p>
+        <h2 class="poem-en-title" lang="en">What memory <em>does.</em></h2>
+        <p class="essay-sub" lang="en">Where is the past when I am not remembering it?</p>
       </header>
       <figure class="essay-fig essay-hero">
         <img src="images/memory-room.jpg" alt="A single wooden chair in an empty room, lit by sunlight falling through a curtained window">
         <figcaption class="mono"><span>LESSON 03</span><span>FROM “THE ARCHITECTURE OF MEMORY”</span></figcaption>
       </figure>
-      <div class="poem-switch mono" role="group" aria-label="Language">
-        <button type="button" data-l="both" aria-pressed="true">Both</button><button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button><button type="button" data-l="en" aria-pressed="false">English</button>
-      </div>
-      <div class="poem-body" data-show="both">
+      <div class="poem-body" data-show="en">
         <div class="pl"><p lang="fa" dir="rtl">معمولاً فکر می‌کنیم حافظه یک انبار است و خاطره‌ها در آن دست‌نخورده مانده‌اند. در این درس می‌بینیم چرا این تصویر کافی نیست.</p><p lang="en">We usually think of memory as a storeroom where our memories lie untouched. In this lesson we see why that picture is not enough.</p></div>
         <div id="read" class="pl pl-h"><p lang="fa" dir="rtl">بخوانید</p><p lang="en">Read</p></div>
         <div class="pl"><p lang="fa" dir="rtl">پیش از خواندن، یک خاطره را در سه خط بنویسید. بعد جستار را بخوانید و دوباره به آن سه خط نگاه کنید. این جستار به انگلیسی است؛ ترجمهٔ جمله‌های زیر از تحریریهٔ ریراست.</p><p lang="en">Before reading, write down one memory in three lines. Then read the essay and look at those three lines again. The essay is in English. The Persian lines below are translated by RIRA Editorial.</p></div>
-        <a class="ls-essay" href="the-architecture-of-memory.html"><span class="mono">ESSAY 005 · 2 MIN</span><b>The architecture of memory</b><i lang="fa" dir="rtl">معماریِ حافظه</i><em>↗</em></a>
+        <a class="ls-essay" href="the-architecture-of-memory.html"><span class="mono">ESSAY 005 · 2 MIN</span><b lang="en">The architecture of memory</b><i lang="fa" dir="rtl">معماریِ حافظه</i><em>↗</em></a>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«حافظه جایی نیست که به آن برگردیم.»</p><p lang="en">“Memory is not a place we return to.”</p></div>
         <div class="pl pl-short"><p lang="fa" dir="rtl">«گذشته برمی‌گردد، اما هرگز دقیقاً به همان شکل نه.»</p><p lang="en">“The past returns, but never in precisely the same form.”</p></div>
         <div id="concepts" class="pl pl-h"><p lang="fa" dir="rtl">سه مفهوم</p><p lang="en">Three concepts</p></div>
@@ -86,12 +92,11 @@
         </div>
         <div id="more" class="pl pl-h"><p lang="fa" dir="rtl">برای ادامه</p><p lang="en">Go further</p></div>
         <div class="pl"><p lang="fa" dir="rtl">برای خواندن بیشتر: مارسل پروست، «طرف خانهٔ سوان»، بخش اول.</p><p lang="en">Further reading: Marcel Proust, Swann’s Way, part one.</p></div>
-        <ul class="pp-links ls-more"><li><a href="the-integral-of-memory.html"><b>The integral of memory, a poem</b><span lang="fa" dir="rtl">شعرِ «انتگرالِ حافظه»</span></a></li><li><a href="photography-4-the-everyday.html"><b>Lesson 4 of the photography course</b><span lang="fa" dir="rtl">درس چهارم دورهٔ عکاسی</span></a></li></ul>
+        <ul class="pp-links ls-more"><li><a href="the-integral-of-memory.html"><b lang="en">The integral of memory, a poem</b><span lang="fa" dir="rtl">شعرِ «انتگرالِ حافظه»</span></a></li><li><a href="photography-4-the-everyday.html"><b lang="en">Lesson 4 of the photography course</b><span lang="fa" dir="rtl">درس چهارم دورهٔ عکاسی</span></a></li></ul>
       </div>
-      <p class="sn-sign mono ls-sign"><span>LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
+      <p class="sn-sign mono ls-sign"><span lang="en">LESSON NOTES — RIRA EDITORIAL</span><span lang="fa" dir="rtl">یادداشت‌های درس: تحریریهٔ ریرا</span></p>
     </article>
     <nav class="essay-next" aria-label="Lessons"><a class="text-link" href="questions-2-time.html">PREVIOUS LESSON <span>↗</span></a><a class="text-link" href="course-four-first-questions.html">ALL FOUR LESSONS <span>↗</span></a><a class="text-link" href="questions-4-solitude.html">LESSON 04: ON SOLITUDE <span>↗</span></a></nav>
-    <script src="school.js"></script>
   </main>
 
   <footer class="site-footer">
