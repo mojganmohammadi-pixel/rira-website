@@ -37,3 +37,10 @@ html:not([lang=fa]) .poem-body .pl p[lang=en]{text-align:start}
 .lang-note{padding-bottom:24px}
 html[lang=fa] body .hero h1{line-height:1.15}
 html[lang=fa] .hero-side-note{right:auto;left:0}
+
+/* A poem that is in the page in all four languages (main data-i18n="full") */
+html:not([lang=it]) .poem :is(h2,p)[lang=it],html:not([lang=fr]) .poem :is(h2,p)[lang=fr],
+html:is([lang=it],[lang=fr]) main[data-i18n=full] .poem :is(h2,p)[lang=en]{display:none!important}
+.pl p:is([lang=it],[lang=fr]){font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.75;color:#bdb5a6}
+@media(max-width:760px){.pl p:is([lang=it],[lang=fr]){line-height:1.5;color:#8a8378}}
+html[lang=fa] main[data-i18n=full] .poem-note{display:none}
