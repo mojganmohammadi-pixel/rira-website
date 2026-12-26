@@ -397,7 +397,7 @@ $('#snd').onclick=()=>{
 
 /* ---------- begin ---------- */
 speak();
-document.fonts.load('italic 400 20px Bod').then(spread);               // word widths are only right once the typeface is in
+if(window.ResizeObserver){const o=new ResizeObserver(spread);for(const w of WORDS)o.observe(w.el)}   // place again once the typeface gives the words their true width
 const flat=()=>{document.body.classList.add('flat');gl0=0;spread();const h=location.hash.slice(1);setTimeout(()=>{if(at==='dark')show(WORDS.some(w=>w.id===h)?h:'home')},h?0:4500)};
 let gl0=1;
 Promise.all(Object.values(IMG).map(o=>new Promise((r,j)=>{o.im=new Image();o.im.onload=r;o.im.onerror=j;o.im.src=o.src}))).then(()=>{
