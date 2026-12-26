@@ -3,6 +3,7 @@
    To change a translation, change it here. A text without an entry stays in English. */
 window.RIRA_I18N = {
 /* ---- menu, footer, page titles ---- */
+"Background music":["موسیقی پس‌زمینه","Musica di sottofondo","Musique de fond"],
 "Essays":["جستارها","Saggi","Essais"],
 "Cinema":["سینما","Cinema","Cinéma"],
 "Photography":["عکاسی","Fotografia","Photographie"],
