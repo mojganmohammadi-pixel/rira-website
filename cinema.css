@@ -76,6 +76,7 @@ img{filter:var(--film)}
 .section-note{display:grid;grid-template-columns:1fr 1fr;gap:7vw;margin-top:90px;padding-top:26px;border-top:1px solid rgba(233,226,211,.16)}
 .cinema-section .section-note{grid-column:1/-1;margin:0;padding:70px 9vw 90px;border-top:1px solid rgba(233,226,211,.12)}
 .thinkers-note,.section-note+.thinkers{margin-top:70px}
+.thinker li a{color:#cfc6b4}.thinker li a .mono{color:#8a8378}
 .sn-col{max-width:560px}
 .sn-kicker{display:block;font-size:11px;letter-spacing:.14em;color:var(--warm);margin-bottom:22px}
 .sn-fa .sn-kicker{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}

@@ -193,6 +193,8 @@ window.RIRA_I18N = {
 "When the world no longer speaks to the body":["وقتی جهان دیگر با بدن سخن نمی‌گوید","Quando il mondo non parla più al corpo","Quand le monde ne parle plus au corps"],
 "Claude Sautet":["کلود سوته","Claude Sautet","Claude Sautet"],
 "The distance between two worlds":["فاصلهٔ میان دو جهان","La distanza tra due mondi","La distance entre deux mondes"],
+"Once more":["یک بار دیگر","Ancora una volta","Encore une fois"],
+"Nietzsche and the heaviest burden":["نیچه و سنگین‌ترین بار","Nietzsche e il peso più grande","Nietzsche et le poids le plus lourd"],
 
 /* ---- journal: cinema ---- */
 "A study in duration / 01":["مطالعه‌ای در دیرند / ۰۱","Studio sulla durata / 01","Étude de la durée / 01"],
