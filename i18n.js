@@ -166,7 +166,7 @@ window.RIRA_I18N = {
 "Claude Sautet. <br>The distance between two worlds.":["کلود سوته. <br>فاصلهٔ میان دو جهان.","Claude Sautet. <br>La distanza tra due mondi.","Claude Sautet. <br>La distance entre deux mondes."],
 "On five films, on love, time and solitude, and on the music of Philippe Sarde.":["دربارهٔ پنج فیلم، عشق، زمان و تنهایی، و موسیقی فیلیپ سارد.","Su cinque film, sull’amore, il tempo e la solitudine, e sulla musica di Philippe Sarde.","Sur cinq films, sur l’amour, le temps et la solitude, et sur la musique de Philippe Sarde."],
 "All essays":["همهٔ جستارها","Tutti i saggi","Tous les essais"],
-"013 entries":["۱۳ نوشته","013 testi","013 textes"],
+"# entries":["# نوشته","# testi","# textes"],
 "Cinema as thought":["سینما همچون اندیشه","Il cinema come pensiero","Le cinéma comme pensée"],
 "When images begin to think":["وقتی تصویرها به فکر می‌افتند","Quando le immagini cominciano a pensare","Quand les images se mettent à penser"],
 "Cinema as a form of existence":["سینما همچون شکلی از هستی","Il cinema come forma di esistenza","Le cinéma comme forme d’existence"],
@@ -195,6 +195,9 @@ window.RIRA_I18N = {
 "The distance between two worlds":["فاصلهٔ میان دو جهان","La distanza tra due mondi","La distance entre deux mondes"],
 "Once more":["یک بار دیگر","Ancora una volta","Encore une fois"],
 "Nietzsche and the heaviest burden":["نیچه و سنگین‌ترین بار","Nietzsche e il peso più grande","Nietzsche et le poids le plus lourd"],
+"The kitchen and the road":["آشپزخانه و جاده","La cucina e la strada","La cuisine et la route"],
+"Akerman, Wenders and the one who stays":["آکرمن، وندرس و آن‌که می‌ماند","Akerman, Wenders e chi resta","Akerman, Wenders et qui reste"],
+"Essays on film":["جستارهای سینمایی","Saggi sul cinema","Essais sur le cinéma"],
 
 /* ---- journal: cinema ---- */
 "A study in duration / 01":["مطالعه‌ای در دیرند / ۰۱","Studio sulla durata / 01","Étude de la durée / 01"],

@@ -271,3 +271,9 @@ p.play-facelink{margin-bottom:0}.play-facelink small{font-size:14px;color:#a39b8
 .ph-names i{font-style:normal;font-weight:400;opacity:.45;margin:0 4px}
 .ph-q{grid-column:2;font-size:15px;color:#a39b8d}
 @media(max-width:760px){.play-two.one .play-card{display:flex}.play-two.one .card-image{margin-bottom:10px}.play-two.one .mono{align-self:auto}.play-pair{margin-bottom:80px}.play-two{grid-template-columns:1fr;gap:38px}.play-other{grid-template-columns:110px 1fr;gap:16px;align-items:start}.play-other b{font-size:20px}.plays-home{margin-top:70px}.ph-grid{grid-template-columns:1fr;gap:34px}.ph-names{font-size:18px}}
+.film-list{grid-column:1/-1;margin:0;padding:0 9vw 70px}
+.film-list .essay-row .mono{color:#8a8378}
+@media(max-width:760px){.film-list{padding:0 6vw 50px}}
+.film-list .er-sub{color:#a39b8d}
+.cinema-section>.at-more{grid-column:1/-1;justify-self:start;margin:0 9vw 90px}
+@media(max-width:760px){.film-list .er-cat{display:none}.cinema-section>.at-more{margin:0 6vw 60px}}
