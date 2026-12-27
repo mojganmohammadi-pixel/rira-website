@@ -197,6 +197,8 @@ window.RIRA_I18N = {
 "Nietzsche and the heaviest burden":["نیچه و سنگین‌ترین بار","Nietzsche e il peso più grande","Nietzsche et le poids le plus lourd"],
 "The kitchen and the road":["آشپزخانه و جاده","La cucina e la strada","La cuisine et la route"],
 "Akerman, Wenders and the one who stays":["آکرمن، وندرس و آن‌که می‌ماند","Akerman, Wenders e chi resta","Akerman, Wenders et qui reste"],
+"The weather between people":["هوای میان آدم‌ها","Il clima tra le persone","Le temps qu’il fait entre les gens"],
+"Nuri Bilge Ceylan and the moment that escapes":["نوری بیلگه جیلان و لحظه‌ای که می‌گریزد","Nuri Bilge Ceylan e l’attimo che sfugge","Nuri Bilge Ceylan et l’instant qui s’échappe"],
 "Essays on film":["جستارهای سینمایی","Saggi sul cinema","Essais sur le cinéma"],
 
 /* ---- journal: cinema ---- */
