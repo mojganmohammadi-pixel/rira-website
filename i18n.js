@@ -257,6 +257,7 @@ window.RIRA_I18N = {
 "Look longer":["بیشتر نگاه کن","Guarda più a lungo","Regarder plus longtemps"],
 "CINEMA <br>AS A WAY <br>OF <em>THINKING.</em>":["سینما <br>همچون راهی <br>برای <em>اندیشیدن.</em>","IL CINEMA <br>COME MODO <br>DI <em>PENSARE.</em>","LE CINÉMA, <br>UNE MANIÈRE <br>DE <em>PENSER.</em>"],
 "From the stillness of Akerman to the restless roads of Wenders. A living notebook on filmmakers, frames, duration, and the poetry of looking.":["از سکونِ آکرمن تا جاده‌های بی‌قرارِ وندرس. دفتری زنده دربارهٔ فیلم‌سازان، قاب‌ها، دیرند و شعرِ نگاه کردن.","Dalla quiete di Akerman alle strade inquiete di Wenders. Un taccuino vivo su cineasti, inquadrature, durata e sulla poesia del guardare.","De l’immobilité d’Akerman aux routes inquiètes de Wenders. Un carnet vivant sur les cinéastes, les cadres, la durée et la poésie du regard."],
+"The Film Atlas":["اطلس فیلم","L’atlante dei film","L’atlas des films"],
 "Read: Cinema as thought":["بخوانید: سینما همچون اندیشه","Leggi: Il cinema come pensiero","Lire : Le cinéma comme pensée"],
 "A note on cinema":["یادداشتی دربارهٔ سینما","Una nota sul cinema","Une note sur le cinéma"],
 "Duration as a form of <em>attention.</em>":["زمان، مثل نوعی <em>توجه</em>","La durata come forma di <em>attenzione.</em>","La durée comme forme d’<em>attention.</em>"],
