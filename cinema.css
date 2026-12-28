@@ -276,6 +276,7 @@ p.play-facelink{margin-bottom:0}.play-facelink small{font-size:14px;color:#a39b8
 @media(max-width:760px){.film-list{padding:0 6vw 50px}}
 .film-list .er-sub{color:#a39b8d}
 .cinema-section>.at-more{grid-column:1/-1;justify-self:start;margin:0 9vw 90px}
+.cinema-section>.at-more:has(+.at-more){margin-bottom:18px!important}
 @media(max-width:760px){.film-list .er-cat{display:none}.cinema-section>.at-more{margin:0 6vw 60px}}
 
 /* Small text that was too dark to read on the dark pages */

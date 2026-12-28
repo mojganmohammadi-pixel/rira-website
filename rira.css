@@ -103,6 +103,7 @@ html[lang=fa] .c1 .sub{margin-top:0!important}
 .c2 img{height:112vw}
 .c2 :is(h3,p){margin-inline-start:0!important}
 .c3 img{height:72vw}
+.more.atlas{margin-top:22px!important}
 .more{display:inline-flex;align-items:center;min-height:48px;margin-top:64px;border-bottom:2px solid currentColor;font-weight:550}
 
 /* thinkers: every name fills the line, so each has its own height */
