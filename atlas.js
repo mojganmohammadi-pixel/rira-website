@@ -1,7 +1,7 @@
-/* Film Atlas: English and Persian, remembered under the same key as the rest of the site (see lang.js).
-   Italian and French readers get English until those texts exist; their choice is left as it was. */
+/* Film Atlas: four languages, one at a time, remembered under the same key as the rest of the site (see lang.js). */
 (() => {
-  const root = document.documentElement, titles = { en: document.title, fa: root.dataset.titleFa };
+  const root = document.documentElement, d = root.dataset,
+    titles = { en: document.title, fa: d.titleFa, it: d.titleIt, fr: d.titleFr };
   const keep = l => { try { localStorage.setItem('rira-lang', l); } catch {} };
   const set = l => {
     document.title = titles[l];
@@ -13,6 +13,10 @@
   if (lang) keep(lang); else try { lang = localStorage.getItem('rira-lang'); } catch {}
   if (!(lang in titles)) lang = 'en';
   set(lang);
+  const own = document.createElement('link');
+  own.rel = 'canonical';
+  own.href = 'https://rirastudio.art' + location.pathname + (asked === lang && lang !== 'en' ? '?lang=' + lang : '');
+  document.head.append(own);
   addEventListener('DOMContentLoaded', () => {
     set(lang);
     document.querySelector('.langs').addEventListener('click', e => {

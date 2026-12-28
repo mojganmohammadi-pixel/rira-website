@@ -1,24 +1,27 @@
 /* RIRA Film Atlas. Loaded after rira.css (type, language, header, the yellow point).
    Each film brings its own colours: they are taken from its stills and set on <body>. */
 .fog{background:var(--fog);color:var(--ink)}
-.fog .langs button,.fog .music-toggle{color:#55534f}
-.fog .langs button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
-.fog .music-toggle[aria-pressed=true]{color:var(--ink)}
+.top{background:var(--top);color:var(--on-top)}
+.top .langs button,.top .music-toggle,.facts dt{color:inherit;opacity:.72}
+.top .langs button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+.top .music-toggle[aria-pressed=true]{color:inherit;opacity:1}
 .brand{font-size:30px;font-weight:300;letter-spacing:-.02em}
 html[lang=fa] .brand{font-family:var(--fa-title);font-weight:400;font-size:28px;letter-spacing:0}
-.back{font-size:15px;margin-inline-start:4px;white-space:nowrap}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:var(--m);font-size:15px;font-weight:550;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
 html[lang=fa] .back{font-size:16px}
-.bar{gap:12px}
-.langs{margin-inline-end:16px}
+@media(max-width:799px){.langs{gap:13px}}
 .a-head{padding:0 var(--m)}
-.a-title{padding-top:36px}
-.a-title h1{font-size:clamp(76px,24.5vw,300px);line-height:.8;letter-spacing:-.055em;margin-inline-start:-.045em}
-html[lang=fa] .a-title h1{font-size:clamp(64px,19.5vw,230px);line-height:1.75;margin:-14px 0 0}
+.a-title{padding-top:28px}
+:is(.a-title h1,.film h2){--size:var(--en);font-size:calc(var(--size)*var(--k,1vw))}
+html[lang=fa] :is(.a-title h1,.film h2){--size:var(--fa);font-size:calc(var(--size)*var(--k,1vw))}
+html[lang=it] :is(.a-title h1,.film h2){--size:var(--it)}
+html[lang=fr] :is(.a-title h1,.film h2){--size:var(--fr)}
+.a-title h1{line-height:.8;letter-spacing:-.055em;margin-inline-start:-.045em}
+html[lang=fa] .a-title h1{line-height:1.75;margin:-14px 0 0}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin-top:30px;line-height:1.35}
 html[lang=fa] .facts{margin-top:4px;line-height:1.75}
-.facts dt{color:#55534f}
 .facts dd{font-weight:550}
-.still{margin-top:26px;background:linear-gradient(var(--fog) 60%,var(--ground) 0)}
+.still{margin-top:26px;background:linear-gradient(var(--top) 60%,var(--after) 0)}
 .still img{-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
 
 .part{padding:84px var(--m) 92px}
@@ -37,9 +40,9 @@ html[lang=fa] .go i{transform:scaleX(-1)}
 #director{padding-top:56px}
 
 /* six parts, as a way in */
-.parts{padding:34px var(--m) 0;background:var(--ground);color:#fff}
+.parts{padding:34px var(--m) 0;background:var(--after);color:var(--on-after,#fff)}
 .parts ol{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
-.parts a{display:flex;align-items:center;min-height:46px;border-top:1px solid #4a4546;font-weight:550}
+.parts a{display:flex;align-items:center;min-height:46px;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);font-weight:550}
 
 /* the film's colours: one bar each, as wide as its name needs, taken from the stills */
 .colours{display:flex;flex-direction:column}
@@ -64,7 +67,20 @@ html[lang=fa] .clock li{line-height:1.8}
 .clock li b::before{content:"";display:inline-block;width:12px;height:12px;background:var(--ink);margin-inline-end:8px}
 .clock li.song b::before{background:var(--yellow)}
 
-.yellow{background:var(--yellow);color:var(--ink)}
+/* sound by the rooms of a house: heavy walls, and gaps in them for doors */
+.rooms{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;border:5px solid var(--ink)}
+.rooms li{position:relative;min-height:190px;padding:14px 14px 20px;line-height:1.35}
+html[lang=fa] .rooms li{line-height:1.7}
+.rooms li:nth-child(odd){border-inline-end:5px solid var(--ink)}
+.rooms li:nth-child(-n+2){border-bottom:5px solid var(--ink)}
+.rooms li::after{content:"";position:absolute;background:var(--mauve)}
+.rooms li:nth-child(odd)::after{width:5px;height:44px;inset-inline-end:-5px;bottom:22px}
+.rooms li:nth-child(2)::after{height:5px;width:44px;bottom:-5px;inset-inline-end:22px}
+.rooms li:nth-child(4)::after{height:5px;width:44px;bottom:-5px;inset-inline-start:22px}
+.rooms b{display:block;font-size:22px;font-weight:700;letter-spacing:-.025em;line-height:1.1;margin-bottom:8px}
+html[lang=fa] .rooms b{font-family:var(--fa-title);font-weight:500;font-size:22px;line-height:1.9;letter-spacing:0;margin-bottom:0}
+
+.yellow{background:var(--essay,var(--yellow));color:var(--on-essay,var(--ink))}
 .yellow blockquote{font-size:clamp(29px,8vw,64px);line-height:1.02;letter-spacing:-.04em;font-weight:700;max-width:17ch;text-wrap:balance}
 html[lang=fa] .yellow blockquote{font-family:var(--fa-title);font-weight:500;font-size:clamp(25px,6.6vw,50px);line-height:2;letter-spacing:0;max-width:21em}
 .yellow .by{margin-top:22px}
@@ -89,12 +105,12 @@ html[lang=fa] .src{text-align:left}
 .dark-top{background:var(--ink);color:#fff;padding-bottom:64px}
 .dark-top .text{margin-top:28px;color:#d4d4d2}
 html[lang=fa] .dark-top .text{margin-top:4px}
-.film{display:block;background:var(--fog);color:var(--ink)}
+.film{display:block;background:var(--top);color:var(--on-top)}
 .film .swatch{display:flex;height:22vw;max-height:240px}
 .film .swatch i{flex:1}
 .film .in{padding:26px var(--m) 0}
-.film h2{font-size:clamp(72px,22vw,250px);line-height:.82;letter-spacing:-.055em}
-html[lang=fa] .film h2{font-size:clamp(58px,17vw,190px);line-height:1.8}
+.film h2{line-height:.82;letter-spacing:-.055em}
+html[lang=fa] .film h2{line-height:1.8}
 .film .in p{margin-top:16px;font-size:17px}
 html[lang=fa] .film .in p{margin-top:0}
 .film .go{margin-top:20px}
@@ -109,9 +125,9 @@ html[lang=fa] .next b{font-family:var(--fa-title);font-weight:500;font-size:25px
 @media(min-width:800px){
   .brand,html[lang=fa] .brand{font-size:44px}
   .back,html[lang=fa] .back{font-size:17px}
+  .a-title{padding-top:26px}
   .a-title{display:grid;grid-template-columns:7fr 3fr;gap:20px;align-items:end}
-  .a-title h1{font-size:19vw}
-  html[lang=fa] .a-title h1{font-size:15vw}
+  .a-title h1,.film h2{--k:.76vw}
   .facts{grid-template-columns:1fr;margin-bottom:12px}
   .film .still img,.a-still img{aspect-ratio:16/10;object-position:50% 72%}
   .part{display:grid;grid-template-columns:5fr 7fr;column-gap:20px;padding-block:130px}
@@ -129,6 +145,9 @@ html[lang=fa] .next b{font-family:var(--fa-title);font-weight:500;font-size:25px
   #director{padding-top:110px}
   .film .in{padding-top:64px}
   html[lang=fa] .film .in{padding-top:20px}
+  .rooms{margin-top:60px}
+  .rooms li{min-height:270px;padding:24px 26px}
+  .rooms b,html[lang=fa] .rooms b{font-size:32px}
   .clock,.gallery{grid-column:1/-1!important}
   .clock{margin-top:80px}
   .clock .line{height:110px}
@@ -138,6 +157,7 @@ html[lang=fa] .next b{font-family:var(--fa-title);font-weight:500;font-size:25px
   .gallery figcaption{padding-inline:0}
   .gallery figure:nth-child(1){grid-column:1/7}
   .gallery figure:nth-child(2){grid-column:7/13;margin-top:120px}
+  .gallery.one figure{grid-column:3/13}
   .next ol{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
 }
 @media(max-width:799px){
