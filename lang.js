@@ -5,7 +5,7 @@
    language: studio.html?lang=it */
 (() => {
   const LANGS = ['en', 'fa', 'it', 'fr'], KEY = 'rira-lang', root = document.documentElement;
-  const asked = new URLSearchParams(location.search).get('lang');
+  let asked = new URLSearchParams(location.search).get('lang');
   let lang = 'en';
   try { lang = localStorage.getItem(KEY) || 'en'; } catch {}
   if (LANGS.includes(asked)) { lang = asked; keep(); }
@@ -22,9 +22,20 @@
     names = new Map((window.RIRA_NAMES || '').trim().split(/[|\n]/).map(p => p.split('=')).map(([k, v]) => [norm(k), v]));
   }
   const digits = n => lang === 'fa' ? n.replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]) : n;
+  // "26 December 2026": in Persian, the date of the Persian calendar
+  const MONTHS = 'january february march april may june july august september october november december'.split(' ');
+  function date(key) {
+    const m = key.match(/^(\d{1,2}) ([a-z]+) (20\d\d)$/), month = m ? MONTHS.indexOf(m[2]) : -1;
+    if (month < 0) return null;
+    return new Intl.DateTimeFormat({ fa: 'fa-IR-u-ca-persian', it: 'it-IT', fr: 'fr-FR' }[lang],
+      { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).formatToParts(Date.UTC(+m[3], month, +m[1]))
+      .filter(p => p.type !== 'era').map(p => p.value).join('').trim();
+  }
   function find(text) {
     const key = norm(text);
     if (!key || lang === 'en') return null;
+    const day = date(key);
+    if (day) return day;
     const hit = dict.get(key);
     if (hit) return hit[LANGS.indexOf(lang) - 1];
     // "Essay 009" is kept as "Essay #", "Lesson 01 of 04" as "Lesson # of #"
@@ -88,7 +99,24 @@
     main.lang = 'en'; main.dir = 'ltr';
   }
 
+  // For search engines: each language a page really has is its own address (sitemap.xml lists them),
+  // with its own title and description.
   const title = document.title;
+  function head(main) {
+    const meta = document.querySelector('meta[name=description]'), desc = meta && (meta.dataset.en ??= meta.content);
+    const has = lang === 'en' || !main || main.dataset.i18n === 'full' || (lang === 'fa' && main.querySelector('[lang=fa]'));
+    const said = riraSay(title), fa = lang === 'fa' && main;
+    const name = fa && said === title && main.querySelector('.poem-fa-title, .pp-fa')?.textContent.trim();
+    document.title = name ? `${name} — ریرا` : said;
+    if (meta) {
+      const own = fa && [...main.querySelectorAll('.poem-fa-sub, p[lang=fa], .poem-body [lang=fa], p')].map(p => p.textContent.trim()).find(t => /[\u0600-\u06ff]/.test(t) && t.length > 40);
+      meta.content = own ? own.slice(0, 200) : desc;
+    }
+    let link = document.querySelector('link[rel=canonical]');
+    if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.append(link); }
+    link.href = 'https://rirastudio.art' + location.pathname + (asked === lang && lang !== 'en' && has ? '?lang=' + lang : '');
+  }
+
   function apply() {
     while (undo.length) undo.pop()();
     mark();
@@ -98,7 +126,7 @@
     // An English-only text stays wholly English in the Persian site; only what is around it changes.
     english = lang === 'fa' && main?.dataset.i18n !== 'full' && !main?.querySelector('[lang=fa]');
     if (lang !== 'en') walk(document.body);
-    document.title = riraSay(title);
+    head(main);
     document.querySelectorAll('.poem-body').forEach(b => { b.dataset.show = lang === 'fa' ? 'fa' : 'en'; });
     if (main) note(main);
     document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
@@ -108,7 +136,7 @@
     load(); apply();
     document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
       lang = b.dataset.l; keep();
-      if (asked) history.replaceState(null, '', location.pathname + location.hash);
+      if (asked) { history.replaceState(null, '', location.pathname + location.hash); asked = null; }
       apply();
     }));
   });

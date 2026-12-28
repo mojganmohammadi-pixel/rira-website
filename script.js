@@ -118,3 +118,10 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
   document.addEventListener('play', event => { if (event.target !== audio && !event.target.muted) yieldFloor(); }, true);
   addEventListener('blur', () => setTimeout(() => { if (document.activeElement?.tagName === 'IFRAME') yieldFloor(); }));
 })();
+
+// Visits are counted by GoatCounter, without cookies (see privacy.html).
+addEventListener('load', () => {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js'; s.dataset.goatcounter = 'https://rirastudio.goatcounter.com/count';
+  document.head.append(s);
+});
