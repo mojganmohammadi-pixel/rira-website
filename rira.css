@@ -35,9 +35,23 @@ html[lang=fa] .sec{font-size:clamp(46px,12vw,124px);line-height:1.75}
 .sec b{display:block;font:inherit}
 html[lang=fa] .sec b{font-family:var(--latin);font-weight:750;letter-spacing:-.045em;line-height:.9}
 
+/* background music (script.js): a note when it is off, four moving lines when it plays */
+.music-toggle{display:flex;align-items:center;justify-content:center;gap:3px;width:44px;height:44px;margin-inline-start:auto;background:none;border:0;color:#a2a2a0;cursor:pointer}
+.music-toggle svg{fill:none;stroke:currentColor;stroke-width:1.2}
+.music-toggle i{display:none;width:2px;height:16px;background:currentColor}
+.music-toggle[aria-pressed=true]{color:var(--yellow)}
+.music-toggle[aria-pressed=true] svg{display:none}
+.music-toggle[aria-pressed=true] i{display:block;transform:scaleY(.7);animation:music 2.6s ease-in-out infinite alternate}
+.music-toggle i:nth-child(3){animation-delay:-1.1s!important}
+.music-toggle i:nth-child(4){animation-delay:-2.3s!important}
+.music-toggle i:nth-child(5){animation-delay:-.6s!important}
+@keyframes music{0%{transform:scaleY(.25)}45%{transform:scaleY(.95)}70%{transform:scaleY(.45)}100%{transform:scaleY(.75)}}
+@media(prefers-reduced-motion:reduce){.music-toggle i{animation:none!important}}
+.music-toggle+.langs{margin-inline-start:0}
+
 /* masthead */
 .mast{padding:0 var(--m);background:var(--ink);color:#fff}
-.bar{display:flex;gap:24px;align-items:center;min-height:56px;font-weight:550}
+.bar{display:flex;gap:10px;align-items:center;min-height:56px;font-weight:550}
 .bar nav{display:none}
 .bar a,.langs button{min-height:44px;display:inline-flex;align-items:center}
 .langs{display:flex;gap:16px;margin-inline-start:auto;margin-inline-end:14px}
@@ -173,7 +187,7 @@ footer>*{min-height:36px;display:inline-flex;align-items:center}
   .piece .sub{font-size:20px}
   .langs button[lang]{font-size:17px}
   .bar{min-height:72px}
-  .bar nav{display:flex;gap:26px}
+  .bar nav{display:flex;gap:clamp(12px,1.8vw,26px)}
   .to-contents{display:none!important}
   .langs{margin-inline-end:20px}
   .mast{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px}

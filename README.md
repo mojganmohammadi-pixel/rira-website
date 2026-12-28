@@ -4,7 +4,8 @@ A responsive, custom-coded editorial homepage built with plain HTML, CSS and Jav
 
 ## Files
 - `index.html` — the homepage (sand; one self-contained file)
-- `journal.html` — the journal: essays, cinema, photography, sound, thinkers, notebook
+- `rira.html`, `rira.css`, `rira.js` — the journal’s opening page, reached from the homepage’s Journal door. Its four languages are all in the page (`lang="…"`), one shows at a time
+- `journal.html` — the full journal with every list: essays, cinema, photography, sound, thinkers, notebook
 - `styles.css` — all styling
 - `script.js` — mobile menu, newsletter form message, fade-in effect
 - `favicon.svg` — browser tab icon
