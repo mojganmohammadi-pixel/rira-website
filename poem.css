@@ -7,7 +7,7 @@
 html[lang=fa] .night .opening h1{font-size:clamp(64px,22vw,250px);margin-top:auto;line-height:1.75}
 html[lang=fa] .night .opening .sub{margin-top:0}
 
-.stage{position:sticky;top:0;height:41svh;z-index:1;background:var(--ink);display:grid;place-items:center}
+.stage{position:sticky;top:0;height:41svh;z-index:1;background:var(--ink);display:grid;grid-template-rows:100%;place-items:center}
 .stage::after{content:"";position:absolute;inset:100% 0 auto;height:44px;background:linear-gradient(var(--ink),transparent);pointer-events:none}
 .stage svg{height:100%;width:100%;fill:none;stroke:#f3f3f2;stroke-width:1.1;stroke-linecap:round;overflow:visible}
 html:not([lang=fa]) .stage svg{transform:scaleX(-1)}
@@ -41,7 +41,7 @@ html[lang=fa] .origin{display:none}
   .reading{display:grid;grid-template-columns:1fr 1fr}
   .stage{height:100vh;order:2}
   .stage::after{display:none}
-  .stage svg{width:min(80%,78vh);height:auto;stroke-width:1}
+  .stage svg{width:min(80%,78vh);stroke-width:1}
   .poem{padding:34vh var(--m) 40vh}
   .stanza+.stanza{margin-top:44vh}
   .line{font-size:clamp(21px,1.9vw,32px)}
