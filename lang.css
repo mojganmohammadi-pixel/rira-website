@@ -22,7 +22,7 @@ main[lang=en][dir=ltr] .lang-note[lang=fa]{display:block!important}
 @media(max-width:1060px){.langs{margin-inline:auto 6px}.site-header .header-index{display:none}}
 @media(max-width:400px){.langs button{min-width:30px;padding:0 5px}}
 
-/* Persian: right to left, Vazirmatn, no letter-spacing */
+/* Persian: right to left, no letter-spacing */
 html[lang=fa] body :not(main[lang=en] *,.langs *,.wordmark,.wordmark *,.footer-logo,.footer-logo *){font-family:var(--fa)!important;letter-spacing:0!important;font-style:normal!important}
 html[lang=fa] body :is(h1,h2,h3):not(main[lang=en] *){line-height:1.35}
 html[lang=fa] body em:not(main[lang=en] *){font-weight:300!important}
@@ -60,3 +60,29 @@ html[lang=fa] main[data-i18n=full] .poem-note{display:none}
 @media(prefers-reduced-motion:reduce){.music-toggle[aria-pressed=true] i{display:block;animation:none;transform:scaleY(.7)}}
 @media(max-width:1060px){.site-header .langs{margin-inline-start:0}.music-toggle{margin-inline:auto 0}}
 @media(max-width:400px){.music-toggle{width:36px}}
+
+/* ===== Typefaces: Nastaliq titles and Naskh text in Persian, Cormorant Garamond in the other languages.
+   The files are in fonts/ (licences: fonts/README.md). size-adjust makes the three look equally large. ===== */
+@font-face{font-family:"RIRA Nastaliq";src:url("fonts/nastaliq.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap;size-adjust:82%;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"RIRA Naskh";src:url("fonts/naskh.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;size-adjust:122%;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"RIRA Naskh";src:url("fonts/naskh-bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;size-adjust:122%;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"RIRA Latin";src:url("fonts/cormorant-latin.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap;size-adjust:116%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2010-206F,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"RIRA Latin";src:url("fonts/cormorant-latin-ext.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap;size-adjust:116%;unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:"RIRA Latin";src:url("fonts/cormorant-italic-latin.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap;size-adjust:116%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2010-206F,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"RIRA Latin";src:url("fonts/cormorant-italic-latin-ext.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap;size-adjust:116%;unicode-range:U+0100-02BA,U+1E00-1EFF}
+:root{--serif:"RIRA Latin",Georgia,serif;--sans:var(--serif);--mono:var(--serif);--fa:"RIRA Naskh","RIRA Latin",Tahoma,serif;--fa-title:"RIRA Nastaliq","RIRA Latin",Tahoma,serif}
+body{font-weight:500}
+html[lang=fa] body{font-weight:400}
+.mono,.eyebrow,.section-kicker,.card-meta,.image-caption,p,li{font-variant-numeric:lining-nums}
+.mono,.eyebrow,.section-kicker,.card-meta,.image-caption,.desktop-nav a{letter-spacing:.11em}
+.wordmark,.footer-logo{font-weight:500;letter-spacing:-.02em}
+/* titles are light, never bold */
+body :is(h1,h2,h3,h4,.big-copy,.lede,.poem-en-title,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p){font-family:var(--serif);font-weight:300;letter-spacing:-.015em}
+body :is(h1,h2,h3,h4) em{font-weight:inherit!important;letter-spacing:-.01em}
+body :is(h3,h4,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b){font-weight:400}
+body .essay-bi .pl-h p[lang]{font-family:var(--serif);font-size:25px;font-weight:400;letter-spacing:-.01em}
+body .hero h1{letter-spacing:-.045em;line-height:.86}
+@media(max-width:760px){html[lang=it] body .hero h1{font-size:clamp(46px,14vw,104px)}}
+/* Persian titles: Nastaliq hangs low and rises high, so its lines need room */
+html[lang=fa] body :is(h1,h2,h3,h4,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p,h1 *,h2 *,h3 *,h4 *,.er-title *):not(main[lang=en] *,.langs *,.wordmark *,.mono){font-family:var(--fa-title)!important;font-weight:400!important;line-height:1.8!important}
+@media(min-width:761px){html[lang=fa] body .hero h1{font-size:clamp(76px,8.6vw,132px)}}
