@@ -181,7 +181,9 @@ let lang='en';
 {const asked=new URLSearchParams(location.search).get('lang');
  try{lang=localStorage.getItem('rira-lang')||'en'}catch{}
  if(TEXT[asked]){lang=asked;try{localStorage.setItem('rira-lang',lang)}catch{}}
- if(!TEXT[lang])lang='en'}
+ if(!TEXT[lang])lang='en'
+ const own=document.createElement('link');own.rel='canonical';own.href='https://rirastudio.art/'+(asked===lang&&lang!=='en'?'?lang='+lang:'');document.head.append(own)}
+const TITLE={en:document.title,fa:'ریرا — ژورنال هنر و اندیشه',it:'RIRA — Rivista di arte e pensiero',fr:'RIRA — Revue d’art et de pensée'};
 const word=w=>(TEXT[lang][w.id]||[w.en])[0],line=w=>(TEXT[lang][w.id]||[0,w.say])[1],
  title=(w,i)=>(TEXT[lang][w.id]||[])[i+2]||w.go[i][0];
 
@@ -205,7 +207,7 @@ function back(){
 }
 function speak(){                            // put the whole page in the chosen language
  const t=TEXT[lang],w=WORDS.find(o=>o.id===at),d=document.documentElement;
- d.lang=lang;d.dir=lang==='fa'?'rtl':'ltr';
+ d.lang=lang;d.dir=lang==='fa'?'rtl':'ltr';document.title=TITLE[lang];
  if(lang==='fa')document.fonts.load('400 20px "RIRA Nastaliq"','بدن').then(spread)
  $('#dark .en').textContent=t.first;$('#dark .do').textContent=t.draw;
  $('#snd').textContent=on?t.hush:t.sand;

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rirastudio.art/sitemap.xml
