@@ -13,6 +13,8 @@ def languages(page):
     main = re.search(r'<main.*?</main>', open(page, encoding='utf-8').read(), re.S)[0]
     if 'data-i18n="full"' in main:
         return ['en', 'fa', 'it', 'fr']
+    if main.startswith('<main class="two english"'):   # only the labels are translated, the text is in English
+        return ['en']
     return ['en', 'fa'] if 'lang="fa"' in main else ['en']
 
 

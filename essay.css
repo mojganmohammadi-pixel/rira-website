@@ -1,6 +1,8 @@
 /* Essays in the journal design. Loaded after rira.css, which holds the colours, the type and the point.
    The person's text is in Persian and English; Italian and French show the English and say so. */
-html:is([lang=it],[lang=fr]) body main.two [lang=en]:not(.ui,button){display:revert!important}
+html:is([lang=it],[lang=fr]) body main.two [lang=en]:not(.ui,button),
+html[lang=fa] body main.english [lang=en]:not(.ui,button){display:revert!important}
+html body main.two [lang] i[lang]{display:inline!important} /* a film's own title inside a sentence */
 .name-small{font-size:36px;font-weight:300;letter-spacing:-.02em;line-height:1;margin-inline-start:-2px;margin-inline-end:auto}
 html[lang=fa] .name-small{font-family:var(--fa-title);font-size:34px;font-weight:400;letter-spacing:0;line-height:1.7;margin-top:-6px}
 .bar .music-toggle{margin-inline-start:0}
@@ -10,14 +12,15 @@ html[lang=fa] .name-small{font-family:var(--fa-title);font-size:34px;font-weight
 .facts{display:grid;grid-template-columns:1fr auto;gap:16px;font-weight:550;line-height:1.28}
 html[lang=fa] .facts{line-height:1.7}
 .opening h1{font-size:clamp(50px,15vw,230px);margin-top:84px}
+html:not([lang=fa]) .opening h1.long{font-size:clamp(38px,12.4vw,190px)}
 html[lang=fa] .opening h1{font-size:clamp(56px,17.5vw,230px);margin-top:44px}
 .opening .sub{font-size:21px;line-height:1.28;margin-top:24px;max-width:24ch;font-weight:550;letter-spacing:-.015em}
 html[lang=fa] .opening .sub{font-size:21px;line-height:1.9;letter-spacing:0;font-weight:400;margin-top:6px;max-width:none}
 .about-it,.in-english{color:#b4b4b2;margin-top:14px;max-width:36ch}
 .in-english:not(:has([lang=it])){display:none}
-html:is([lang=en],[lang=fa]) .in-english{display:none}
+html[lang=en] .in-english,html[lang=fa] .two:not(.english) .in-english{display:none}
 .opening figure{margin:48px calc(-1*var(--m)) 0}
-.opening img{height:112vw;object-position:46% 50%}
+.opening img{height:112vw}
 .opening figcaption{color:#a2a2a0;font-size:13px;padding:12px var(--m) 20px;direction:ltr;font-family:var(--latin);line-height:1.4;text-transform:none}
 
 html[lang=fa] :is(.opening .sub,.about-it,.part h2,.ending p){text-wrap:balance}
@@ -36,37 +39,69 @@ html[lang=fa] .toc li a{line-height:1.8;padding-block:5px}
 /* the text */
 .part{padding:76px var(--m) 0;scroll-margin-top:0}
 .part h2{font-size:clamp(34px,9.8vw,60px);margin-bottom:34px;line-height:.95}
-html[lang=fa] .part h2{font-size:clamp(29px,8.2vw,50px);line-height:1.85;margin-bottom:14px}
+html[lang=fa] .two:not(.english) .part h2{font-size:clamp(29px,8.2vw,50px);line-height:1.85;margin-bottom:14px}
 .part h2 b{display:block;font-weight:300;letter-spacing:-.03em}
-html[lang=fa] .part h2 b{font-family:var(--fa);font-weight:400;font-size:1em;line-height:1.5;margin-bottom:-.1em}
+html[lang=fa] .two:not(.english) .part h2 b{font-family:var(--fa);font-weight:400;font-size:1em;line-height:1.5;margin-bottom:-.1em}
 .text{font-size:18px;line-height:1.58;letter-spacing:-.003em;hyphens:manual}
-html[lang=fa] .text{font-size:19px;line-height:2.1;letter-spacing:0}
+html[lang=fa] .two:not(.english) .text{font-size:19px;line-height:2.1;letter-spacing:0}
 .text p+p,.text>*+*{margin-top:1.1em}
 html[lang=en] .text>p[lang=en]~p[lang=en],html[lang=fa] .text>p[lang=fa]~p[lang=fa]{margin-top:1.1em}
 #abstract .text>p{font-size:21px;line-height:1.42;letter-spacing:-.012em}
 html[lang=fa] #abstract .text>p{font-size:21px;line-height:2.05;letter-spacing:0}
 .text .keys{color:var(--grey);font-size:15px;line-height:1.5}
-html[lang=fa] .text .keys{font-size:16px;line-height:1.95}
+html[lang=fa] .two:not(.english) .text .keys{font-size:16px;line-height:1.95}
 /* one-line thoughts step out of the column, each a little further in than the last */
 .text .say{margin:52px 0;font-size:clamp(28px,7.6vw,46px);font-weight:700;line-height:1.02;letter-spacing:-.04em;text-wrap:balance}
-html[lang=fa] .text .say{font-family:var(--fa-title);font-size:clamp(25px,6.6vw,40px);font-weight:500;line-height:2.25;letter-spacing:0;margin:34px 0;text-wrap:pretty}
+html[lang=fa] .two:not(.english) .text .say{font-family:var(--fa-title);font-size:clamp(25px,6.6vw,40px);font-weight:500;line-height:2.25;letter-spacing:0;margin:34px 0;text-wrap:pretty}
 .text .say:first-child{margin-top:0}
 .text .say+.say{margin-top:-20px;margin-inline-start:12%}
-html[lang=fa] .text .say+.say{margin-top:-14px}
+html[lang=fa] .two:not(.english) .text .say+.say{margin-top:-14px}
 
-/* the last sentence */
+.text .quote{margin:44px 0;font-size:clamp(23px,6.3vw,38px);font-weight:600;line-height:1.14;letter-spacing:-.03em}
+html[lang=fa] .text .quote{font-family:var(--fa-title);font-size:clamp(21px,5.5vw,32px);font-weight:500;line-height:2.25;letter-spacing:0}
+.text .quote:first-child{margin-top:0}
+.text .lede{font-size:22px;line-height:1.34;letter-spacing:-.018em;font-weight:550}
+.text .remain{font-size:22px;line-height:1.34;letter-spacing:-.018em;margin:44px 0;padding-inline-start:12%}
+.say em,.ending em{font-style:normal;font-weight:300}
+.text a{text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
+.text .signed{margin-top:34px;color:var(--grey);font-size:15px}
+.text figure{margin:48px calc(-1*var(--m))}
+.text>figure:first-child{margin-top:0}
+.text figcaption{padding:10px var(--m) 0;font:13px/1.4 var(--latin);color:var(--grey);direction:ltr}
+.text .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:48px calc(-1*var(--m))}
+.text .pair figure{margin:0}
+.text .pair img{height:62vw}
+
+/* the last words, on black */
 .ending{background:var(--ink);color:#fff;margin-top:110px;padding:80px var(--m) 72px}
-.ending p{font-size:20px;line-height:1.35;max-width:22ch}
-html[lang=fa] .ending p{font-size:20px;line-height:1.9}
-.ending p[lang]:nth-last-child(-n+2){font-size:25vw;font-weight:800;font-stretch:62%;line-height:.86;letter-spacing:-.03em;word-spacing:.07em;max-width:none;margin-top:40px;text-wrap:balance}
-html[lang=fa] .ending p[lang]:nth-last-child(-n+2){font-family:var(--fa-title);font-size:14.5vw;font-weight:600;line-height:1.85;letter-spacing:0;word-spacing:0;margin-top:14px}
+.ending p{text-wrap:balance}
+.ending .small p{font-size:20px;line-height:1.35;max-width:26ch}
+.ending .mid p{font-size:clamp(34px,9.4vw,110px);font-weight:750;line-height:.98;letter-spacing:-.045em}
+.ending .big p{font-size:25vw;font-weight:800;font-stretch:62%;line-height:.86;letter-spacing:-.03em;word-spacing:.07em}
+.ending div+div{margin-top:40px}
+.ending .signed{color:#a2a2a0;font-size:14px;line-height:1.5;margin-top:56px}
+.ending .signed span{display:block}
+html[lang=fa] .two:not(.english) .ending .small p{font-size:20px;line-height:1.9}
+html[lang=fa] .two:not(.english) .ending .mid p{font-family:var(--fa-title);font-size:clamp(27px,7.2vw,70px);font-weight:500;line-height:2.15;letter-spacing:0}
+html[lang=fa] .two:not(.english) .ending .big p{font-family:var(--fa-title);font-size:14.5vw;font-weight:600;line-height:1.85;letter-spacing:0;word-spacing:0;font-stretch:100%}
+html[lang=fa] .two:not(.english) .ending div+div{margin-top:26px}
+html[lang=fa] .two:not(.english) .ending .signed{margin-top:40px;font-size:15px}
+
+/* an English text on the Persian site stays left to right, in its own type */
+html[lang=fa] .english :is(.part,.ending){direction:ltr;text-align:left;font-family:var(--latin);line-height:1.4}
+html[lang=fa] .english .part h2{font-family:var(--latin);font-weight:750;letter-spacing:-.045em;line-height:.95}
 
 .refs{padding:80px var(--m) 100px}
 .refs h2{font-size:34px;margin-bottom:24px}
 html[lang=fa] .refs h2{font-size:30px}
-.refs ol{font-family:var(--latin);font-size:14px;line-height:1.5;color:var(--grey);text-align:left}
+.refs :is(ol,ul){font-family:var(--latin);font-size:14px;line-height:1.5;color:var(--grey);text-align:left}
 .refs li+li{margin-top:12px}
 .refs li a{text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
+.refs .how{font-size:14px;margin-bottom:22px}
+.refs.only{padding-block:56px}
+html[lang=fa] .refs.only{display:none!important}
+img[src*="opening-night"]{filter:grayscale(1) brightness(2.3) contrast(1.05)} /* the red curtain goes nearly black without its colour */
+.onward>p:first-child{padding-top:24px}
 .refs .note{margin-top:28px;font-size:14px;color:var(--grey)}
 
 /* onward */
@@ -99,16 +134,26 @@ html[lang=fa] .next h2{font-size:clamp(36px,10vw,96px)}
   html[lang=fa] :is(.part,.refs) h2{font-size:clamp(28px,3vw,46px);top:16px}
   .text,.refs>div{grid-column:6/12;max-width:680px}
   .text{font-size:20px}
-  html[lang=fa] .text{font-size:21px}
+  html[lang=fa] .two:not(.english) .text{font-size:21px}
   #abstract .text>p{font-size:26px;line-height:1.36}
   html[lang=fa] #abstract .text>p{font-size:25px}
   .text .say{font-size:clamp(34px,3.6vw,54px);margin:72px 0}
-  html[lang=fa] .text .say{font-size:clamp(30px,2.9vw,44px);margin:48px 0}
+  html[lang=fa] .two:not(.english) .text .say{font-size:clamp(30px,2.9vw,44px);margin:48px 0}
   .ending{margin-top:170px;padding-block:120px}
-  .ending p{font-size:28px}
-  html[lang=fa] .ending p{font-size:28px}
-  .ending p[lang]:nth-last-child(-n+2){font-size:15vw}
-  html[lang=fa] .ending p[lang]:nth-last-child(-n+2){font-size:9vw}
+  .text .lede,.text .remain{font-size:27px;line-height:1.3}
+  .text .quote{font-size:clamp(28px,2.7vw,40px)}
+  html[lang=fa] .text .quote{font-size:clamp(25px,2.3vw,34px)}
+  .text figure,.text .pair{margin:64px 0;margin-inline-end:calc(-1*max(0px,(100vw - 2*var(--m))/12 - 10px))}
+  .text figcaption{padding-inline:0}
+  .text .pair figure{margin:0}
+  .text .pair img{height:24vw}
+  .refs.only{display:block;padding-block:70px}
+  .ending .small p{font-size:28px}
+  .ending .mid p{font-size:clamp(50px,6.2vw,110px);max-width:20ch}
+  html[lang=fa] .two:not(.english) .ending .small p{font-size:28px}
+  html[lang=fa] .two:not(.english) .ending .mid p{font-size:clamp(38px,4.2vw,70px);max-width:26ch}
+  .ending .big p{font-size:15vw}
+  html[lang=fa] .two:not(.english) .ending .big p{font-size:9vw}
   .next img{height:56vw}
 }
 @media print{.point,.bar,.toc,.onward,footer{display:none}.opening,.ending{background:none;color:#000}}

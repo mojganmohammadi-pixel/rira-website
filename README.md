@@ -27,3 +27,7 @@ Open `index.html` in a modern browser. Google Fonts need an internet connection.
 - Connect the newsletter form in `script.js` to a mailing-list service. It does not store addresses yet.
 - Replace sample essays and "coming soon" notes with real content.
 - Publish the folder with any static host (Netlify, Vercel, GitHub Pages or Cloudflare Pages).
+
+## Essays in the journal design
+
+The fifteen essay pages use `rira.css` + `essay.css` + `atlas.js` (languages, title, the yellow point). `<main class="two">` marks an essay in Persian and English, `<main class="two english">` one that exists only in English. Other pages that still use `styles.css` + `cinema.css` + `lang.js` keep the older look.
