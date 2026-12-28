@@ -256,3 +256,7 @@ footer>*{min-height:36px;display:inline-flex;align-items:center}
   .bar nav{display:flex}
   .to-contents{display:none!important}
 }
+
+/* the way from Fragments to the Unfinished Archive */
+.fragments .archive{margin:0 var(--m) 56px}
+@media(min-width:800px){.fragments .archive{margin-top:10px}}
