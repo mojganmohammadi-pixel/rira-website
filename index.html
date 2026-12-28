@@ -437,5 +437,13 @@ Promise.all(Object.values(IMG).map(o=>new Promise((r,j)=>{o.im=new Image();o.im.
 addEventListener('resize',()=>{if(!gl0)spread()});
 }
 </script>
+<script>
+// Visits are counted by GoatCounter, without cookies (see privacy.html).
+addEventListener('load', () => {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js'; s.dataset.goatcounter = 'https://rirastudio.goatcounter.com/count';
+  document.head.append(s);
+});
+</script>
 </body>
 </html>
