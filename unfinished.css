@@ -1,0 +1,145 @@
+/* RIRA, the Unfinished Archive. Loaded after rira.css (type, language, header, the yellow point).
+   A white studio wall; torn paper, tape and photographs are the only surfaces. */
+.wall main,.wall header{overflow-x:clip}
+.wall header .bar{padding:0 var(--m)}
+.wall .langs button,.wall .music-toggle{color:#5f5f5d}
+.wall .langs button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+.wall .music-toggle[aria-pressed=true]{color:var(--ink)}
+.brand{font-size:30px;font-weight:300;letter-spacing:-.02em}
+html[lang=fa] .brand{font-family:var(--fa-title);font-weight:400;font-size:28px;letter-spacing:0}
+.wall h1{font-size:clamp(60px,17.6vw,190px);line-height:.84;letter-spacing:-.055em;margin-inline-start:-.04em}
+html[lang=fa] .wall h1{font-size:clamp(70px,21vw,220px);line-height:1.6;letter-spacing:0;margin:0}
+.wall h2{font-size:clamp(46px,13vw,120px)}
+html[lang=fa] .wall h2{font-size:clamp(42px,11vw,100px);line-height:1.7}
+.open{padding:26px var(--m) 0}
+html[lang=fa] .open{padding-top:0}
+.lede{font-size:17px;line-height:1.4;max-width:34em;margin-top:26px}
+html[lang=fa] .lede{font-size:18px;line-height:1.9;margin-top:30px}
+.collage{margin:26px calc(-1*var(--m)) 0;padding:0 2vw}
+.collage img{filter:none}
+.src{display:inline-flex;align-items:center;min-height:44px;color:#55534c;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:#a8a496}
+
+/* ideas: the paper stops where the thought did */
+.ideas{padding:96px var(--m) 60px}
+.ideas h2{margin-bottom:34px}
+.ideas h3{font-size:34px;line-height:1}
+html[lang=fa] .ideas h3{font-size:32px;line-height:1.8}
+.ideas article p{font-size:17px;line-height:1.42;margin-top:12px;max-width:27em}
+html[lang=fa] .ideas article p{font-size:19px;line-height:1.9;margin-top:4px}
+.i1,.i3{background:url(images/unfinished/note-1.webp) center/100% 100% no-repeat;padding:15% 13% 25%}
+.i1{margin:0 -5% 0 -9%;transform:rotate(-1.2deg)}
+.i3{background-image:url(images/unfinished/note-2.webp);margin:44px -7% 0 5%;transform:rotate(1deg)}
+.i2{margin:36px 0 0}
+.i2 ol{display:flex;margin:0 -12px}
+.i2 li{flex:1;aspect-ratio:384/330;display:grid;place-items:center;background:url(images/unfinished/slip-1.webp) center/100% 100% no-repeat;font-size:30px;font-weight:300;color:#77705d;margin-inline-end:-10px;transform:rotate(-3deg)}
+.i2 li:nth-child(2){background-image:url(images/unfinished/slip-2.webp);transform:translateY(16px) rotate(2deg)}
+.i2 li:nth-child(3){background-image:url(images/unfinished/slip-3.webp);transform:translateY(-6px) rotate(4deg)}
+html[lang=fa] .i2 li{font-size:36px}
+.i2 p{margin-top:30px!important}
+
+/* images without explanation: film, pulled past by the reader's own scrolling */
+.film{position:relative;direction:ltr;overflow:hidden;background:#0d0b09;padding:15vw 0 17vw;margin-top:60px}
+.reel{--h:58vw;display:flex;width:max-content;gap:2.2vw;direction:ltr;padding:5.6vw 2vw;background:#1d1610;transform:translateX(calc(-5vw + var(--slide,.5)*(110vw - 100%)));position:relative;box-shadow:0 6px 30px #000}
+.reel::before,.reel::after{content:"";position:absolute;left:0;right:0;height:2.7vw;background:repeating-linear-gradient(90deg,transparent 0 1.9vw,#d9cfbb 1.9vw 4.2vw);opacity:.86}
+.reel::before{top:1.4vw}.reel::after{bottom:1.4vw}
+.reel li{height:var(--h);aspect-ratio:4/3}
+.reel img{filter:none;height:100%;width:100%;border-radius:.8vw}
+.r1{rotate:-4deg}.r2{rotate:3deg;margin-top:9vw}
+
+/* notes: a notebook leaf with a photograph taped in */
+.notes{padding:110px var(--m) 40px}
+.book{position:relative;margin:26px -8px 0;padding:34px 24px 40px;background:#f4ecd9 url(images/unfinished/sheet.webp) center/cover;background-blend-mode:multiply;box-shadow:0 12px 26px #0003,0 1px 3px #0003}
+.book::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:46px;background:linear-gradient(to right,#5a4a2855,#5a4a2812 45%,transparent)}
+html[lang=fa] .book::before{background:linear-gradient(to left,#5a4a2855,#5a4a2812 45%,transparent)}
+.book figure{position:relative;width:78%;margin-inline-start:16%;transform:rotate(1.6deg)}
+.book figure::before,.book figure::after{content:"";position:absolute;z-index:1;width:96px;height:28px;background:url(images/unfinished/tape.webp) center/100% 100%}
+.book figure::before{top:0;left:-20px;transform:rotate(-38deg)}
+.book figure::after{bottom:0;right:-22px;transform:rotate(-34deg)}
+.book ol{padding-inline-start:26px;margin-top:18px}
+.book li+li{margin-top:26px}
+.book li p{font-size:23px;line-height:1.3;font-weight:300;letter-spacing:-.02em}
+html[lang=fa] .book li p{font-family:var(--fa-title);font-size:24px;line-height:2.25;letter-spacing:0;font-weight:400}
+
+/* the lines break where the page is wide enough for them; otherwise they are balanced */
+html:not([lang=fa]) :is(.book,.sketches) p{text-wrap:balance}
+html[lang=fa] .k2{margin-inline-start:7%}
+@media(max-width:799px){html:not([lang=fa]) :is(.book,.sketches) p br{display:none}}
+
+/* sketches: drawn as they come into view, never closed */
+.sketches{padding:100px var(--m) 40px}
+.sketches svg{display:block;width:100%;overflow:visible;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sketches .thin{stroke-width:1.2}.sketches .dash{stroke-width:1.2;stroke:#8a8a87}
+.sketches path{stroke-dasharray:1 1.02;stroke-dashoffset:0}
+.js .sketches path{stroke-dashoffset:1.01;transition:stroke-dashoffset 1.9s cubic-bezier(.3,.1,.3,1)}
+.js .sketches .seen path{stroke-dashoffset:0}
+.js .sketches .seen path:nth-child(2){transition-delay:.7s}.js .sketches .seen path:nth-child(3){transition-delay:1.4s}.js .sketches .seen path:nth-child(4){transition-delay:1.7s}
+.sketches figure{margin-top:30px}
+.sketches figcaption p{font-size:19px;line-height:1.35;margin-top:18px}
+html[lang=fa] .sketches figcaption p{font-size:20px;line-height:1.95}
+.k2{margin-top:76px!important;margin-inline-start:18%}
+.k3{margin-top:76px!important;margin-inline-end:26%}
+.sketches .by{color:var(--grey);margin-top:44px}
+
+/* questions on torn strips */
+.questions{padding:100px 0 60px;overflow:hidden}
+.questions h2{margin:0 var(--m) 26px}
+.questions li{padding:36px 11% 30px;background:url(images/unfinished/strip-1.webp) center/100% 100% no-repeat;margin:0 -2% 0 -2%;transform:rotate(-1.4deg)}
+.questions li p{font-size:clamp(30px,8.2vw,56px);line-height:1;font-weight:750;letter-spacing:-.04em;text-wrap:balance}
+html[lang=fa] .questions li p{font-family:var(--fa-title);font-size:clamp(26px,6.9vw,48px);line-height:2;letter-spacing:0;font-weight:500}
+.questions .q2{background-image:url(images/unfinished/strip-2.webp);margin:-8px -4% 0 12%;transform:rotate(1.2deg)}
+.questions .q2 .src{color:#3c340f;text-decoration-color:#7a6a1e}
+.questions .q3{background-image:url(images/unfinished/strip-3.webp);margin:-6px -1% 0 -3%;transform:rotate(-.6deg)}
+.questions .q4{background-image:url(images/unfinished/strip-4.webp);margin:-4px -3% 0 7%;transform:rotate(1.8deg)}
+
+/* the last sheet lifts as the page ends */
+.leaf{padding:70px var(--m) 110px}
+.turn{position:relative;max-width:640px;margin:0 auto;aspect-ratio:4/5;direction:ltr}
+.turn img{position:absolute;inset:auto -3% -3% auto;width:82%;height:62%;object-fit:cover;box-shadow:0 6px 16px #0003}
+.sheet{position:absolute;inset:0;filter:drop-shadow(0 8px 12px #0003)}
+.page{position:absolute;inset:0;background:#ece8df url(images/unfinished/sheet.webp) center/cover;clip-path:polygon(0 0,100% 0,100% 64%,52% 100%,0 100%)}
+.sheet p{position:absolute;top:12%;left:10%;right:10%;font-size:clamp(26px,7vw,46px);line-height:1.05;font-weight:300;letter-spacing:-.03em}
+html[lang=fa] .sheet p{font-family:var(--fa-title);font-size:clamp(28px,7.6vw,50px);line-height:2;letter-spacing:0;font-weight:400}
+.fold{position:absolute;inset:0;background:#d9d3c5;filter:drop-shadow(-5px -3px 9px #0004)}
+.fold::before{content:"";position:absolute;inset:0;background:var(--shade,none);clip-path:var(--flap,none)}
+.fold{background:none}
+
+@media(min-width:800px){
+  .open{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding-bottom:40px}
+  .wall h1{grid-column:1/8;grid-row:1;font-size:9.7vw;z-index:1;align-self:end}
+  html[lang=fa] .wall h1{font-size:13vw}
+  .lede{grid-column:1/6;grid-row:2;font-size:21px;align-self:start;margin-top:34px}
+  html[lang=fa] .lede{font-size:22px;margin-top:70px}
+  .collage{grid-column:7/-1;grid-row:1/3;margin:0;padding:0;margin-inline-end:-10px}
+  .ideas{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding-block:150px 90px;align-items:start}
+  .ideas h2{grid-column:1/-1;margin-bottom:50px}
+  .ideas article p{font-size:19px}
+  .i1{grid-column:1/6;margin:0 0 0 -30px;padding:12% 16% 22%}
+  .i2{grid-column:6/9;margin-top:120px}
+  .i3{grid-column:9/13;margin:30px -20px 0 0;padding:14% 14% 26%}
+  .film{padding:9vw 0 10vw}
+  .reel{--h:25vw;gap:1vw;padding:2.6vw 1vw}
+  .reel::before,.reel::after{height:1.2vw;background:repeating-linear-gradient(90deg,transparent 0 .9vw,#d9cfbb .9vw 1.9vw)}
+  .reel::before{top:.7vw}.reel::after{bottom:.7vw}
+  .r2{margin-top:3vw}
+  .notes{padding-top:160px}
+  .book{max-width:1120px;margin:40px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:9%;padding:70px 70px 80px;align-items:center}
+  .book::before{inset-inline-start:50%;width:120px;margin-inline-start:-60px;background:linear-gradient(to right,transparent,#5a4a2844 48%,#5a4a2866 50%,#5a4a2833 53%,transparent)!important}
+  .book figure{width:100%;margin:0}
+  .book ol{padding:0;margin:0}
+  .book li p{font-size:29px}
+  html[lang=fa] .book li p{font-size:30px}
+  .sketches{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding-top:160px;align-items:start}
+  .sketches h2,.sketches .by{grid-column:1/-1}
+  .k1{grid-column:1/7}.k2{grid-column:8/13;margin:200px 0 0!important}.k3{grid-column:4/8;margin:20px 0 0!important}
+  .sketches figcaption p{font-size:22px}
+  .questions{padding-top:160px}
+  .questions li{width:66%;padding:52px 7% 46px;margin-inline-start:2%!important;margin-inline-end:0!important}
+  .questions .q2{width:52%;margin-inline-start:42%!important;margin-top:-30px}
+  .questions .q3{margin-inline-start:6%!important;margin-top:-22px}
+  .questions .q4{width:56%;margin-inline-start:36%!important;margin-top:-26px}
+  .leaf{padding-block:130px 170px}
+}
+@media(prefers-reduced-motion:reduce){
+  .film{overflow-x:auto}.reel{rotate:0deg;transform:none}
+  .js .sketches path{transition:none;stroke-dashoffset:0}
+}
