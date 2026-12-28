@@ -1,0 +1,114 @@
+/* Essays in the journal design. Loaded after rira.css, which holds the colours, the type and the point.
+   The person's text is in Persian and English; Italian and French show the English and say so. */
+html:is([lang=it],[lang=fr]) body main.two [lang=en]:not(.ui,button){display:revert!important}
+.name-small{font-size:36px;font-weight:300;letter-spacing:-.02em;line-height:1;margin-inline-start:-2px;margin-inline-end:auto}
+html[lang=fa] .name-small{font-family:var(--fa-title);font-size:34px;font-weight:400;letter-spacing:0;line-height:1.7;margin-top:-6px}
+.bar .music-toggle{margin-inline-start:0}
+
+/* the dark opening */
+.opening{background:var(--ink);color:#fff;padding:10px var(--m) 0}
+.facts{display:grid;grid-template-columns:1fr auto;gap:16px;font-weight:550;line-height:1.28}
+html[lang=fa] .facts{line-height:1.7}
+.opening h1{font-size:clamp(50px,15vw,230px);margin-top:84px}
+html[lang=fa] .opening h1{font-size:clamp(56px,17.5vw,230px);margin-top:44px}
+.opening .sub{font-size:21px;line-height:1.28;margin-top:24px;max-width:24ch;font-weight:550;letter-spacing:-.015em}
+html[lang=fa] .opening .sub{font-size:21px;line-height:1.9;letter-spacing:0;font-weight:400;margin-top:6px;max-width:none}
+.about-it,.in-english{color:#b4b4b2;margin-top:14px;max-width:36ch}
+.in-english:not(:has([lang=it])){display:none}
+html:is([lang=en],[lang=fa]) .in-english{display:none}
+.opening figure{margin:48px calc(-1*var(--m)) 0}
+.opening img{height:112vw;object-position:46% 50%}
+.opening figcaption{color:#a2a2a0;font-size:13px;padding:12px var(--m) 20px;direction:ltr;font-family:var(--latin);line-height:1.4;text-transform:none}
+
+html[lang=fa] :is(.opening .sub,.about-it,.part h2,.ending p){text-wrap:balance}
+
+/* contents, folded */
+.toc{border-bottom:1px solid var(--rule);padding:0 var(--m)}
+.toc summary{display:flex;justify-content:space-between;align-items:center;min-height:68px;font-weight:550;cursor:pointer;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"+";font:300 30px/1 var(--latin)}
+.toc[open] summary::after{content:"–"}
+.toc ol{padding-bottom:26px}
+.toc li a{display:block;padding:8px 0;padding-inline-start:44px;position:relative;line-height:1.35}
+html[lang=fa] .toc li a{line-height:1.8;padding-block:5px}
+.toc b{position:absolute;inset-inline-start:0;font-weight:550;color:var(--grey)}
+
+/* the text */
+.part{padding:76px var(--m) 0;scroll-margin-top:0}
+.part h2{font-size:clamp(34px,9.8vw,60px);margin-bottom:34px;line-height:.95}
+html[lang=fa] .part h2{font-size:clamp(29px,8.2vw,50px);line-height:1.85;margin-bottom:14px}
+.part h2 b{display:block;font-weight:300;letter-spacing:-.03em}
+html[lang=fa] .part h2 b{font-family:var(--fa);font-weight:400;font-size:1em;line-height:1.5;margin-bottom:-.1em}
+.text{font-size:18px;line-height:1.58;letter-spacing:-.003em;hyphens:manual}
+html[lang=fa] .text{font-size:19px;line-height:2.1;letter-spacing:0}
+.text p+p,.text>*+*{margin-top:1.1em}
+html[lang=en] .text>p[lang=en]~p[lang=en],html[lang=fa] .text>p[lang=fa]~p[lang=fa]{margin-top:1.1em}
+#abstract .text>p{font-size:21px;line-height:1.42;letter-spacing:-.012em}
+html[lang=fa] #abstract .text>p{font-size:21px;line-height:2.05;letter-spacing:0}
+.text .keys{color:var(--grey);font-size:15px;line-height:1.5}
+html[lang=fa] .text .keys{font-size:16px;line-height:1.95}
+/* one-line thoughts step out of the column, each a little further in than the last */
+.text .say{margin:52px 0;font-size:clamp(28px,7.6vw,46px);font-weight:700;line-height:1.02;letter-spacing:-.04em;text-wrap:balance}
+html[lang=fa] .text .say{font-family:var(--fa-title);font-size:clamp(25px,6.6vw,40px);font-weight:500;line-height:2.25;letter-spacing:0;margin:34px 0;text-wrap:pretty}
+.text .say:first-child{margin-top:0}
+.text .say+.say{margin-top:-20px;margin-inline-start:12%}
+html[lang=fa] .text .say+.say{margin-top:-14px}
+
+/* the last sentence */
+.ending{background:var(--ink);color:#fff;margin-top:110px;padding:80px var(--m) 72px}
+.ending p{font-size:20px;line-height:1.35;max-width:22ch}
+html[lang=fa] .ending p{font-size:20px;line-height:1.9}
+.ending p[lang]:nth-last-child(-n+2){font-size:25vw;font-weight:800;font-stretch:62%;line-height:.86;letter-spacing:-.03em;word-spacing:.07em;max-width:none;margin-top:40px;text-wrap:balance}
+html[lang=fa] .ending p[lang]:nth-last-child(-n+2){font-family:var(--fa-title);font-size:14.5vw;font-weight:600;line-height:1.85;letter-spacing:0;word-spacing:0;margin-top:14px}
+
+.refs{padding:80px var(--m) 100px}
+.refs h2{font-size:34px;margin-bottom:24px}
+html[lang=fa] .refs h2{font-size:30px}
+.refs ol{font-family:var(--latin);font-size:14px;line-height:1.5;color:var(--grey);text-align:left}
+.refs li+li{margin-top:12px}
+.refs li a{text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere}
+.refs .note{margin-top:28px;font-size:14px;color:var(--grey)}
+
+/* onward */
+.onward{background:var(--ink);color:#fff;padding-bottom:64px}
+.next{display:block}
+.next img{height:88vw}
+.next small{display:block;margin:20px var(--m) 0;font-size:15px;color:#b4b4b2}
+.next h2{margin:6px var(--m) 0;font-size:clamp(40px,11.5vw,120px)}
+html[lang=fa] .next h2{font-size:clamp(36px,10vw,96px)}
+.onward p{display:flex;flex-wrap:wrap;gap:0 28px;padding:0 var(--m)}
+.onward .more{margin-top:40px}
+
+@media(min-width:800px){
+  .name-small{font-size:52px}
+  html[lang=fa] .name-small{font-size:46px;margin-top:-10px}
+  .opening{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding-top:0}
+  .opening>*{grid-column:1/7}
+  .facts{grid-column:7/-1;grid-template-columns:1fr 1fr;padding-bottom:28px}
+  .opening h1{grid-column:1/-1;font-size:13.4vw;margin:40px 0 44px}
+  html[lang=fa] .opening h1{font-size:13vw;margin:0 0 20px}
+  .opening .sub{font-size:28px;margin-top:0}
+  html[lang=fa] .opening .sub{font-size:27px;margin-top:0}
+  .opening figure{grid-column:7/-1;grid-row:3/8;margin:0;margin-inline-end:calc(-1*var(--m))}
+  .opening img{height:auto;aspect-ratio:1/1.02}
+  .opening figcaption{padding-inline:0}
+  html[lang=fa] .opening figcaption{padding-left:var(--m)}
+  .toc ol{columns:2;column-gap:40px}
+  .part,.refs{display:grid;grid-template-columns:repeat(12,1fr);column-gap:20px;padding-top:130px}
+  .part h2,.refs h2{grid-column:1/6;position:sticky;top:40px;align-self:start;font-size:clamp(32px,3.7vw,60px)}
+  html[lang=fa] :is(.part,.refs) h2{font-size:clamp(28px,3vw,46px);top:16px}
+  .text,.refs>div{grid-column:6/12;max-width:680px}
+  .text{font-size:20px}
+  html[lang=fa] .text{font-size:21px}
+  #abstract .text>p{font-size:26px;line-height:1.36}
+  html[lang=fa] #abstract .text>p{font-size:25px}
+  .text .say{font-size:clamp(34px,3.6vw,54px);margin:72px 0}
+  html[lang=fa] .text .say{font-size:clamp(30px,2.9vw,44px);margin:48px 0}
+  .ending{margin-top:170px;padding-block:120px}
+  .ending p{font-size:28px}
+  html[lang=fa] .ending p{font-size:28px}
+  .ending p[lang]:nth-last-child(-n+2){font-size:15vw}
+  html[lang=fa] .ending p[lang]:nth-last-child(-n+2){font-size:9vw}
+  .next img{height:56vw}
+}
+@media print{.point,.bar,.toc,.onward,footer{display:none}.opening,.ending{background:none;color:#000}}
