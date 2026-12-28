@@ -77,12 +77,12 @@ html[lang=fa] body{font-weight:400}
 .mono,.eyebrow,.section-kicker,.card-meta,.image-caption,.desktop-nav a{letter-spacing:.11em}
 .wordmark,.footer-logo{font-weight:500;letter-spacing:-.02em}
 /* titles are light, never bold */
-body :is(h1,h2,h3,h4,.big-copy,.lede,.poem-en-title,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p){font-family:var(--serif);font-weight:300;letter-spacing:-.015em}
+body :is(h1,h2,h3,h4,.big-copy,.lede,.poem-en-title,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.wd-facts b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p){font-family:var(--serif);font-weight:300;letter-spacing:-.015em}
 body :is(h1,h2,h3,h4) em{font-weight:inherit!important;letter-spacing:-.01em}
-body :is(h3,h4,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b){font-weight:400}
+body :is(h3,h4,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.wd-facts b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b){font-weight:400}
 body .essay-bi .pl-h p[lang]{font-family:var(--serif);font-size:25px;font-weight:400;letter-spacing:-.01em}
 body .hero h1{letter-spacing:-.045em;line-height:.86}
 @media(max-width:760px){html[lang=it] body .hero h1{font-size:clamp(46px,14vw,104px)}}
 /* Persian titles: Nastaliq hangs low and rises high, so its lines need room */
-html[lang=fa] body :is(h1,h2,h3,h4,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p,h1 *,h2 *,h3 *,h4 *,.er-title *):not(main[lang=en] *,.langs *,.wordmark *,.mono){font-family:var(--fa-title)!important;font-weight:400!important;line-height:1.8!important}
+html[lang=fa] body :is(h1,h2,h3,h4,.er-title,.department-name,.pull,.end-lines,.play-card b,.play-other b,.at-toc b,.sn-more b,.sc-lessons b,.sc-course b,.sh-course b,.st-work b,.wd-facts b,.ph-names,.pp-links b,.pp-essays b,.ls-essay b,.poem-fa-title,.pp-fa,.pl-h p,h1 *,h2 *,h3 *,h4 *,.er-title *):not(main[lang=en] *,.langs *,.wordmark *,.mono){font-family:var(--fa-title)!important;font-weight:400!important;line-height:1.8!important}
 @media(min-width:761px){html[lang=fa] body .hero h1{font-size:clamp(76px,8.6vw,132px)}}
