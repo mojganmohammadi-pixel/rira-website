@@ -100,8 +100,15 @@ html[lang=fa] .names li{margin-top:0}
 html[lang=fa] .names li:nth-child(even){margin-inline-start:26%}
 html[lang=fa] .names p{margin-top:-6px}
 
+/* one handful of sand: the way in to the sand page */
+.sand{background:#070605;color:#fff}
+.sand a{display:block;position:relative;padding:0 var(--m) 72px}
+.sand img{width:calc(100% + 2*var(--m));max-width:none;margin-inline:calc(-1*var(--m));margin-bottom:-24vw;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.sand h2,.sand p{position:relative}
+.sand p{margin-top:20px;font-size:17px;color:#c4c4c2}
+
 /* fragments: a staircase down to the bridge */
-.fragments{padding:0 0 0}
+.fragments{padding:96px 0 0}
 .fragments .sec{margin:0 var(--m) 48px}
 .steps{padding:0 var(--m) 64px}
 .steps li{width:74%}
@@ -192,6 +199,12 @@ footer>*{min-height:36px;display:inline-flex;align-items:center}
   .more{grid-column:7/13;justify-self:start}
   .thought{padding-block:150px 180px}
   .names{margin-inline-start:25%}
+  .sand a{min-height:52vw;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:90px}
+  .sand img{position:absolute;inset-block:0;inset-inline-end:0;width:56vw;height:100%;margin:0;-webkit-mask-image:linear-gradient(to right,transparent,#000 35%);mask-image:linear-gradient(to right,transparent,#000 35%)}
+  html[lang=fa] .sand img{-webkit-mask-image:linear-gradient(to left,transparent,#000 35%);mask-image:linear-gradient(to left,transparent,#000 35%)}
+  html[lang=en] .sand .sec{font-size:8.6vw}
+  .sand p{font-size:21px}
+  .fragments{padding-top:150px}
   .fragments .sec{margin-bottom:0}
   .steps{display:grid;grid-template-columns:repeat(4,1fr);column-gap:20px;padding-bottom:70px;margin-top:-3vw}
   .steps li{width:auto!important;margin:0!important;padding-inline-end:12px}
