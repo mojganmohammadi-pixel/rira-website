@@ -135,7 +135,7 @@
 @media(max-width:760px){.doors{padding:75px 6vw}.doors-grid{grid-template-columns:1fr;gap:80px;padding-top:36px}.door .card-image img{height:230px}.st-list li{grid-template-columns:30px 1fr;gap:14px 10px}.st-list li>p{grid-column:2}.st-contact{padding:75px 0 60px}}
 .studio .pp-fig img{height:auto}
 .st-sec{padding-top:100px;scroll-margin-top:40px}
-.st-sec .section-kicker [lang=fa]{font-family:"Vazirmatn",sans-serif;font-size:14px}
+.st-sec .section-kicker [lang=fa]{font-family:var(--fa);font-size:14px}
 .st-works{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding-top:36px}
 .st-work{display:flex;flex-direction:column}
 .st-work .card-image{margin-bottom:18px}.st-work .card-image img{height:220px}

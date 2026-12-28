@@ -5,7 +5,7 @@ html[lang=fa] body [lang=en]:not(main,.langs *){display:none!important}
 
 .langs{display:flex;align-items:center;margin-inline-end:22px;direction:ltr}
 .langs button{font:12px/1 var(--mono);letter-spacing:.06em;color:var(--ink);opacity:.6;background:none;border:0;min-width:34px;min-height:44px;padding:0 7px;cursor:pointer;transition:opacity .2s}
-.langs button[lang=fa]{font:14px/1 "Vazirmatn",Tahoma,sans-serif;letter-spacing:0}
+.langs button[lang=fa]{font:14px/1 var(--fa);letter-spacing:0}
 .langs button:hover{opacity:1}
 .langs button[aria-pressed=true]{opacity:1;color:var(--warm)}
 .lang-note{margin:26px 0 0;font-size:14px;line-height:1.7;color:#a39b8d}
@@ -23,7 +23,7 @@ main[lang=en][dir=ltr] .lang-note[lang=fa]{display:block!important}
 @media(max-width:400px){.langs button{min-width:30px;padding:0 5px}}
 
 /* Persian: right to left, Vazirmatn, no letter-spacing */
-html[lang=fa] body :not(main[lang=en] *,.langs *,.wordmark,.wordmark *,.footer-logo,.footer-logo *){font-family:"Vazirmatn",Tahoma,sans-serif!important;letter-spacing:0!important;font-style:normal!important}
+html[lang=fa] body :not(main[lang=en] *,.langs *,.wordmark,.wordmark *,.footer-logo,.footer-logo *){font-family:var(--fa)!important;letter-spacing:0!important;font-style:normal!important}
 html[lang=fa] body :is(h1,h2,h3):not(main[lang=en] *){line-height:1.35}
 html[lang=fa] body em:not(main[lang=en] *){font-weight:300!important}
 html[lang=fa] body :is(p,li):not(.mono,main[lang=en] *){line-height:2}

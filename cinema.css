@@ -48,19 +48,19 @@ img{filter:var(--film)}
 @media(max-width:760px){.hero-side-note{position:static;margin-top:18px}}
 /* poem */
 .poem .essay-head{text-align:left}
-.poem-fa-title{font-family:"Vazirmatn",sans-serif;font-weight:700;font-size:clamp(44px,7vw,96px);line-height:1.15;margin:30px 0 6px;text-align:right}
-.poem-fa-sub{font-family:"Vazirmatn",sans-serif;color:#a39b8d;font-size:18px;margin:0 0 40px;text-align:right}
+.poem-fa-title{font-family:var(--fa);font-weight:700;font-size:clamp(44px,7vw,96px);line-height:1.15;margin:30px 0 6px;text-align:right}
+.poem-fa-sub{font-family:var(--fa);color:#a39b8d;font-size:18px;margin:0 0 40px;text-align:right}
 .poem-en-title{font-family:var(--sans);font-weight:700;font-size:clamp(30px,4vw,54px);letter-spacing:-.06em;line-height:1;margin:0 0 12px}
 .poem-en-title em{font-family:var(--serif);font-weight:400;letter-spacing:-.04em}
 .poem-switch{display:flex;gap:6px;justify-content:center;margin:50px auto 40px}
 .poem-switch button{background:none;border:1px solid var(--line);color:#a39b8d;font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:30px;cursor:pointer}
-.poem-switch button[lang=fa]{font-family:"Vazirmatn",sans-serif;font-size:14px;letter-spacing:0;padding:6px 16px}
+.poem-switch button[lang=fa]{font-family:var(--fa);font-size:14px;letter-spacing:0;padding:6px 16px}
 .poem-switch button[aria-pressed=true]{border-color:var(--warm);color:var(--warm)}
 .poem-body{max-width:980px;margin:0 auto}
 .pl{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:baseline}
 .pl p{margin:0;padding:3px 0}
 .pl p[lang=en]{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.75;color:#bdb5a6;order:1}
-.pl p[lang=fa]{font-family:"Vazirmatn",sans-serif;font-size:19px;line-height:2;color:var(--ink);text-align:right;order:2}
+.pl p[lang=fa]{font-family:var(--fa);font-size:19px;line-height:2;color:var(--ink);text-align:right;order:2}
 .poem-body[data-show=fa] .pl,.poem-body[data-show=en] .pl{grid-template-columns:1fr;max-width:560px;margin:0 auto}
 .poem-body[data-show=fa] p[lang=en],.poem-body[data-show=en] p[lang=fa]{display:none}
 .poem-body[data-show=fa] p[lang=fa]{font-size:21px}
@@ -69,7 +69,7 @@ img{filter:var(--film)}
 @media(max-width:760px){.pl{grid-template-columns:1fr;gap:0}.poem-body[data-show=both] .pl{padding:6px 0;border-bottom:1px solid rgba(233,226,211,.05)}.pl p[lang=fa]{order:1}.pl p[lang=en]{order:2;font-size:16px;line-height:1.5;text-align:right;color:#8a8378}}
 .pl-mv{margin:10px 0 34px}
 .pl-mv p[lang]{font-family:var(--mono)!important;font-style:normal!important;font-size:12px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--warm)!important}
-.pl-mv p[lang=fa]{font-family:"Vazirmatn",sans-serif!important;font-size:16px!important;letter-spacing:0}
+.pl-mv p[lang=fa]{font-family:var(--fa)!important;font-size:16px!important;letter-spacing:0}
 .pl-gap{height:1.6em}
 .notebook .nb-grid{margin-top:90px}@media(max-width:760px){.notebook .nb-grid{margin-top:50px}}
 /* editorial notes in Cinema, Photography, Sound, Thinkers */
@@ -79,14 +79,14 @@ img{filter:var(--film)}
 .thinker li a{color:#cfc6b4}.thinker li a .mono{color:#8a8378}
 .sn-col{max-width:560px}
 .sn-kicker{display:block;font-size:11px;letter-spacing:.14em;color:var(--warm);margin-bottom:22px}
-.sn-fa .sn-kicker{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}
+.sn-fa .sn-kicker{font-family:var(--fa);letter-spacing:0;font-size:13px}
 .section-note h3{font-size:clamp(28px,3vw,42px);line-height:1.05;letter-spacing:-.05em;font-weight:600;margin:0 0 26px}
 .section-note h3 em{font-family:var(--serif);font-weight:400;letter-spacing:-.04em}
-.sn-fa h3{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-weight:500;line-height:1.5}
+.sn-fa h3{font-family:var(--fa);letter-spacing:0;font-weight:500;line-height:1.5}
 .section-note p{font-size:16px;line-height:1.85;margin:0 0 16px;opacity:.86}
-.sn-fa p{font-family:Vazirmatn,sans-serif;font-size:16px;line-height:2.1}
+.sn-fa p{font-family:var(--fa);font-size:16px;line-height:2.1}
 .sn-sign{display:block;margin-top:24px;font-size:11px;letter-spacing:.14em;opacity:.6}
-.sn-fa .sn-sign{font-family:Vazirmatn,sans-serif;letter-spacing:0;font-size:13px}
+.sn-fa .sn-sign{font-family:var(--fa);letter-spacing:0;font-size:13px}
 @media(max-width:760px){.section-note{grid-template-columns:1fr;gap:56px;margin-top:60px}.cinema-section .section-note{padding:55px 6vw 70px}}
 .sn-more{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto auto;align-items:baseline;gap:22px;border-top:1px solid rgba(233,226,211,.16);border-bottom:1px solid rgba(233,226,211,.16);padding:20px 0;margin-top:10px;transition:color .25s}
 .sn-more span{font-size:11px;letter-spacing:.14em;color:var(--warm)}
