@@ -9,11 +9,14 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--ink);-webkit-text-size-adjust:100%}
 body{background:var(--paper);color:var(--ink);font:400 15px/1.4 var(--latin);overflow-x:clip}
-html[lang=en] body [lang=fa]:not(button),html[lang=fa] body [lang=en]:not(button){display:none}
+html[lang=en] body [lang]:not([lang=en],button),
+html[lang=fa] body [lang]:not([lang=fa],button),
+html[lang=it] body [lang]:not([lang=it],button),
+html[lang=fr] body [lang]:not([lang=fr],button){display:none!important}
 html[lang=fa] body{font-family:var(--fa);font-size:16px;line-height:1.9}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-@media(hover:hover){html[lang=en] .piece a:hover h3,.contents a:hover,.steps a:hover p,.beside a:hover b,footer a:hover,.bar a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}}
+@media(hover:hover){html:not([lang=fa]) .piece a:hover h3,.contents a:hover,.steps a:hover p,.beside a:hover b,footer a:hover,.bar a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}}
 img{display:block;width:100%;height:auto;object-fit:cover;filter:grayscale(1) contrast(1.06)}
 img.colour{filter:none}
 .c2 img{filter:grayscale(1) brightness(2.3) contrast(1.05)}
@@ -37,9 +40,9 @@ html[lang=fa] .sec b{font-family:var(--latin);font-weight:750;letter-spacing:-.0
 .bar{display:flex;gap:24px;align-items:center;min-height:56px;font-weight:550}
 .bar nav{display:none}
 .bar a,.langs button{min-height:44px;display:inline-flex;align-items:center}
-.langs{display:flex;gap:18px;margin-inline-start:auto;margin-inline-end:14px}
+.langs{display:flex;gap:16px;margin-inline-start:auto;margin-inline-end:14px}
 .langs button{font:inherit;color:#a2a2a0;background:none;border:0;cursor:pointer}
-.langs button[lang=en]{font-family:var(--latin);font-size:15px}
+.langs button:not([lang=fa]){font-family:var(--latin);font-size:15px}
 .langs button[lang=fa]{font-family:var(--fa);font-size:16px}
 .langs button[aria-pressed=true]{color:#fff}
 .mast h1{font-size:calc((100vw - 2*var(--m))*.378);font-weight:800;font-stretch:112%;letter-spacing:-.055em;line-height:.74;margin:14px 0 22px -.045em;white-space:nowrap}
@@ -80,6 +83,8 @@ html[lang=fa] .piece .sub{font-size:18px;line-height:1.8;margin-top:0}
 .c1 img{height:108vw;object-position:62% 50%}
 .c1 h3{font-size:clamp(68px,19.6vw,230px)!important;line-height:.82;margin-top:24px!important}
 html[lang=fa] .c1 h3{font-size:clamp(56px,15.5vw,170px)!important;line-height:1.8}
+.c1 .sub{margin-top:28px!important}
+html[lang=fa] .c1 .sub{margin-top:0!important}
 .c2{margin-inline-start:22%}
 .c2 img{height:112vw}
 .c2 :is(h3,p){margin-inline-start:0!important}
@@ -93,7 +98,7 @@ html[lang=fa] .c1 h3{font-size:clamp(56px,15.5vw,170px)!important;line-height:1.
 .name{display:block;white-space:nowrap;line-height:.78;font-weight:800;font-size:var(--fs);font-stretch:calc(62% + (var(--w) - 62%)*var(--open));letter-spacing:-.04em;margin-inline-start:-.04em;padding:.03em 0 .06em}
 .names p{margin-top:8px;color:var(--grey)}
 .names p a{display:inline-flex;min-height:36px;align-items:center}
-html[lang=en] .s1 .name{padding-bottom:.16em}
+html:not([lang=fa]) .s1 .name{padding-bottom:.16em}
 .s1{--w:75%;--fs:34.6cqw}.s2{--w:62%;--fs:40cqw}.s3{--w:100%;--fs:21cqw}.s4{--w:125%;--fs:20.2cqw}.s5{--w:62%;--fs:22cqw}
 html[lang=fa] .name{font-size:clamp(58px,20cqw,190px);line-height:1.8;font-weight:500;padding:0;margin:0}
 html[lang=fa] .names li{margin-top:0}
@@ -124,10 +129,12 @@ html[lang=fa] .steps cite{margin-top:2px}
 .letter h2{font-size:clamp(25px,6.6vw,44px);font-weight:450;letter-spacing:-.03em;line-height:1.12;max-width:17ch}
 html[lang=fa] .letter h2{font-size:clamp(25px,6.6vw,42px);line-height:2;max-width:19ch}
 .field{display:flex;justify-content:space-between;margin-top:56px;padding-bottom:12px;border-bottom:1px solid var(--ink);color:var(--grey);max-width:640px}
-.field :nth-last-child(-n+2){color:var(--ink);font-weight:550}
+.field :nth-last-child(-n+4){color:var(--ink);font-weight:550}
 
 .about{background:var(--ink);color:#fff;padding:56px var(--m) 64px}
-.manifesto{font-size:32.4vw;font-stretch:62%;font-weight:800;line-height:.86;letter-spacing:-.03em;text-wrap:nowrap}
+.manifesto{font-size:30.6vw;word-spacing:.07em;font-stretch:62%;font-weight:800;line-height:.86;letter-spacing:-.03em;text-wrap:nowrap}
+html[lang=it] .manifesto{font-size:24.4vw}
+html[lang=fr] .manifesto{font-size:20.6vw}
 html[lang=fa] .manifesto{font-size:17vw;line-height:1.85;font-weight:600}
 .creed{margin-inline-start:22%;margin-top:44px;font-size:17px;line-height:1.4}
 .creed .second{font-size:22px;line-height:1.25;font-weight:550;letter-spacing:-.015em}
@@ -157,7 +164,6 @@ html[lang=fa] .row h3{font-size:26px;line-height:1.7;margin-top:-8px}
 .beside b{display:block;font-weight:750;font-size:20px;letter-spacing:-.02em}
 html[lang=fa] .beside b{font-family:var(--fa-title);font-weight:500;letter-spacing:0;line-height:1.8}
 .beside a>:not(b){color:var(--grey)}
-html[lang=en] .beside b[lang=fa],html[lang=fa] .beside b[lang=en]{display:none}
 footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding:20px var(--m) 34px;color:var(--grey)}
 footer>*{min-height:36px;display:inline-flex;align-items:center}
 
@@ -202,7 +208,7 @@ footer>*{min-height:36px;display:inline-flex;align-items:center}
   .sand a{min-height:52vw;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:90px}
   .sand img{position:absolute;inset-block:0;inset-inline-end:0;width:56vw;height:100%;margin:0;-webkit-mask-image:linear-gradient(to right,transparent,#000 35%);mask-image:linear-gradient(to right,transparent,#000 35%)}
   html[lang=fa] .sand img{-webkit-mask-image:linear-gradient(to left,transparent,#000 35%);mask-image:linear-gradient(to left,transparent,#000 35%)}
-  html[lang=en] .sand .sec{font-size:8.6vw}
+  html:not([lang=fa]) .sand .sec{font-size:7.6vw}
   .sand p{font-size:21px}
   .fragments{padding-top:150px}
   .fragments .sec{margin-bottom:0}
@@ -214,6 +220,8 @@ footer>*{min-height:36px;display:inline-flex;align-items:center}
   .letter{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-items:end;padding-block:180px}
   .about{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-items:end;padding-block:80px}
   .manifesto{font-size:17.5vw}
+  html[lang=it] .manifesto{font-size:13.4vw}
+  html[lang=fr] .manifesto{font-size:11.6vw}
   html[lang=fa] .manifesto{font-size:9.5vw}
   .creed{margin:0;margin-inline:16% 0;font-size:20px}
   .creed .second{font-size:28px}

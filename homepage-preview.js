@@ -7,7 +7,7 @@
   };
   let lang = new URLSearchParams(location.search).get('lang');
   if (!lang) try { lang = localStorage.getItem('rira-lang'); } catch {}
-  lang = lang === 'fa' ? 'fa' : 'en';
+  if (!['en', 'fa', 'it', 'fr'].includes(lang)) lang = 'en';
   set(lang);
 
   addEventListener('DOMContentLoaded', () => {
