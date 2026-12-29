@@ -11,6 +11,7 @@ html[lang=fa] .night .opening .sub{margin-top:0}
 .stage::after{content:"";position:absolute;inset:100% 0 auto;height:44px;background:linear-gradient(var(--ink),transparent);pointer-events:none}
 .stage svg{height:100%;width:100%;fill:none;stroke:#f3f3f2;stroke-width:1.1;stroke-linecap:round;overflow:visible}
 html:not([lang=fa]) .stage svg{transform:scaleX(-1)}
+html:not([lang=fa]) .keep{transform:scaleX(-1);transform-origin:200px 200px} /* a sign that is written the same way in every language */
 .fig{opacity:0;transition:opacity .9s}
 .fig path{stroke-dasharray:var(--n) 2;stroke-dashoffset:var(--n);transition:stroke-dashoffset 0s 1s}
 .fig.on{opacity:1}
@@ -19,13 +20,37 @@ html:not([lang=fa]) .stage svg{transform:scaleX(-1)}
 .light{stroke-width:2}
 .dot{fill:#f3f3f2;stroke:none}
 .dust{fill:#cfcfcd;stroke:none}
+/* what follows the reading: --p goes from 0 to 1 while a passage is read */
+.fig .draw,.fig.on .draw{stroke-dasharray:1 2;stroke-dashoffset:calc(1 - var(--p,0));transition:none}
 .grow{transform-origin:200px 200px;transform:scale(calc(1 + var(--p,0)*.24))}
-.f5{-webkit-mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px));mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px))}
+.turn{transform-origin:200px 200px;transform:rotate(calc(var(--p,0)*var(--r)))}
+.drift{transform:translate(calc(var(--p,0)*var(--dx)),calc(var(--p,0)*var(--dy)))}
+.sway{transform-origin:200px 0;transform:rotate(calc(var(--p,0)*7deg - 3.5deg))}
+.come{opacity:var(--p,0)}
+.go{opacity:calc(1 - var(--p,0))}
+.fig .bar,.fig.on .bar{stroke-dasharray:none;stroke-opacity:.6;opacity:calc((var(--p,0) - var(--k))*60 + 1);transition:none}
+.fig .pores,.fig.on .pores{stroke-dasharray:7 5;stroke-dashoffset:0}
+.bold path{stroke-width:4}
+.opens{-webkit-mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px));mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px))}
 
 .poem{padding:40px var(--m) 24svh}
-.stanza+.stanza{margin-top:34svh}
+.stanza+.stanza{margin-top:calc(1.7em*var(--g,1))}
+.poem{font-size:18px}
+.stanza+.stanza.new{margin-top:34svh}
+.flow .stanza+.stanza.new{margin-top:0}
 .line{font-size:clamp(15px,4.3vw,18px);line-height:1.75;letter-spacing:-.008em;padding-inline-start:1.4em;text-indent:-1.4em}
 html[lang=fa] .line{font-family:var(--fa-title);font-size:24px;line-height:2.06;letter-spacing:0}
+.mv{color:#b4b4b2;font-weight:550;margin-bottom:.9em}
+.prose .line{padding:0;text-indent:0}
+.prose .line+.line{margin-top:.35em}
+html[lang=fa] .prose .line{font-size:21px;line-height:2.15}
+/* the photograph of the poem, under its title */
+.night .opening:has(figure){min-height:0;padding-bottom:0}
+.night .opening:has(figure) h1{margin-top:84px}
+html[lang=fa] .night .opening:has(figure) h1{margin-top:62px;font-size:clamp(52px,16.5vw,230px)}
+.night .opening figure{margin-top:40px}
+.night .opening figure img{height:108vw}
+.night .opening figure+*{margin:0}
 .js .stanza{color:#8b8b89;transition:color .9s}
 .js .stanza.on{color:#fff}
 .origin{padding:0 var(--m) 56px;font-size:14px;color:#8b8b89}
@@ -38,14 +63,25 @@ html[lang=fa] .origin{display:none}
   .night .opening{display:grid;align-content:space-between;grid-template-rows:auto 1fr auto}
   .night .opening h1{align-self:end;font-size:12vw;margin-bottom:20px}
   html[lang=fa] .night .opening h1{font-size:min(13vw,25vh);margin:0}
-  .reading{display:grid;grid-template-columns:1fr 1fr}
+  .reading{display:grid;grid-template-columns:1.12fr 1fr}
   .stage{height:100vh;order:2}
   .stage::after{display:none}
   .stage svg{width:min(80%,78vh);stroke-width:1}
   .poem{padding:34vh var(--m) 40vh}
-  .stanza+.stanza{margin-top:44vh}
-  .line{font-size:clamp(21px,1.9vw,32px)}
-  html[lang=fa] .line{font-size:clamp(28px,2.6vw,42px)}
+  .stanza+.stanza.new{margin-top:44vh}
+  .poem{font-size:clamp(17px,1.9vw,32px)}
+  .prose .line{max-width:32em}
+  html[lang=fa] .prose .line{font-size:clamp(24px,2.1vw,34px)}
+  .night .opening:has(figure){min-height:calc(100vh - 116px)}
+  .night .opening figure::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgb(12 12 12/.82))}
+  .night .opening:has(figure) h1{grid-row:3;grid-column:1/-1;z-index:1;margin:0 0 14px;font-size:min(9.4vw,21vh)}
+  html[lang=fa] .night .opening:has(figure) h1{font-size:min(10vw,20vh);margin:0;line-height:1.7}
+  .night .opening:has(figure) :is(.sub,.in-english){z-index:1;padding-bottom:22px}
+  .night .opening figure{grid-column:7/-1;grid-row:1/6;margin:0;margin-inline-end:calc(-1*var(--m));height:100%;position:relative}
+  .night .opening figure img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .night .opening:has(figure) .facts{grid-column:1/7}
+  .line{font-size:clamp(17px,1.9vw,32px)}
+  html[lang=fa] .line{font-size:clamp(23px,2.5vw,42px)}
   .js .point{width:64px;height:64px;margin:-32px}
   .night .next img{height:56vw}
 }

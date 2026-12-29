@@ -31,3 +31,7 @@ Open `index.html` in a modern browser. Google Fonts need an internet connection.
 ## Essays in the journal design
 
 The fifteen essay pages use `rira.css` + `essay.css` + `atlas.js` (languages, title, the yellow point). `<main class="two">` marks an essay in Persian and English, `<main class="two english">` one that exists only in English. Other pages that still use `styles.css` + `cinema.css` + `lang.js` keep the older look.
+
+## Poems in the journal design
+
+The thirteen poem pages add `poem.css` + `poem.js`. Each `.stanza` names the figure it belongs to (`data-f`); each `.fig` holds a line drawing and the way of the yellow point (`data-at`). Classes `draw`, `grow`, `turn`, `drift`, `come` and `go` follow the reading.
