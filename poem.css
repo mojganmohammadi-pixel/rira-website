@@ -1,0 +1,53 @@
+/* Poems in the journal design: the page is night, the poem is read stanza by stanza, and one drawing
+   changes above it. Loaded after rira.css and essay.css. poem.js moves the yellow point from the margin
+   into the drawing: "I am a point on the endless margin of being" (poem 13). */
+.night{background:var(--ink);color:#fff}
+.night .opening{min-height:calc(100svh - 72px);display:flex;flex-direction:column;padding-bottom:44px}
+.night .opening h1{margin-top:auto;font-weight:700}
+html[lang=fa] .night .opening h1{font-size:clamp(64px,22vw,250px);margin-top:auto;line-height:1.75}
+html[lang=fa] .night .opening .sub{margin-top:0}
+
+.stage{position:sticky;top:0;height:41svh;z-index:1;background:var(--ink);display:grid;grid-template-rows:100%;place-items:center}
+.stage::after{content:"";position:absolute;inset:100% 0 auto;height:44px;background:linear-gradient(var(--ink),transparent);pointer-events:none}
+.stage svg{height:100%;width:100%;fill:none;stroke:#f3f3f2;stroke-width:1.1;stroke-linecap:round;overflow:visible}
+html:not([lang=fa]) .stage svg{transform:scaleX(-1)}
+.fig{opacity:0;transition:opacity .9s}
+.fig path{stroke-dasharray:var(--n) 2;stroke-dashoffset:var(--n);transition:stroke-dashoffset 0s 1s}
+.fig.on{opacity:1}
+.fig.on path{stroke-dashoffset:0;transition:stroke-dashoffset 2.2s cubic-bezier(.45,0,.2,1) var(--w)}
+.faint{stroke-opacity:.42}
+.light{stroke-width:2}
+.dot{fill:#f3f3f2;stroke:none}
+.dust{fill:#cfcfcd;stroke:none}
+.grow{transform-origin:200px 200px;transform:scale(calc(1 + var(--p,0)*.24))}
+.f5{-webkit-mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px));mask:radial-gradient(circle at 285px 92px,transparent calc(20px + var(--p,0)*330px),#000 calc(90px + var(--p,0)*420px))}
+
+.poem{padding:40px var(--m) 24svh}
+.stanza+.stanza{margin-top:34svh}
+.line{font-size:clamp(15px,4.3vw,18px);line-height:1.75;letter-spacing:-.008em;padding-inline-start:1.4em;text-indent:-1.4em}
+html[lang=fa] .line{font-family:var(--fa-title);font-size:24px;line-height:2.06;letter-spacing:0}
+.js .stanza{color:#8b8b89;transition:color .9s}
+.js .stanza.on{color:#fff}
+.origin{padding:0 var(--m) 56px;font-size:14px;color:#8b8b89}
+html[lang=fa] .origin{display:none}
+.night .next img{height:88vw}
+/* with the script on, the point is placed by hand */
+.js .point{inset:0 auto auto 0;width:30px;height:30px;margin:-15px;will-change:transform}
+
+@media(min-width:800px){
+  .night .opening{display:grid;align-content:space-between;grid-template-rows:auto 1fr auto}
+  .night .opening h1{align-self:end;font-size:12vw;margin-bottom:20px}
+  html[lang=fa] .night .opening h1{font-size:min(13vw,25vh);margin:0}
+  .reading{display:grid;grid-template-columns:1fr 1fr}
+  .stage{height:100vh;order:2}
+  .stage::after{display:none}
+  .stage svg{width:min(80%,78vh);stroke-width:1}
+  .poem{padding:34vh var(--m) 40vh}
+  .stanza+.stanza{margin-top:44vh}
+  .line{font-size:clamp(21px,1.9vw,32px)}
+  html[lang=fa] .line{font-size:clamp(28px,2.6vw,42px)}
+  .js .point{width:64px;height:64px;margin:-32px}
+  .night .next img{height:56vw}
+}
+@media(prefers-reduced-motion:reduce){.fig,.fig path,.fig.on path,.stanza{transition:none!important}}
+@media print{.stage{display:none}.night,.night .opening{background:none;color:#000}.js .stanza{color:#000}.stanza+.stanza{margin-top:2em}}
