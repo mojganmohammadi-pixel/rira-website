@@ -75,6 +75,10 @@ html[lang=fa] .two:not(.english) .text .remain{font-size:22px;line-height:2.05;l
 .text .pair figure{margin:0}
 .text .pair img{height:62vw}
 
+/* numbered lines: rules, questions, steps of an exercise */
+.text .num{position:relative;padding-inline-start:34px}
+.text .num b{position:absolute;inset-inline-start:0;font-weight:550;color:var(--grey)}
+
 /* the last words, on black */
 .ending{background:var(--ink);color:#fff;margin-top:110px;padding:80px var(--m) 72px}
 .ending p{text-wrap:balance}
