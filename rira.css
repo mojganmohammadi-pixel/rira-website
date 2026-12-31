@@ -142,6 +142,7 @@ html[lang=fa] .steps cite{margin-top:2px}
 
 .letter{padding:110px var(--m) 120px}
 .letter h2{font-size:clamp(25px,6.6vw,44px);font-weight:450;letter-spacing:-.03em;line-height:1.12;max-width:17ch}
+.letter .more{grid-column:1/-1}
 html[lang=fa] .letter h2{font-size:clamp(25px,6.6vw,42px);line-height:2;max-width:19ch}
 .field{display:flex;justify-content:space-between;margin-top:56px;padding-bottom:12px;border-bottom:1px solid var(--ink);color:var(--grey);max-width:640px}
 .field :nth-last-child(-n+4){color:var(--ink);font-weight:550}
