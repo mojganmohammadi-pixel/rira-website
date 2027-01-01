@@ -180,3 +180,4 @@ p.ls-film[lang]{max-width:720px;margin:22px auto 8px;font-size:17px;line-height:
 .st-list h2 a:hover,.wd-more{color:var(--warm)}.wd-more{display:inline-block;font-size:15px;padding:12px 0}
 @media(max-width:760px){.st-list li>div{grid-column:2}.wd .st-list li{grid-template-columns:30px 1fr}.wd-facts{grid-template-columns:1fr;gap:30px;margin-top:56px}.wd-phones{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:56px -6vw 0;padding:0 6vw 8px}.wd-phones a{flex:0 0 66%;scroll-snap-align:center}}
 .sc-intro .pp-bi a{border-bottom:1px solid var(--warm)}
+.ls-fig{max-width:960px;margin:34px auto}
